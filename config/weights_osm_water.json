@@ -1,0 +1,82 @@
+{
+ "_note": "Robustness run: the primary index with OpenStreetMap waterways in place of MERIT Hydro streams (no scenarios). The scenario layers are listed only so that the run uses the same common mask as the main run.",
+ "criteria": {
+  "LULC": {
+   "file": "../data/standardised/LULC.tif",
+   "weight": 0.4908237629144843,
+   "lo": 0.4120809336937682,
+   "hi": 0.5610612322727797
+  },
+  "WATER": {
+   "file": "../data/standardised/WATER_OSM.tif",
+   "weight": 0.13405033726546847,
+   "lo": 0.10374105568744384,
+   "hi": 0.16503611983002242
+  },
+  "ELEV": {
+   "file": "../data/standardised/ELEV.tif",
+   "weight": 0.10314240862284013,
+   "lo": 0.0794776598932962,
+   "hi": 0.1235976580250495
+  },
+  "ROAD": {
+   "file": "../data/standardised/ROAD.tif",
+   "weight": 0.10126808507622108,
+   "lo": 0.06485523869295019,
+   "hi": 0.15270810126973922
+  },
+  "ASPECT": {
+   "file": "../data/standardised/ASPECT.tif",
+   "weight": 0.09599354323055703,
+   "lo": 0.055829446034962565,
+   "hi": 0.1521370695153346
+  },
+  "SLOPE": {
+   "file": "../data/standardised/SLOPE.tif",
+   "weight": 0.07472186289042898,
+   "lo": 0.050214230188061586,
+   "hi": 0.1101802546822756
+  }
+ },
+ "scenario_layers": {
+  "LULC_L1": {
+   "file": "../data/standardised/LULC_L1.tif"
+  },
+  "LULC_L2": {
+   "file": "../data/standardised/LULC_L2.tif"
+  },
+  "LULC_N1KM": {
+   "file": "../data/standardised/LULC_N1KM.tif"
+  },
+  "LULC_N3KM": {
+   "file": "../data/standardised/LULC_N3KM.tif"
+  },
+  "AIRT": {
+   "file": "../data/standardised/AIRT_1991_2020.tif"
+  },
+  "PREC": {
+   "file": "../data/standardised/PREC_1991_2020.tif"
+  },
+  "AIRT_WC": {
+   "file": "../data/standardised/AIRT_WC1960_1990.tif"
+  },
+  "PREC_WC": {
+   "file": "../data/standardised/PREC_WC1960_1990.tif"
+  },
+  "AIRT_TC": {
+   "file": "../data/standardised/AIRT_TC1991_2020.tif"
+  },
+  "PREC_TC": {
+   "file": "../data/standardised/PREC_TC1991_2020.tif"
+  },
+  "LST": {
+   "file": "../data/standardised/LST.tif"
+  },
+  "NDVI": {
+   "file": "../data/standardised/NDVI.tif"
+  },
+  "WATER_MERIT": {
+   "file": "../data/standardised/WATER_MERIT.tif"
+  }
+ }
+}

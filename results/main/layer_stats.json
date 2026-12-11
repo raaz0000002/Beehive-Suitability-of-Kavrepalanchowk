@@ -1,0 +1,175 @@
+{
+ "stats": {
+  "LULC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 7.610648155212402,
+   "sd": 2.1645123958587646,
+   "median": 9.0
+  },
+  "WATER": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.400810241699219,
+   "sd": 2.819129705429077,
+   "median": 6.0
+  },
+  "ELEV": {
+   "kind": "standardized",
+   "min": 2.0,
+   "max": 9.0,
+   "mean": 7.639005661010742,
+   "sd": 1.5236722230911255,
+   "median": 8.0
+  },
+  "ROAD": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 6.524912357330322,
+   "sd": 2.9554150104522705,
+   "median": 8.0
+  },
+  "ASPECT": {
+   "kind": "standardized",
+   "min": 4.0,
+   "max": 9.0,
+   "mean": 7.016013145446777,
+   "sd": 1.2473143339157104,
+   "median": 7.0
+  },
+  "SLOPE": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 4.335929870605469,
+   "sd": 1.8205385208129883,
+   "median": 4.0
+  },
+  "LULC_L1": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 7.0,
+   "mean": 6.545598983764648,
+   "sd": 1.5817928314208984,
+   "median": 7.0
+  },
+  "LULC_L2": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.480549335479736,
+   "sd": 1.658093810081482,
+   "median": 5.0
+  },
+  "LULC_N1KM": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 7.616918563842773,
+   "sd": 1.224608302116394,
+   "median": 7.894611358642578
+  },
+  "LULC_N3KM": {
+   "kind": "standardized",
+   "min": 3.634587526321411,
+   "max": 8.974912643432617,
+   "mean": 7.6103386878967285,
+   "sd": 0.9622212052345276,
+   "median": 7.6867194175720215
+  },
+  "AIRT": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.6048264503479,
+   "sd": 1.735809326171875,
+   "median": 6.0
+  },
+  "PREC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 4.783369541168213,
+   "sd": 2.167588949203491,
+   "median": 5.0
+  },
+  "AIRT_WC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.59090518951416,
+   "sd": 1.732266902923584,
+   "median": 6.0
+  },
+  "PREC_WC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 4.800999164581299,
+   "sd": 2.1927967071533203,
+   "median": 5.0
+  },
+  "AIRT_TC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.297373294830322,
+   "sd": 2.0284149646759033,
+   "median": 6.0
+  },
+  "PREC_TC": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 5.044539928436279,
+   "sd": 2.0298781394958496,
+   "median": 5.0
+  },
+  "LST": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 6.175408840179443,
+   "sd": 1.8302972316741943,
+   "median": 7.0
+  },
+  "NDVI": {
+   "kind": "standardized",
+   "min": 1.0,
+   "max": 9.0,
+   "mean": 6.952345371246338,
+   "sd": 1.1371142864227295,
+   "median": 7.0
+  }
+ },
+ "spearman": {
+  "LULC~WATER": -0.09002961031144462,
+  "LULC~ELEV": -0.14818124889732348,
+  "LULC~ROAD": -0.3716985425874461,
+  "LULC~ASPECT": -0.21931407567510372,
+  "LULC~SLOPE": -0.3209624209228619,
+  "WATER~ELEV": -0.07448138624840517,
+  "WATER~ROAD": -0.04028346865227181,
+  "WATER~ASPECT": -0.007935386371756252,
+  "WATER~SLOPE": 0.07997897729806994,
+  "ELEV~ROAD": 0.18661486740088523,
+  "ELEV~ASPECT": -0.017152134122014773,
+  "ELEV~SLOPE": 0.0111400731043108,
+  "ROAD~ASPECT": -0.04015506705999146,
+  "ROAD~SLOPE": 0.3635522359136299,
+  "ASPECT~SLOPE": -0.007030974159618644,
+  "LULC~LULC_N1KM": 0.5348766503367987,
+  "LULC~LULC_N3KM": 0.41408092822121745,
+  "AIRT~PREC": -0.8070442666707346,
+  "LULC~NDVI": 0.6733953253683796,
+  "AIRT~LST": 0.8649192742348583,
+  "AIRT~AIRT_WC": 0.9973129212715609,
+  "PREC~PREC_WC": 0.9936002165130869,
+  "AIRT~AIRT_TC": 0.887807172718119,
+  "PREC~PREC_TC": 0.7890593898229218
+ },
+ "max_abs_rho_primary": 0.3716985425874461
+}

@@ -1,0 +1,4 @@
+method,breaks,high_plus_very_high_pct,agreement_with_primary_pct,weighted_kappa
+Fixed 1-9 equal interval (primary),1.0000 / 2.6000 / 4.2000 / 5.8000 / 7.4000 / 9.0000,90.37,100.0,1.0
+Observed-range equal interval,2.3301 / 3.6641 / 4.9981 / 6.3321 / 7.6660 / 9.0000,77.29,71.83,0.756
+Quantile (quintiles),2.3301 / 6.2742 / 6.6952 / 7.0859 / 7.4213 / 9.0000,40.0,38.91,0.389

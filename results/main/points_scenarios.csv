@@ -1,0 +1,463 @@
+group,scenario,id,score,cls,landscape_percentile
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",1_Mandandeupur,4.2195,Moderate,3.9
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",2_Jyamdi,7.266,High,61.2
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",3_Namobuddha,4.6346,Moderate,6.2
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",4_Satpane_Krishi_Farm,6.4801,High,22.6
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5411,Moderate,5.8
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",6_Sitaram_Furniture_and_Bee_Industry,4.7854,Moderate,6.9
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",7_Dhungkharka,3.9076,Low,2.4
+Criterion weights,Land use/land cover −30%,1_Mandandeupur,5.1506,Moderate,4.8
+Criterion weights,Land use/land cover −30%,2_Jyamdi,6.7646,High,49.2
+Criterion weights,Land use/land cover −30%,3_Namobuddha,5.6857,Moderate,11.2
+Criterion weights,Land use/land cover −30%,4_Satpane_Krishi_Farm,6.3298,High,28.6
+Criterion weights,Land use/land cover −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.5651,Moderate,9.4
+Criterion weights,Land use/land cover −30%,6_Sitaram_Furniture_and_Bee_Industry,5.8801,High,15.0
+Criterion weights,Land use/land cover −30%,7_Dhungkharka,4.7485,Moderate,2.6
+Criterion weights,Land use/land cover −20%,1_Mandandeupur,4.8402,Moderate,4.0
+Criterion weights,Land use/land cover −20%,2_Jyamdi,6.9317,High,53.3
+Criterion weights,Land use/land cover −20%,3_Namobuddha,5.3353,Moderate,7.0
+Criterion weights,Land use/land cover −20%,4_Satpane_Krishi_Farm,6.3799,High,26.2
+Criterion weights,Land use/land cover −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.2238,Moderate,6.2
+Criterion weights,Land use/land cover −20%,6_Sitaram_Furniture_and_Bee_Industry,5.5152,Moderate,8.5
+Criterion weights,Land use/land cover −20%,7_Dhungkharka,4.4682,Moderate,2.4
+Criterion weights,Land use/land cover −10%,1_Mandandeupur,4.5299,Moderate,3.9
+Criterion weights,Land use/land cover −10%,2_Jyamdi,7.0989,High,57.5
+Criterion weights,Land use/land cover −10%,3_Namobuddha,4.985,Moderate,6.3
+Criterion weights,Land use/land cover −10%,4_Satpane_Krishi_Farm,6.43,High,24.1
+Criterion weights,Land use/land cover −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.8824,Moderate,5.8
+Criterion weights,Land use/land cover −10%,6_Sitaram_Furniture_and_Bee_Industry,5.1503,Moderate,7.1
+Criterion weights,Land use/land cover −10%,7_Dhungkharka,4.1879,Low,2.4
+Criterion weights,Land use/land cover +10%,1_Mandandeupur,3.9092,Low,3.9
+Criterion weights,Land use/land cover +10%,2_Jyamdi,7.4332,Very High,64.4
+Criterion weights,Land use/land cover +10%,3_Namobuddha,4.2842,Moderate,6.2
+Criterion weights,Land use/land cover +10%,4_Satpane_Krishi_Farm,6.5302,High,21.3
+Criterion weights,Land use/land cover +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.1997,Low,5.7
+Criterion weights,Land use/land cover +10%,6_Sitaram_Furniture_and_Bee_Industry,4.4205,Moderate,6.9
+Criterion weights,Land use/land cover +10%,7_Dhungkharka,3.6273,Low,2.4
+Criterion weights,Land use/land cover +20%,1_Mandandeupur,3.5988,Low,3.9
+Criterion weights,Land use/land cover +20%,2_Jyamdi,7.6003,Very High,65.8
+Criterion weights,Land use/land cover +20%,3_Namobuddha,3.9339,Low,6.1
+Criterion weights,Land use/land cover +20%,4_Satpane_Krishi_Farm,6.5803,High,20.4
+Criterion weights,Land use/land cover +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,3.8584,Low,5.7
+Criterion weights,Land use/land cover +20%,6_Sitaram_Furniture_and_Bee_Industry,4.0556,Low,6.8
+Criterion weights,Land use/land cover +20%,7_Dhungkharka,3.3471,Low,2.4
+Criterion weights,Land use/land cover +30%,1_Mandandeupur,3.2885,Low,3.9
+Criterion weights,Land use/land cover +30%,2_Jyamdi,7.7675,Very High,66.0
+Criterion weights,Land use/land cover +30%,3_Namobuddha,3.5835,Low,6.1
+Criterion weights,Land use/land cover +30%,4_Satpane_Krishi_Farm,6.6305,High,20.0
+Criterion weights,Land use/land cover +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,3.5171,Low,5.6
+Criterion weights,Land use/land cover +30%,6_Sitaram_Furniture_and_Bee_Industry,3.6907,Low,6.8
+Criterion weights,Land use/land cover +30%,7_Dhungkharka,3.0668,Low,2.4
+Criterion weights,Distance to stream −30%,1_Mandandeupur,4.1369,Low,4.1
+Criterion weights,Distance to stream −30%,2_Jyamdi,7.557,Very High,71.8
+Criterion weights,Distance to stream −30%,3_Namobuddha,4.5247,Moderate,6.6
+Criterion weights,Distance to stream −30%,4_Satpane_Krishi_Farm,6.7346,High,28.8
+Criterion weights,Distance to stream −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.3805,Moderate,5.8
+Criterion weights,Distance to stream −30%,6_Sitaram_Furniture_and_Bee_Industry,4.5897,Moderate,6.8
+Criterion weights,Distance to stream −30%,7_Dhungkharka,3.8569,Low,2.3
+Criterion weights,Distance to stream −20%,1_Mandandeupur,4.1644,Low,4.0
+Criterion weights,Distance to stream −20%,2_Jyamdi,7.46,Very High,68.4
+Criterion weights,Distance to stream −20%,3_Namobuddha,4.5614,Moderate,6.5
+Criterion weights,Distance to stream −20%,4_Satpane_Krishi_Farm,6.6498,High,26.1
+Criterion weights,Distance to stream −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.434,Moderate,5.8
+Criterion weights,Distance to stream −20%,6_Sitaram_Furniture_and_Bee_Industry,4.6549,Moderate,6.9
+Criterion weights,Distance to stream −20%,7_Dhungkharka,3.8738,Low,2.4
+Criterion weights,Distance to stream −10%,1_Mandandeupur,4.192,Low,4.0
+Criterion weights,Distance to stream −10%,2_Jyamdi,7.363,High,65.2
+Criterion weights,Distance to stream −10%,3_Namobuddha,4.598,Moderate,6.3
+Criterion weights,Distance to stream −10%,4_Satpane_Krishi_Farm,6.5649,High,24.3
+Criterion weights,Distance to stream −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4875,Moderate,5.7
+Criterion weights,Distance to stream −10%,6_Sitaram_Furniture_and_Bee_Industry,4.7202,Moderate,6.9
+Criterion weights,Distance to stream −10%,7_Dhungkharka,3.8907,Low,2.4
+Criterion weights,Distance to stream +10%,1_Mandandeupur,4.2471,Moderate,3.8
+Criterion weights,Distance to stream +10%,2_Jyamdi,7.169,High,57.2
+Criterion weights,Distance to stream +10%,3_Namobuddha,4.6712,Moderate,6.2
+Criterion weights,Distance to stream +10%,4_Satpane_Krishi_Farm,6.3953,High,21.1
+Criterion weights,Distance to stream +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5946,Moderate,5.7
+Criterion weights,Distance to stream +10%,6_Sitaram_Furniture_and_Bee_Industry,4.8507,Moderate,7.0
+Criterion weights,Distance to stream +10%,7_Dhungkharka,3.9245,Low,2.4
+Criterion weights,Distance to stream +20%,1_Mandandeupur,4.2747,Moderate,3.8
+Criterion weights,Distance to stream +20%,2_Jyamdi,7.072,High,53.3
+Criterion weights,Distance to stream +20%,3_Namobuddha,4.7078,Moderate,6.1
+Criterion weights,Distance to stream +20%,4_Satpane_Krishi_Farm,6.3104,High,19.9
+Criterion weights,Distance to stream +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6482,Moderate,5.8
+Criterion weights,Distance to stream +20%,6_Sitaram_Furniture_and_Bee_Industry,4.9159,Moderate,7.0
+Criterion weights,Distance to stream +20%,7_Dhungkharka,3.9414,Low,2.5
+Criterion weights,Distance to stream +30%,1_Mandandeupur,4.3022,Moderate,3.7
+Criterion weights,Distance to stream +30%,2_Jyamdi,6.975,High,49.6
+Criterion weights,Distance to stream +30%,3_Namobuddha,4.7444,Moderate,6.0
+Criterion weights,Distance to stream +30%,4_Satpane_Krishi_Farm,6.2256,High,18.9
+Criterion weights,Distance to stream +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.7017,Moderate,5.7
+Criterion weights,Distance to stream +30%,6_Sitaram_Furniture_and_Bee_Industry,4.9812,Moderate,7.0
+Criterion weights,Distance to stream +30%,7_Dhungkharka,3.9584,Low,2.5
+Criterion weights,Elevation −30%,1_Mandandeupur,4.1236,Low,4.0
+Criterion weights,Elevation −30%,2_Jyamdi,7.2062,High,58.6
+Criterion weights,Elevation −30%,3_Namobuddha,4.484,Moderate,6.0
+Criterion weights,Elevation −30%,4_Satpane_Krishi_Farm,6.4277,High,22.0
+Criterion weights,Elevation −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4563,Moderate,5.9
+Criterion weights,Elevation −30%,6_Sitaram_Furniture_and_Bee_Industry,4.64,Moderate,6.8
+Criterion weights,Elevation −30%,7_Dhungkharka,3.8354,Low,2.7
+Criterion weights,Elevation −20%,1_Mandandeupur,4.1556,Low,4.0
+Criterion weights,Elevation −20%,2_Jyamdi,7.2261,High,59.5
+Criterion weights,Elevation −20%,3_Namobuddha,4.5342,Moderate,6.1
+Criterion weights,Elevation −20%,4_Satpane_Krishi_Farm,6.4451,High,22.1
+Criterion weights,Elevation −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4845,Moderate,5.9
+Criterion weights,Elevation −20%,6_Sitaram_Furniture_and_Bee_Industry,4.6885,Moderate,6.9
+Criterion weights,Elevation −20%,7_Dhungkharka,3.8595,Low,2.6
+Criterion weights,Elevation −10%,1_Mandandeupur,4.1876,Low,3.9
+Criterion weights,Elevation −10%,2_Jyamdi,7.2461,High,60.4
+Criterion weights,Elevation −10%,3_Namobuddha,4.5844,Moderate,6.2
+Criterion weights,Elevation −10%,4_Satpane_Krishi_Farm,6.4626,High,22.3
+Criterion weights,Elevation −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5128,Moderate,5.8
+Criterion weights,Elevation −10%,6_Sitaram_Furniture_and_Bee_Industry,4.737,Moderate,6.9
+Criterion weights,Elevation −10%,7_Dhungkharka,3.8836,Low,2.5
+Criterion weights,Elevation +10%,1_Mandandeupur,4.2515,Moderate,3.9
+Criterion weights,Elevation +10%,2_Jyamdi,7.2859,High,62.2
+Criterion weights,Elevation +10%,3_Namobuddha,4.6848,Moderate,6.3
+Criterion weights,Elevation +10%,4_Satpane_Krishi_Farm,6.4976,High,22.7
+Criterion weights,Elevation +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5694,Moderate,5.7
+Criterion weights,Elevation +10%,6_Sitaram_Furniture_and_Bee_Industry,4.8339,Moderate,7.0
+Criterion weights,Elevation +10%,7_Dhungkharka,3.9317,Low,2.3
+Criterion weights,Elevation +20%,1_Mandandeupur,4.2835,Moderate,3.8
+Criterion weights,Elevation +20%,2_Jyamdi,7.3059,High,62.9
+Criterion weights,Elevation +20%,3_Namobuddha,4.735,Moderate,6.4
+Criterion weights,Elevation +20%,4_Satpane_Krishi_Farm,6.5151,High,23.0
+Criterion weights,Elevation +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5976,Moderate,5.7
+Criterion weights,Elevation +20%,6_Sitaram_Furniture_and_Bee_Industry,4.8824,Moderate,7.0
+Criterion weights,Elevation +20%,7_Dhungkharka,3.9557,Low,2.2
+Criterion weights,Elevation +30%,1_Mandandeupur,4.3155,Moderate,3.8
+Criterion weights,Elevation +30%,2_Jyamdi,7.3258,High,63.7
+Criterion weights,Elevation +30%,3_Namobuddha,4.7852,Moderate,6.4
+Criterion weights,Elevation +30%,4_Satpane_Krishi_Farm,6.5325,High,23.2
+Criterion weights,Elevation +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6259,Moderate,5.6
+Criterion weights,Elevation +30%,6_Sitaram_Furniture_and_Bee_Industry,4.9308,Moderate,7.0
+Criterion weights,Elevation +30%,7_Dhungkharka,3.9798,Low,2.1
+Criterion weights,Distance to road −30%,1_Mandandeupur,4.0579,Low,3.9
+Criterion weights,Distance to road −30%,2_Jyamdi,7.2074,High,56.2
+Criterion weights,Distance to road −30%,3_Namobuddha,4.487,Moderate,6.2
+Criterion weights,Distance to road −30%,4_Satpane_Krishi_Farm,6.3949,High,18.6
+Criterion weights,Distance to road −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.3904,Moderate,5.8
+Criterion weights,Distance to road −30%,6_Sitaram_Furniture_and_Bee_Industry,4.643,Moderate,6.9
+Criterion weights,Distance to road −30%,7_Dhungkharka,3.7355,Low,2.4
+Criterion weights,Distance to road −20%,1_Mandandeupur,4.1118,Low,3.9
+Criterion weights,Distance to road −20%,2_Jyamdi,7.2269,High,57.9
+Criterion weights,Distance to road −20%,3_Namobuddha,4.5362,Moderate,6.2
+Criterion weights,Distance to road −20%,4_Satpane_Krishi_Farm,6.4233,High,19.9
+Criterion weights,Distance to road −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4406,Moderate,5.8
+Criterion weights,Distance to road −20%,6_Sitaram_Furniture_and_Bee_Industry,4.6905,Moderate,6.9
+Criterion weights,Distance to road −20%,7_Dhungkharka,3.7929,Low,2.4
+Criterion weights,Distance to road −10%,1_Mandandeupur,4.1657,Low,3.9
+Criterion weights,Distance to road −10%,2_Jyamdi,7.2465,High,59.6
+Criterion weights,Distance to road −10%,3_Namobuddha,4.5854,Moderate,6.2
+Criterion weights,Distance to road −10%,4_Satpane_Krishi_Farm,6.4517,High,21.1
+Criterion weights,Distance to road −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4908,Moderate,5.8
+Criterion weights,Distance to road −10%,6_Sitaram_Furniture_and_Bee_Industry,4.7379,Moderate,6.9
+Criterion weights,Distance to road −10%,7_Dhungkharka,3.8502,Low,2.4
+Criterion weights,Distance to road +10%,1_Mandandeupur,4.2734,Moderate,3.9
+Criterion weights,Distance to road +10%,2_Jyamdi,7.2855,High,62.9
+Criterion weights,Distance to road +10%,3_Namobuddha,4.6838,Moderate,6.2
+Criterion weights,Distance to road +10%,4_Satpane_Krishi_Farm,6.5085,High,24.0
+Criterion weights,Distance to road +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5913,Moderate,5.8
+Criterion weights,Distance to road +10%,6_Sitaram_Furniture_and_Bee_Industry,4.8329,Moderate,6.9
+Criterion weights,Distance to road +10%,7_Dhungkharka,3.965,Low,2.4
+Criterion weights,Distance to road +20%,1_Mandandeupur,4.3273,Moderate,3.9
+Criterion weights,Distance to road +20%,2_Jyamdi,7.3051,High,64.3
+Criterion weights,Distance to road +20%,3_Namobuddha,4.733,Moderate,6.3
+Criterion weights,Distance to road +20%,4_Satpane_Krishi_Farm,6.5369,High,25.5
+Criterion weights,Distance to road +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6416,Moderate,5.8
+Criterion weights,Distance to road +20%,6_Sitaram_Furniture_and_Bee_Industry,4.8804,Moderate,6.9
+Criterion weights,Distance to road +20%,7_Dhungkharka,4.0224,Low,2.5
+Criterion weights,Distance to road +30%,1_Mandandeupur,4.3811,Moderate,4.0
+Criterion weights,Distance to road +30%,2_Jyamdi,7.3246,High,65.6
+Criterion weights,Distance to road +30%,3_Namobuddha,4.7822,Moderate,6.3
+Criterion weights,Distance to road +30%,4_Satpane_Krishi_Farm,6.5653,High,27.1
+Criterion weights,Distance to road +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6918,Moderate,5.8
+Criterion weights,Distance to road +30%,6_Sitaram_Furniture_and_Bee_Industry,4.9279,Moderate,7.0
+Criterion weights,Distance to road +30%,7_Dhungkharka,4.0798,Low,2.5
+Criterion weights,Aspect −30%,1_Mandandeupur,4.0991,Low,3.7
+Criterion weights,Aspect −30%,2_Jyamdi,7.3063,High,62.9
+Criterion weights,Aspect −30%,3_Namobuddha,4.5274,Moderate,6.1
+Criterion weights,Aspect −30%,4_Satpane_Krishi_Farm,6.4954,High,24.2
+Criterion weights,Aspect −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4628,Moderate,5.8
+Criterion weights,Aspect −30%,6_Sitaram_Furniture_and_Bee_Industry,4.7467,Moderate,7.1
+Criterion weights,Aspect −30%,7_Dhungkharka,3.7773,Low,2.3
+Criterion weights,Aspect −20%,1_Mandandeupur,4.1392,Low,3.8
+Criterion weights,Aspect −20%,2_Jyamdi,7.2929,High,62.5
+Criterion weights,Aspect −20%,3_Namobuddha,4.5631,Moderate,6.2
+Criterion weights,Aspect −20%,4_Satpane_Krishi_Farm,6.4903,High,23.3
+Criterion weights,Aspect −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4889,Moderate,5.8
+Criterion weights,Aspect −20%,6_Sitaram_Furniture_and_Bee_Industry,4.7596,Moderate,7.0
+Criterion weights,Aspect −20%,7_Dhungkharka,3.8207,Low,2.3
+Criterion weights,Aspect −10%,1_Mandandeupur,4.1794,Low,3.8
+Criterion weights,Aspect −10%,2_Jyamdi,7.2795,High,61.9
+Criterion weights,Aspect −10%,3_Namobuddha,4.5989,Moderate,6.2
+Criterion weights,Aspect −10%,4_Satpane_Krishi_Farm,6.4852,High,23.0
+Criterion weights,Aspect −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.515,Moderate,5.8
+Criterion weights,Aspect −10%,6_Sitaram_Furniture_and_Bee_Industry,4.7725,Moderate,7.0
+Criterion weights,Aspect −10%,7_Dhungkharka,3.8642,Low,2.4
+Criterion weights,Aspect +10%,1_Mandandeupur,4.2597,Moderate,4.0
+Criterion weights,Aspect +10%,2_Jyamdi,7.2526,High,60.6
+Criterion weights,Aspect +10%,3_Namobuddha,4.6703,Moderate,6.3
+Criterion weights,Aspect +10%,4_Satpane_Krishi_Farm,6.475,High,22.0
+Criterion weights,Aspect +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5672,Moderate,5.8
+Criterion weights,Aspect +10%,6_Sitaram_Furniture_and_Bee_Industry,4.7983,Moderate,6.8
+Criterion weights,Aspect +10%,7_Dhungkharka,3.9511,Low,2.5
+Criterion weights,Aspect +20%,1_Mandandeupur,4.2998,Moderate,4.0
+Criterion weights,Aspect +20%,2_Jyamdi,7.2391,High,60.0
+Criterion weights,Aspect +20%,3_Namobuddha,4.7061,Moderate,6.3
+Criterion weights,Aspect +20%,4_Satpane_Krishi_Farm,6.4699,High,21.5
+Criterion weights,Aspect +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5933,Moderate,5.8
+Criterion weights,Aspect +20%,6_Sitaram_Furniture_and_Bee_Industry,4.8112,Moderate,6.8
+Criterion weights,Aspect +20%,7_Dhungkharka,3.9945,Low,2.5
+Criterion weights,Aspect +30%,1_Mandandeupur,4.34,Moderate,4.1
+Criterion weights,Aspect +30%,2_Jyamdi,7.2257,High,59.4
+Criterion weights,Aspect +30%,3_Namobuddha,4.7418,Moderate,6.3
+Criterion weights,Aspect +30%,4_Satpane_Krishi_Farm,6.4648,High,21.0
+Criterion weights,Aspect +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6194,Moderate,5.7
+Criterion weights,Aspect +30%,6_Sitaram_Furniture_and_Bee_Industry,4.8241,Moderate,6.7
+Criterion weights,Aspect +30%,7_Dhungkharka,4.038,Low,2.6
+Criterion weights,Slope −30%,1_Mandandeupur,4.1522,Low,3.8
+Criterion weights,Slope −30%,2_Jyamdi,7.3451,High,61.5
+Criterion weights,Slope −30%,3_Namobuddha,4.5531,Moderate,6.2
+Criterion weights,Slope −30%,4_Satpane_Krishi_Farm,6.4433,High,19.1
+Criterion weights,Slope −30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4331,Moderate,5.5
+Criterion weights,Slope −30%,6_Sitaram_Furniture_and_Bee_Industry,4.6833,Moderate,6.8
+Criterion weights,Slope −30%,7_Dhungkharka,3.8569,Low,2.4
+Criterion weights,Slope −20%,1_Mandandeupur,4.1746,Low,3.8
+Criterion weights,Slope −20%,2_Jyamdi,7.3188,High,61.4
+Criterion weights,Slope −20%,3_Namobuddha,4.5802,Moderate,6.2
+Criterion weights,Slope −20%,4_Satpane_Krishi_Farm,6.4556,High,20.2
+Criterion weights,Slope −20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4691,Moderate,5.6
+Criterion weights,Slope −20%,6_Sitaram_Furniture_and_Bee_Industry,4.7174,Moderate,6.9
+Criterion weights,Slope −20%,7_Dhungkharka,3.8738,Low,2.4
+Criterion weights,Slope −10%,1_Mandandeupur,4.1971,Low,3.9
+Criterion weights,Slope −10%,2_Jyamdi,7.2924,High,61.3
+Criterion weights,Slope −10%,3_Namobuddha,4.6074,Moderate,6.2
+Criterion weights,Slope −10%,4_Satpane_Krishi_Farm,6.4678,High,21.5
+Criterion weights,Slope −10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5051,Moderate,5.7
+Criterion weights,Slope −10%,6_Sitaram_Furniture_and_Bee_Industry,4.7514,Moderate,6.9
+Criterion weights,Slope −10%,7_Dhungkharka,3.8907,Low,2.4
+Criterion weights,Slope +10%,1_Mandandeupur,4.242,Moderate,3.9
+Criterion weights,Slope +10%,2_Jyamdi,7.2396,High,61.2
+Criterion weights,Slope +10%,3_Namobuddha,4.6618,Moderate,6.3
+Criterion weights,Slope +10%,4_Satpane_Krishi_Farm,6.4924,High,23.6
+Criterion weights,Slope +10%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5771,Moderate,5.8
+Criterion weights,Slope +10%,6_Sitaram_Furniture_and_Bee_Industry,4.8195,Moderate,7.0
+Criterion weights,Slope +10%,7_Dhungkharka,3.9245,Low,2.4
+Criterion weights,Slope +20%,1_Mandandeupur,4.2644,Moderate,4.0
+Criterion weights,Slope +20%,2_Jyamdi,7.2133,High,61.4
+Criterion weights,Slope +20%,3_Namobuddha,4.6889,Moderate,6.3
+Criterion weights,Slope +20%,4_Satpane_Krishi_Farm,6.5047,High,24.7
+Criterion weights,Slope +20%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6131,Moderate,5.9
+Criterion weights,Slope +20%,6_Sitaram_Furniture_and_Bee_Industry,4.8535,Moderate,7.0
+Criterion weights,Slope +20%,7_Dhungkharka,3.9414,Low,2.4
+Criterion weights,Slope +30%,1_Mandandeupur,4.2869,Moderate,3.9
+Criterion weights,Slope +30%,2_Jyamdi,7.1869,High,61.5
+Criterion weights,Slope +30%,3_Namobuddha,4.7161,Moderate,6.3
+Criterion weights,Slope +30%,4_Satpane_Krishi_Farm,6.5169,High,26.5
+Criterion weights,Slope +30%,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6491,Moderate,5.9
+Criterion weights,Slope +30%,6_Sitaram_Furniture_and_Bee_Industry,4.8875,Moderate,7.1
+Criterion weights,Slope +30%,7_Dhungkharka,3.9583,Low,2.4
+Criterion weights,Remove land use/land cover,1_Mandandeupur,7.323,High,82.6
+Criterion weights,Remove land use/land cover,2_Jyamdi,5.5945,Moderate,27.4
+Criterion weights,Remove land use/land cover,3_Namobuddha,8.1382,Very High,96.8
+Criterion weights,Remove land use/land cover,4_Satpane_Krishi_Farm,5.9789,High,40.4
+Criterion weights,Remove land use/land cover,5_Shree_Bhagwati_Beekeeping_Farmers_Group,7.9545,Very High,94.9
+Criterion weights,Remove land use/land cover,6_Sitaram_Furniture_and_Bee_Industry,8.4344,Very High,98.8
+Criterion weights,Remove land use/land cover,7_Dhungkharka,6.7104,High,64.8
+Criterion weights,Remove distance to stream,1_Mandandeupur,3.9439,Low,4.1
+Criterion weights,Remove distance to stream,2_Jyamdi,8.236,Very High,90.8
+Criterion weights,Remove distance to stream,3_Namobuddha,4.2684,Moderate,6.9
+Criterion weights,Remove distance to stream,4_Satpane_Krishi_Farm,7.3284,High,53.1
+Criterion weights,Remove distance to stream,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.0056,Low,4.9
+Criterion weights,Remove distance to stream,6_Sitaram_Furniture_and_Bee_Industry,4.133,Low,6.0
+Criterion weights,Remove distance to stream,7_Dhungkharka,3.7385,Low,2.0
+Criterion weights,Remove elevation,1_Mandandeupur,3.8998,Low,4.2
+Criterion weights,Remove elevation,2_Jyamdi,7.0666,High,52.3
+Criterion weights,Remove elevation,3_Namobuddha,4.1326,Low,5.5
+Criterion weights,Remove elevation,4_Satpane_Krishi_Farm,6.3053,High,21.0
+Criterion weights,Remove elevation,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.2583,Moderate,6.1
+Criterion weights,Remove elevation,6_Sitaram_Furniture_and_Bee_Industry,4.3007,Moderate,6.4
+Criterion weights,Remove elevation,7_Dhungkharka,3.667,Low,3.2
+Criterion weights,Remove distance to road,1_Mandandeupur,3.6809,Low,3.8
+Criterion weights,Remove distance to road,2_Jyamdi,7.0706,High,45.6
+Criterion weights,Remove distance to road,3_Namobuddha,4.1427,Low,6.1
+Criterion weights,Remove distance to road,4_Satpane_Krishi_Farm,6.1962,High,14.2
+Criterion weights,Remove distance to road,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.0387,Low,5.6
+Criterion weights,Remove distance to road,6_Sitaram_Furniture_and_Bee_Industry,4.3105,Moderate,6.9
+Criterion weights,Remove distance to road,7_Dhungkharka,3.3338,Low,2.3
+Criterion weights,Remove aspect,1_Mandandeupur,3.8181,Low,3.4
+Criterion weights,Remove aspect,2_Jyamdi,7.4004,Very High,66.2
+Criterion weights,Remove aspect,3_Namobuddha,4.2772,Moderate,5.8
+Criterion weights,Remove aspect,4_Satpane_Krishi_Farm,6.5311,High,27.7
+Criterion weights,Remove aspect,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.28,Moderate,5.9
+Criterion weights,Remove aspect,6_Sitaram_Furniture_and_Bee_Industry,4.6565,Moderate,7.3
+Criterion weights,Remove aspect,7_Dhungkharka,3.4731,Low,2.0
+Criterion weights,Remove slope,1_Mandandeupur,3.995,Low,3.7
+Criterion weights,Remove slope,2_Jyamdi,7.5298,Very High,62.0
+Criterion weights,Remove slope,3_Namobuddha,4.3628,Moderate,6.0
+Criterion weights,Remove slope,4_Satpane_Krishi_Farm,6.3574,High,13.6
+Criterion weights,Remove slope,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.181,Low,4.8
+Criterion weights,Remove slope,6_Sitaram_Furniture_and_Bee_Industry,4.4451,Moderate,6.5
+Criterion weights,Remove slope,7_Dhungkharka,3.7386,Low,2.4
+Criterion weights,Land use/land cover at 90% lower bound (0.412),1_Mandandeupur,4.7174,Moderate,4.0
+Criterion weights,Land use/land cover at 90% lower bound (0.412),2_Jyamdi,6.9978,High,54.9
+Criterion weights,Land use/land cover at 90% lower bound (0.412),3_Namobuddha,5.1967,Moderate,6.5
+Criterion weights,Land use/land cover at 90% lower bound (0.412),4_Satpane_Krishi_Farm,6.3997,High,25.3
+Criterion weights,Land use/land cover at 90% lower bound (0.412),5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.0887,Moderate,6.0
+Criterion weights,Land use/land cover at 90% lower bound (0.412),6_Sitaram_Furniture_and_Bee_Industry,5.3708,Moderate,7.5
+Criterion weights,Land use/land cover at 90% lower bound (0.412),7_Dhungkharka,4.3573,Moderate,2.4
+Criterion weights,Land use/land cover at 90% upper bound (0.561),1_Mandandeupur,3.7754,Low,3.9
+Criterion weights,Land use/land cover at 90% upper bound (0.561),2_Jyamdi,7.5052,Very High,65.2
+Criterion weights,Land use/land cover at 90% upper bound (0.561),3_Namobuddha,4.1332,Low,6.2
+Criterion weights,Land use/land cover at 90% upper bound (0.561),4_Satpane_Krishi_Farm,6.5518,High,20.8
+Criterion weights,Land use/land cover at 90% upper bound (0.561),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.0526,Low,5.7
+Criterion weights,Land use/land cover at 90% upper bound (0.561),6_Sitaram_Furniture_and_Bee_Industry,4.2633,Moderate,6.9
+Criterion weights,Land use/land cover at 90% upper bound (0.561),7_Dhungkharka,3.5065,Low,2.4
+Criterion weights,Distance to stream at 90% lower bound (0.104),1_Mandandeupur,4.1572,Low,4.0
+Criterion weights,Distance to stream at 90% lower bound (0.104),2_Jyamdi,7.4853,Very High,69.2
+Criterion weights,Distance to stream at 90% lower bound (0.104),3_Namobuddha,4.5518,Moderate,6.5
+Criterion weights,Distance to stream at 90% lower bound (0.104),4_Satpane_Krishi_Farm,6.6719,High,26.8
+Criterion weights,Distance to stream at 90% lower bound (0.104),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.42,Moderate,5.7
+Criterion weights,Distance to stream at 90% lower bound (0.104),6_Sitaram_Furniture_and_Bee_Industry,4.6379,Moderate,6.9
+Criterion weights,Distance to stream at 90% lower bound (0.104),7_Dhungkharka,3.8694,Low,2.3
+Criterion weights,Distance to stream at 90% upper bound (0.165),1_Mandandeupur,4.2832,Moderate,3.8
+Criterion weights,Distance to stream at 90% upper bound (0.165),2_Jyamdi,7.0418,High,52.2
+Criterion weights,Distance to stream at 90% upper bound (0.165),3_Namobuddha,4.7192,Moderate,6.0
+Criterion weights,Distance to stream at 90% upper bound (0.165),4_Satpane_Krishi_Farm,6.284,High,19.6
+Criterion weights,Distance to stream at 90% upper bound (0.165),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6649,Moderate,5.8
+Criterion weights,Distance to stream at 90% upper bound (0.165),6_Sitaram_Furniture_and_Bee_Industry,4.9362,Moderate,7.0
+Criterion weights,Distance to stream at 90% upper bound (0.165),7_Dhungkharka,3.9467,Low,2.5
+Criterion weights,Elevation at 90% lower bound (0.079),1_Mandandeupur,4.1462,Low,4.0
+Criterion weights,Elevation at 90% lower bound (0.079),2_Jyamdi,7.2203,High,59.3
+Criterion weights,Elevation at 90% lower bound (0.079),3_Namobuddha,4.5194,Moderate,6.1
+Criterion weights,Elevation at 90% lower bound (0.079),4_Satpane_Krishi_Farm,6.44,High,22.1
+Criterion weights,Elevation at 90% lower bound (0.079),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4762,Moderate,5.9
+Criterion weights,Elevation at 90% lower bound (0.079),6_Sitaram_Furniture_and_Bee_Industry,4.6742,Moderate,6.9
+Criterion weights,Elevation at 90% lower bound (0.079),7_Dhungkharka,3.8524,Low,2.6
+Criterion weights,Elevation at 90% upper bound (0.124),1_Mandandeupur,4.283,Moderate,3.8
+Criterion weights,Elevation at 90% upper bound (0.124),2_Jyamdi,7.3056,High,62.9
+Criterion weights,Elevation at 90% upper bound (0.124),3_Namobuddha,4.7342,Moderate,6.4
+Criterion weights,Elevation at 90% upper bound (0.124),4_Satpane_Krishi_Farm,6.5148,High,23.0
+Criterion weights,Elevation at 90% upper bound (0.124),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5972,Moderate,5.7
+Criterion weights,Elevation at 90% upper bound (0.124),6_Sitaram_Furniture_and_Bee_Industry,4.8816,Moderate,7.0
+Criterion weights,Elevation at 90% upper bound (0.124),7_Dhungkharka,3.9553,Low,2.2
+Criterion weights,Distance to road at 90% lower bound (0.065),1_Mandandeupur,4.0259,Low,3.9
+Criterion weights,Distance to road at 90% lower bound (0.065),2_Jyamdi,7.1958,High,55.2
+Criterion weights,Distance to road at 90% lower bound (0.065),3_Namobuddha,4.4577,Moderate,6.2
+Criterion weights,Distance to road at 90% lower bound (0.065),4_Satpane_Krishi_Farm,6.378,High,18.0
+Criterion weights,Distance to road at 90% lower bound (0.065),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.3604,Moderate,5.7
+Criterion weights,Distance to road at 90% lower bound (0.065),6_Sitaram_Furniture_and_Bee_Industry,4.6147,Moderate,6.9
+Criterion weights,Distance to road at 90% lower bound (0.065),7_Dhungkharka,3.7013,Low,2.4
+Criterion weights,Distance to road at 90% upper bound (0.153),1_Mandandeupur,4.4932,Moderate,4.0
+Criterion weights,Distance to road at 90% upper bound (0.153),2_Jyamdi,7.3653,High,67.7
+Criterion weights,Distance to road at 90% upper bound (0.153),3_Namobuddha,4.8845,Moderate,6.3
+Criterion weights,Distance to road at 90% upper bound (0.153),4_Satpane_Krishi_Farm,6.6243,High,30.7
+Criterion weights,Distance to road at 90% upper bound (0.153),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.7963,Moderate,5.9
+Criterion weights,Distance to road at 90% upper bound (0.153),6_Sitaram_Furniture_and_Bee_Industry,5.0267,Moderate,7.0
+Criterion weights,Distance to road at 90% upper bound (0.153),7_Dhungkharka,4.1991,Low,2.5
+Criterion weights,Aspect at 90% lower bound (0.056),1_Mandandeupur,4.0516,Low,3.6
+Criterion weights,Aspect at 90% lower bound (0.056),2_Jyamdi,7.3223,High,63.5
+Criterion weights,Aspect at 90% lower bound (0.056),3_Namobuddha,4.4851,Moderate,6.1
+Criterion weights,Aspect at 90% lower bound (0.056),4_Satpane_Krishi_Farm,6.5014,High,24.7
+Criterion weights,Aspect at 90% lower bound (0.056),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.4318,Moderate,5.8
+Criterion weights,Aspect at 90% lower bound (0.056),6_Sitaram_Furniture_and_Bee_Industry,4.7315,Moderate,7.1
+Criterion weights,Aspect at 90% lower bound (0.056),7_Dhungkharka,3.7258,Low,2.2
+Criterion weights,Aspect at 90% upper bound (0.152),1_Mandandeupur,4.4543,Moderate,4.3
+Criterion weights,Aspect at 90% upper bound (0.152),2_Jyamdi,7.1874,High,57.5
+Criterion weights,Aspect at 90% upper bound (0.152),3_Namobuddha,4.8436,Moderate,6.4
+Criterion weights,Aspect at 90% upper bound (0.152),4_Satpane_Krishi_Farm,6.4503,High,19.6
+Criterion weights,Aspect at 90% upper bound (0.152),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6938,Moderate,5.7
+Criterion weights,Aspect at 90% upper bound (0.152),6_Sitaram_Furniture_and_Bee_Industry,4.8609,Moderate,6.5
+Criterion weights,Aspect at 90% upper bound (0.152),7_Dhungkharka,4.1618,Low,2.8
+Criterion weights,Slope at 90% lower bound (0.050),1_Mandandeupur,4.1459,Low,3.8
+Criterion weights,Slope at 90% lower bound (0.050),2_Jyamdi,7.3525,High,61.5
+Criterion weights,Slope at 90% lower bound (0.050),3_Namobuddha,4.5455,Moderate,6.2
+Criterion weights,Slope at 90% lower bound (0.050),4_Satpane_Krishi_Farm,6.4398,High,18.8
+Criterion weights,Slope at 90% lower bound (0.050),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.423,Moderate,5.5
+Criterion weights,Slope at 90% lower bound (0.050),6_Sitaram_Furniture_and_Bee_Industry,4.6738,Moderate,6.8
+Criterion weights,Slope at 90% lower bound (0.050),7_Dhungkharka,3.8522,Low,2.4
+Criterion weights,Slope at 90% upper bound (0.110),1_Mandandeupur,4.3261,Moderate,4.0
+Criterion weights,Slope at 90% upper bound (0.110),2_Jyamdi,7.1408,High,61.0
+Criterion weights,Slope at 90% upper bound (0.110),3_Namobuddha,4.7636,Moderate,6.3
+Criterion weights,Slope at 90% upper bound (0.110),4_Satpane_Krishi_Farm,6.5384,High,28.9
+Criterion weights,Slope at 90% upper bound (0.110),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.712,Moderate,6.0
+Criterion weights,Slope at 90% upper bound (0.110),6_Sitaram_Furniture_and_Bee_Industry,4.9469,Moderate,7.1
+Criterion weights,Slope at 90% upper bound (0.110),7_Dhungkharka,3.9878,Low,2.4
+Criterion weights,Equal weights,1_Mandandeupur,6.3333,High,39.4
+Criterion weights,Equal weights,2_Jyamdi,6.3333,High,47.0
+Criterion weights,Equal weights,3_Namobuddha,7.0,High,71.7
+Criterion weights,Equal weights,4_Satpane_Krishi_Farm,6.5,High,47.7
+Criterion weights,Equal weights,5_Shree_Bhagwati_Beekeeping_Farmers_Group,6.8333,High,63.9
+Criterion weights,Equal weights,6_Sitaram_Furniture_and_Bee_Industry,7.1667,High,83.7
+Criterion weights,Equal weights,7_Dhungkharka,5.8333,High,21.1
+Criterion weights,Rank-order centroid (ROC),1_Mandandeupur,4.575,Moderate,3.4
+Criterion weights,Rank-order centroid (ROC),2_Jyamdi,6.7444,High,41.5
+Criterion weights,Rank-order centroid (ROC),3_Namobuddha,5.1611,Moderate,6.3
+Criterion weights,Rank-order centroid (ROC),4_Satpane_Krishi_Farm,5.8806,High,15.1
+Criterion weights,Rank-order centroid (ROC),5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.0528,Moderate,5.6
+Criterion weights,Rank-order centroid (ROC),6_Sitaram_Furniture_and_Bee_Industry,5.55,Moderate,10.0
+Criterion weights,Rank-order centroid (ROC),7_Dhungkharka,4.1472,Low,2.2
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,1_Mandandeupur,5.2012,Moderate,3.5
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,2_Jyamdi,6.7752,High,48.0
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,3_Namobuddha,5.3708,Moderate,4.5
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,4_Satpane_Krishi_Farm,5.9893,High,12.7
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.2773,Moderate,3.9
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,6_Sitaram_Furniture_and_Bee_Industry,5.5217,Moderate,5.7
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,7_Dhungkharka,5.1347,Moderate,3.1
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),1_Mandandeupur,4.5725,Moderate,4.3
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),2_Jyamdi,6.9359,High,74.1
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),3_Namobuddha,4.6071,Moderate,4.5
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),4_Satpane_Krishi_Farm,6.3474,High,36.2
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6791,Moderate,5.1
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),6_Sitaram_Furniture_and_Bee_Industry,4.9721,Moderate,7.1
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),7_Dhungkharka,4.316,Moderate,2.5
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,1_Mandandeupur,4.5725,Moderate,4.3
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,2_Jyamdi,6.8062,High,66.0
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,3_Namobuddha,4.6071,Moderate,4.6
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,4_Satpane_Krishi_Farm,6.3474,High,36.1
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5493,Moderate,4.1
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,6_Sitaram_Furniture_and_Bee_Industry,4.9721,Moderate,7.1
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,7_Dhungkharka,4.316,Moderate,2.5
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),1_Mandandeupur,4.9619,Moderate,6.7
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),2_Jyamdi,7.0712,High,82.1
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),3_Namobuddha,4.6071,Moderate,4.0
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),4_Satpane_Krishi_Farm,6.2176,High,29.3
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.9386,Moderate,6.5
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),6_Sitaram_Furniture_and_Bee_Industry,4.9666,Moderate,6.7
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),7_Dhungkharka,4.3106,Moderate,2.1
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,1_Mandandeupur,4.5725,Moderate,3.6
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,2_Jyamdi,7.0712,High,77.6
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,3_Namobuddha,4.8776,Moderate,5.6
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,4_Satpane_Krishi_Farm,6.4827,High,39.5
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.6791,Moderate,4.3
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,6_Sitaram_Furniture_and_Bee_Industry,5.2426,Moderate,7.6
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,7_Dhungkharka,4.4512,Moderate,2.7
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",1_Mandandeupur,4.2195,Moderate,3.9
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",2_Jyamdi,6.2844,High,34.8
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",3_Namobuddha,4.6346,Moderate,6.2
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",4_Satpane_Krishi_Farm,6.4801,High,47.1
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5411,Moderate,5.8
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",6_Sitaram_Furniture_and_Bee_Industry,4.7854,Moderate,6.9
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",7_Dhungkharka,3.9076,Low,2.4
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",1_Mandandeupur,4.2195,Moderate,5.1
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",2_Jyamdi,5.3027,Moderate,29.8
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",3_Namobuddha,4.6346,Moderate,11.3
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",4_Satpane_Krishi_Farm,6.4801,High,72.2
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.5411,Moderate,9.7
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",6_Sitaram_Furniture_and_Bee_Industry,4.7854,Moderate,14.2
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",7_Dhungkharka,3.9076,Low,2.6
+Neighborhood land cover,Neighborhood land cover: 1 km radius,1_Mandandeupur,6.2863,High,12.5
+Neighborhood land cover,Neighborhood land cover: 1 km radius,2_Jyamdi,6.5816,High,25.7
+Neighborhood land cover,Neighborhood land cover: 1 km radius,3_Namobuddha,6.2195,High,10.4
+Neighborhood land cover,Neighborhood land cover: 1 km radius,4_Satpane_Krishi_Farm,7.0065,High,55.0
+Neighborhood land cover,Neighborhood land cover: 1 km radius,5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.5026,Moderate,2.3
+Neighborhood land cover,Neighborhood land cover: 1 km radius,6_Sitaram_Furniture_and_Bee_Industry,5.2921,Moderate,1.5
+Neighborhood land cover,Neighborhood land cover: 1 km radius,7_Dhungkharka,6.3671,High,15.4
+Neighborhood land cover,Neighborhood land cover: 3 km radius,1_Mandandeupur,6.7859,High,39.9
+Neighborhood land cover,Neighborhood land cover: 3 km radius,2_Jyamdi,6.4435,High,18.8
+Neighborhood land cover,Neighborhood land cover: 3 km radius,3_Namobuddha,7.5312,Very High,87.9
+Neighborhood land cover,Neighborhood land cover: 3 km radius,4_Satpane_Krishi_Farm,6.7681,High,38.7
+Neighborhood land cover,Neighborhood land cover: 3 km radius,5_Shree_Bhagwati_Beekeeping_Farmers_Group,6.6273,High,29.2
+Neighborhood land cover,Neighborhood land cover: 3 km radius,6_Sitaram_Furniture_and_Bee_Industry,6.7805,High,39.5
+Neighborhood land cover,Neighborhood land cover: 3 km radius,7_Dhungkharka,7.357,High,79.4

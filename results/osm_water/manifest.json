@@ -1,0 +1,158 @@
+{
+ "run_utc": "2026-12-11T01:26:14+00:00",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "rasterio": "1.5.2",
+ "inputs": {
+  "LULC": {
+   "file": "../data/standardised/LULC.tif",
+   "sha256": "146592e889bcbfd111926d1be59501390c2701f3bcc2c59f85f362df88f4e223"
+  },
+  "WATER": {
+   "file": "../data/standardised/WATER_OSM.tif",
+   "sha256": "86802a47e4b47438fc4a409b4e722aa31b6a38ea2b2807c35e567a26263d25cd"
+  },
+  "ELEV": {
+   "file": "../data/standardised/ELEV.tif",
+   "sha256": "9c0a15ba3bc4898a24bed7aebb100d47168d37d44971b52fdf2e78cecd9e9080"
+  },
+  "ROAD": {
+   "file": "../data/standardised/ROAD.tif",
+   "sha256": "be3515ee34906f59eccb3f94c426d274254966caf1463c6f5a81b209179d22e0"
+  },
+  "ASPECT": {
+   "file": "../data/standardised/ASPECT.tif",
+   "sha256": "032a4b1416e3e28df9adac70511a1eb6cfedc483c19697a50641531dee69924d"
+  },
+  "SLOPE": {
+   "file": "../data/standardised/SLOPE.tif",
+   "sha256": "91453377f8b3c9493d1e4034f70a273a76329f629b807e89c3cb35a95b359c28"
+  },
+  "LULC_L1": {
+   "file": "../data/standardised/LULC_L1.tif",
+   "sha256": "27d6b2ee8f31d77c3e0a574930a31356d35656df711ab7314de9785a7f2d8608"
+  },
+  "LULC_L2": {
+   "file": "../data/standardised/LULC_L2.tif",
+   "sha256": "8436f971c2b8ea3828cc277796bd38a3c2aa7689b1d312595e1551363b15dbce"
+  },
+  "LULC_N1KM": {
+   "file": "../data/standardised/LULC_N1KM.tif",
+   "sha256": "fd7c1c0d1b20176ff4c000a3ced0adfaf5d0cf34aca7e623e3e2d28ffd89479d"
+  },
+  "LULC_N3KM": {
+   "file": "../data/standardised/LULC_N3KM.tif",
+   "sha256": "88438dc07d7623cb7f5064e0fe3f49fc6214dd7d844b47e8471eb27e91d51464"
+  },
+  "AIRT": {
+   "file": "../data/standardised/AIRT_1991_2020.tif",
+   "sha256": "955f894bd12671c394cc654ed30c1adf767bd276fe993557b55529dfd5e77197"
+  },
+  "PREC": {
+   "file": "../data/standardised/PREC_1991_2020.tif",
+   "sha256": "5553b9c8a6e7e96caebdc82fbfcd8e8043c3f34ce717bb069228048aa9ea06dc"
+  },
+  "AIRT_WC": {
+   "file": "../data/standardised/AIRT_WC1960_1990.tif",
+   "sha256": "ec7a9cc86e558e45b56a20632b252d128cf9eea656411a2d6f79dec0a9e506fe"
+  },
+  "PREC_WC": {
+   "file": "../data/standardised/PREC_WC1960_1990.tif",
+   "sha256": "cffc92c184b406f5c2d2897be2e8f2d926e2ac0f5e0b3a0b8f73860ed9d48554"
+  },
+  "AIRT_TC": {
+   "file": "../data/standardised/AIRT_TC1991_2020.tif",
+   "sha256": "105b937466eb862d5b1f52c21c39b27a43947b72222c7eec972ede15f3e90fa7"
+  },
+  "PREC_TC": {
+   "file": "../data/standardised/PREC_TC1991_2020.tif",
+   "sha256": "575b51947a8528b2008b85f23296f41b3d6cd9ade64ed663dc587b8e217b28e7"
+  },
+  "LST": {
+   "file": "../data/standardised/LST.tif",
+   "sha256": "057b258057f4309f0bdbc9af8a352a85efe34d8fb941355b9911e6dbdf7836ab"
+  },
+  "NDVI": {
+   "file": "../data/standardised/NDVI.tif",
+   "sha256": "01f7c039a3cc73f032e42b23760d93e896e03be368ab0c1a6ff643e95d8b2560"
+  },
+  "WATER_MERIT": {
+   "file": "../data/standardised/WATER_MERIT.tif",
+   "sha256": "5e3107003f68771c47a2a4c608f91847b0274b62badd892448c7e694050ecff5"
+  }
+ },
+ "weights": {
+  "LULC": 0.4908237629144843,
+  "WATER": 0.13405033726546847,
+  "ELEV": 0.10314240862284013,
+  "ROAD": 0.10126808507622108,
+  "ASPECT": 0.09599354323055703,
+  "SLOPE": 0.07472186289042898
+ },
+ "breaks": [
+  1.0,
+  2.6,
+  4.2,
+  5.8,
+  7.4,
+  9.0
+ ],
+ "cells": 13926106,
+ "cell_km2": 0.0001,
+ "area_km2": 1392.6106,
+ "score": {
+  "min": 2.330136621953396,
+  "max": 9.0,
+  "mean": 6.733328431918695,
+  "sd": 0.9795953035355297,
+  "median": 6.91019329790183
+ },
+ "class_pixels": {
+  "Very Low": 93,
+  "Low": 649466,
+  "Moderate": 691022,
+  "High": 9649879,
+  "Very High": 2935646
+ },
+ "class_pct": {
+  "Very Low": 0.0006678105135778803,
+  "Low": 4.663658311950233,
+  "Moderate": 4.962061900146387,
+  "High": 69.29344785972475,
+  "Very High": 21.080164117665053
+ },
+ "high_plus_very_high_pct": 90.3736119773898,
+ "classification_methods": [
+  [
+   "Fixed 1-9 equal interval (primary)",
+   "1.0000 / 2.6000 / 4.2000 / 5.8000 / 7.4000 / 9.0000",
+   90.37,
+   100.0,
+   1.0
+  ],
+  [
+   "Observed-range equal interval",
+   "2.3301 / 3.6641 / 4.9981 / 6.3321 / 7.6660 / 9.0000",
+   77.29,
+   71.83,
+   0.756
+  ],
+  [
+   "Quantile (quintiles)",
+   "2.3301 / 6.2742 / 6.6952 / 7.0859 / 7.4213 / 9.0000",
+   40.0,
+   38.91,
+   0.389
+  ]
+ ],
+ "scenario_count": 1,
+ "scenario_count_note": "includes the primary index as the reference",
+ "scenario_groups": {
+  "Reference": 1
+ },
+ "points": {
+  "n": 7,
+  "in_high_or_very_high": 2,
+  "median_percentile": 6.1
+ }
+}

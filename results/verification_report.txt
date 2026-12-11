@@ -1,0 +1,692 @@
+PASS  weights n_studies: got 13, expected 13
+PASS  weights n_pairs: got 80, expected 80
+PASS  weights n_boot: got 4996, expected 4996
+PASS  weights lulc_top_in: got 11, expected 11
+PASS  weights median-share rho: got 0.9047619047619048, expected 0.9047619047619048
+PASS  weights sum of six: got 0.7349797607585488, expected 0.7349797607585488
+PASS  weight pooled LULC: got 0.3607455318414983, expected 0.3607455318414983
+PASS  weight pooled TEMP: got 0.1352355408284747, expected 0.1352355408284747
+PASS  weight pooled PREC: got 0.1297846984129765, expected 0.1297846984129765
+PASS  weight pooled WATER: got 0.0985242848129768, expected 0.0985242848129768
+PASS  weight pooled ELEV: got 0.07580758281367551, expected 0.07580758281367551
+PASS  weight pooled SLOPE: got 0.05491905691064058, expected 0.05491905691064058
+PASS  weight pooled ASPECT: got 0.07055331143796022, expected 0.07055331143796022
+PASS  weight pooled ROAD: got 0.07442999294179733, expected 0.07442999294179733
+PASS  weight landscape LULC: got 0.4908237629144843, expected 0.4908237629144843
+PASS  weight landscape WATER: got 0.13405033726546847, expected 0.13405033726546847
+PASS  weight landscape ELEV: got 0.10314240862284013, expected 0.10314240862284013
+PASS  weight landscape SLOPE: got 0.07472186289042898, expected 0.07472186289042898
+PASS  weight landscape ASPECT: got 0.09599354323055703, expected 0.09599354323055703
+PASS  weight landscape ROAD: got 0.10126808507622108, expected 0.10126808507622108
+PASS  cells: got 13926106, expected 13926106
+PASS  area km2: got 1392.6106, expected 1392.6106
+PASS  score min: got 2.464186959218864, expected 2.464186959218864
+PASS  score max: got 9.0, expected 9.0
+PASS  score mean: got 6.905618863618245, expected 6.905618863618245
+PASS  score sd: got 0.9988709259656815, expected 0.9988709259656815
+PASS  score median: got 7.073460598707409, expected 7.073460598707409
+PASS  class pixels Very Low: got 50, expected 50
+PASS  class pixels Low: got 532185, expected 532185
+PASS  class pixels Moderate: got 707366, expected 707366
+PASS  class pixels High: got 8338560, expected 8338560
+PASS  class pixels Very High: got 4347945, expected 4347945
+PASS  High + Very High %: got 91.0987249414876, expected 91.0987249414876
+PASS  scenario count (incl. reference): got 66, expected 66
+PASS  scenario groups: got {'Reference': 1, 'Criterion weights': 56, 'Vegetation index': 1, 'Climate-inclusive': 4, 'Land-cover class scores': 2, 'Neighborhood land cover': 2}, expected {'Reference': 1, 'Criterion weights': 56, 'Vegetation index': 1, 'Climate-inclusive': 4, 'Land-cover class scores': 2, 'Neighborhood land cover': 2}
+PASS  stability all_mean_pct: got 87.8531494140625, expected 87.8531494140625
+PASS  stability all_ge90_pct: got 51.75598979355751, expected 51.75598979355751
+PASS  stability weights_mean_pct: got 91.36300659179688, expected 91.36300659179688
+PASS  stability weights_ge90_pct: got 71.22380082414999, expected 71.22380082414999
+PASS  score SD mean: got 0.36050501465797424, expected 0.36050501465797424
+PASS  score SD max: got 0.8825525045394897, expected 0.8825525045394897
+PASS  High + Very High range across scenarios: got [50.89, 97.41], expected [50.89, 97.41]
+PASS  scenarios listed: got ['Aspect +10%', 'Aspect +20%', 'Aspect +30%', 'Aspect at 90% lower bound (0.056)', 'Aspect at 90% upper bound (0.152)', 'Aspect −10%', 'Aspect −20%', 'Aspect −30%', 'Climate-inclusive: 1991–2020 normals (eight pooled weights)', 'Climate-inclusive: MODIS LST for temperature', 'Climate-inclusive: TerraClimate 1991–2020 (~4 km)', 'Climate-inclusive: WorldClim 1960–1990 normals', 'Distance to road +10%', 'Distance to road +20%', 'Distance to road +30%', 'Distance to road at 90% lower bound (0.065)', 'Distance to road at 90% upper bound (0.153)', 'Distance to road −10%', 'Distance to road −20%', 'Distance to road −30%', 'Distance to stream +10%', 'Distance to stream +20%', 'Distance to stream +30%', 'Distance to stream at 90% lower bound (0.104)', 'Distance to stream at 90% upper bound (0.165)', 'Distance to stream −10%', 'Distance to stream −20%', 'Distance to stream −30%', 'Elevation +10%', 'Elevation +20%', 'Elevation +30%', 'Elevation at 90% lower bound (0.079)', 'Elevation at 90% upper bound (0.124)', 'Elevation −10%', 'Elevation −20%', 'Elevation −30%', 'Equal weights', 'Land use/land cover +10%', 'Land use/land cover +20%', 'Land use/land cover +30%', 'Land use/land cover at 90% lower bound (0.412)', 'Land use/land cover at 90% upper bound (0.561)', 'Land use/land cover weight split 50:50 with NDVI', 'Land use/land cover −10%', 'Land use/land cover −20%', 'Land use/land cover −30%', 'Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)', 'Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)', 'Neighborhood land cover: 1 km radius', 'Neighborhood land cover: 3 km radius', 'Primary index (reference): six criteria, renormalized pooled weights', 'Rank-order centroid (ROC)', 'Remove aspect', 'Remove distance to road', 'Remove distance to stream', 'Remove elevation', 'Remove land use/land cover', 'Remove slope', 'Slope +10%', 'Slope +20%', 'Slope +30%', 'Slope at 90% lower bound (0.050)', 'Slope at 90% upper bound (0.110)', 'Slope −10%', 'Slope −20%', 'Slope −30%'], expected ['Aspect +10%', 'Aspect +20%', 'Aspect +30%', 'Aspect at 90% lower bound (0.056)', 'Aspect at 90% upper bound (0.152)', 'Aspect −10%', 'Aspect −20%', 'Aspect −30%', 'Climate-inclusive: 1991–2020 normals (eight pooled weights)', 'Climate-inclusive: MODIS LST for temperature', 'Climate-inclusive: TerraClimate 1991–2020 (~4 km)', 'Climate-inclusive: WorldClim 1960–1990 normals', 'Distance to road +10%', 'Distance to road +20%', 'Distance to road +30%', 'Distance to road at 90% lower bound (0.065)', 'Distance to road at 90% upper bound (0.153)', 'Distance to road −10%', 'Distance to road −20%', 'Distance to road −30%', 'Distance to stream +10%', 'Distance to stream +20%', 'Distance to stream +30%', 'Distance to stream at 90% lower bound (0.104)', 'Distance to stream at 90% upper bound (0.165)', 'Distance to stream −10%', 'Distance to stream −20%', 'Distance to stream −30%', 'Elevation +10%', 'Elevation +20%', 'Elevation +30%', 'Elevation at 90% lower bound (0.079)', 'Elevation at 90% upper bound (0.124)', 'Elevation −10%', 'Elevation −20%', 'Elevation −30%', 'Equal weights', 'Land use/land cover +10%', 'Land use/land cover +20%', 'Land use/land cover +30%', 'Land use/land cover at 90% lower bound (0.412)', 'Land use/land cover at 90% upper bound (0.561)', 'Land use/land cover weight split 50:50 with NDVI', 'Land use/land cover −10%', 'Land use/land cover −20%', 'Land use/land cover −30%', 'Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)', 'Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)', 'Neighborhood land cover: 1 km radius', 'Neighborhood land cover: 3 km radius', 'Primary index (reference): six criteria, renormalized pooled weights', 'Rank-order centroid (ROC)', 'Remove aspect', 'Remove distance to road', 'Remove distance to stream', 'Remove elevation', 'Remove land use/land cover', 'Remove slope', 'Slope +10%', 'Slope +20%', 'Slope +30%', 'Slope at 90% lower bound (0.050)', 'Slope at 90% upper bound (0.110)', 'Slope −10%', 'Slope −20%', 'Slope −30%']
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] spearman_r: got 1.0, expected 1.0
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] agreement_pct: got 100.0, expected 100.0
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] weighted_kappa: got 1.0, expected 1.0
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] changed_km2: got 0.0, expected 0.0
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] changed_pct: got 0.0, expected 0.0
+PASS  [Primary index (reference): six criteria, renormalized pooled weights] high_plus_very_high_pct: got 91.1, expected 91.1
+PASS  [Land use/land cover −30%] spearman_r: got 0.9278, expected 0.9278
+PASS  [Land use/land cover −30%] agreement_pct: got 75.85, expected 75.85
+PASS  [Land use/land cover −30%] weighted_kappa: got 0.715, expected 0.715
+PASS  [Land use/land cover −30%] changed_km2: got 336.27, expected 336.27
+PASS  [Land use/land cover −30%] changed_pct: got 24.15, expected 24.15
+PASS  [Land use/land cover −30%] high_plus_very_high_pct: got 86.64, expected 86.64
+PASS  [Land use/land cover −20%] spearman_r: got 0.9662, expected 0.9662
+PASS  [Land use/land cover −20%] agreement_pct: got 83.92, expected 83.92
+PASS  [Land use/land cover −20%] weighted_kappa: got 0.815, expected 0.815
+PASS  [Land use/land cover −20%] changed_km2: got 223.93, expected 223.93
+PASS  [Land use/land cover −20%] changed_pct: got 16.08, expected 16.08
+PASS  [Land use/land cover −20%] high_plus_very_high_pct: got 88.29, expected 88.29
+PASS  [Land use/land cover −10%] spearman_r: got 0.9913, expected 0.9913
+PASS  [Land use/land cover −10%] agreement_pct: got 91.6, expected 91.6
+PASS  [Land use/land cover −10%] weighted_kappa: got 0.907, expected 0.907
+PASS  [Land use/land cover −10%] changed_km2: got 116.95, expected 116.95
+PASS  [Land use/land cover −10%] changed_pct: got 8.4, expected 8.4
+PASS  [Land use/land cover −10%] high_plus_very_high_pct: got 90.12, expected 90.12
+PASS  [Land use/land cover +10%] spearman_r: got 0.9915, expected 0.9915
+PASS  [Land use/land cover +10%] agreement_pct: got 90.28, expected 90.28
+PASS  [Land use/land cover +10%] weighted_kappa: got 0.909, expected 0.909
+PASS  [Land use/land cover +10%] changed_km2: got 135.42, expected 135.42
+PASS  [Land use/land cover +10%] changed_pct: got 9.72, expected 9.72
+PASS  [Land use/land cover +10%] high_plus_very_high_pct: got 91.44, expected 91.44
+PASS  [Land use/land cover +20%] spearman_r: got 0.9693, expected 0.9693
+PASS  [Land use/land cover +20%] agreement_pct: got 80.32, expected 80.32
+PASS  [Land use/land cover +20%] weighted_kappa: got 0.83, expected 0.83
+PASS  [Land use/land cover +20%] changed_km2: got 274.03, expected 274.03
+PASS  [Land use/land cover +20%] changed_pct: got 19.68, expected 19.68
+PASS  [Land use/land cover +20%] high_plus_very_high_pct: got 91.61, expected 91.61
+PASS  [Land use/land cover +30%] spearman_r: got 0.9427, expected 0.9427
+PASS  [Land use/land cover +30%] agreement_pct: got 73.07, expected 73.07
+PASS  [Land use/land cover +30%] weighted_kappa: got 0.777, expected 0.777
+PASS  [Land use/land cover +30%] changed_km2: got 374.98, expected 374.98
+PASS  [Land use/land cover +30%] changed_pct: got 26.93, expected 26.93
+PASS  [Land use/land cover +30%] high_plus_very_high_pct: got 91.56, expected 91.56
+PASS  [Distance to stream −30%] spearman_r: got 0.9842, expected 0.9842
+PASS  [Distance to stream −30%] agreement_pct: got 91.45, expected 91.45
+PASS  [Distance to stream −30%] weighted_kappa: got 0.915, expected 0.915
+PASS  [Distance to stream −30%] changed_km2: got 119.1, expected 119.1
+PASS  [Distance to stream −30%] changed_pct: got 8.55, expected 8.55
+PASS  [Distance to stream −30%] high_plus_very_high_pct: got 91.64, expected 91.64
+PASS  [Distance to stream −20%] spearman_r: got 0.993, expected 0.993
+PASS  [Distance to stream −20%] agreement_pct: got 94.6, expected 94.6
+PASS  [Distance to stream −20%] weighted_kappa: got 0.945, expected 0.945
+PASS  [Distance to stream −20%] changed_km2: got 75.27, expected 75.27
+PASS  [Distance to stream −20%] changed_pct: got 5.4, expected 5.4
+PASS  [Distance to stream −20%] high_plus_very_high_pct: got 91.5, expected 91.5
+PASS  [Distance to stream −10%] spearman_r: got 0.9982, expected 0.9982
+PASS  [Distance to stream −10%] agreement_pct: got 97.29, expected 97.29
+PASS  [Distance to stream −10%] weighted_kappa: got 0.972, expected 0.972
+PASS  [Distance to stream −10%] changed_km2: got 37.73, expected 37.73
+PASS  [Distance to stream −10%] changed_pct: got 2.71, expected 2.71
+PASS  [Distance to stream −10%] high_plus_very_high_pct: got 91.33, expected 91.33
+PASS  [Distance to stream +10%] spearman_r: got 0.9983, expected 0.9983
+PASS  [Distance to stream +10%] agreement_pct: got 97.56, expected 97.56
+PASS  [Distance to stream +10%] weighted_kappa: got 0.974, expected 0.974
+PASS  [Distance to stream +10%] changed_km2: got 33.97, expected 33.97
+PASS  [Distance to stream +10%] changed_pct: got 2.44, expected 2.44
+PASS  [Distance to stream +10%] high_plus_very_high_pct: got 90.85, expected 90.85
+PASS  [Distance to stream +20%] spearman_r: got 0.9933, expected 0.9933
+PASS  [Distance to stream +20%] agreement_pct: got 95.14, expected 95.14
+PASS  [Distance to stream +20%] weighted_kappa: got 0.949, expected 0.949
+PASS  [Distance to stream +20%] changed_km2: got 67.62, expected 67.62
+PASS  [Distance to stream +20%] changed_pct: got 4.86, expected 4.86
+PASS  [Distance to stream +20%] high_plus_very_high_pct: got 90.53, expected 90.53
+PASS  [Distance to stream +30%] spearman_r: got 0.9856, expected 0.9856
+PASS  [Distance to stream +30%] agreement_pct: got 93.08, expected 93.08
+PASS  [Distance to stream +30%] weighted_kappa: got 0.927, expected 0.927
+PASS  [Distance to stream +30%] changed_km2: got 96.41, expected 96.41
+PASS  [Distance to stream +30%] changed_pct: got 6.92, expected 6.92
+PASS  [Distance to stream +30%] high_plus_very_high_pct: got 90.05, expected 90.05
+PASS  [Elevation −30%] spearman_r: got 0.9972, expected 0.9972
+PASS  [Elevation −30%] agreement_pct: got 96.95, expected 96.95
+PASS  [Elevation −30%] weighted_kappa: got 0.969, expected 0.969
+PASS  [Elevation −30%] changed_km2: got 42.52, expected 42.52
+PASS  [Elevation −30%] changed_pct: got 3.05, expected 3.05
+PASS  [Elevation −30%] high_plus_very_high_pct: got 90.89, expected 90.89
+PASS  [Elevation −20%] spearman_r: got 0.9987, expected 0.9987
+PASS  [Elevation −20%] agreement_pct: got 97.95, expected 97.95
+PASS  [Elevation −20%] weighted_kappa: got 0.979, expected 0.979
+PASS  [Elevation −20%] changed_km2: got 28.57, expected 28.57
+PASS  [Elevation −20%] changed_pct: got 2.05, expected 2.05
+PASS  [Elevation −20%] high_plus_very_high_pct: got 90.99, expected 90.99
+PASS  [Elevation −10%] spearman_r: got 0.9997, expected 0.9997
+PASS  [Elevation −10%] agreement_pct: got 99.01, expected 99.01
+PASS  [Elevation −10%] weighted_kappa: got 0.99, expected 0.99
+PASS  [Elevation −10%] changed_km2: got 13.74, expected 13.74
+PASS  [Elevation −10%] changed_pct: got 0.99, expected 0.99
+PASS  [Elevation −10%] high_plus_very_high_pct: got 91.03, expected 91.03
+PASS  [Elevation +10%] spearman_r: got 0.9997, expected 0.9997
+PASS  [Elevation +10%] agreement_pct: got 99.01, expected 99.01
+PASS  [Elevation +10%] weighted_kappa: got 0.99, expected 0.99
+PASS  [Elevation +10%] changed_km2: got 13.78, expected 13.78
+PASS  [Elevation +10%] changed_pct: got 0.99, expected 0.99
+PASS  [Elevation +10%] high_plus_very_high_pct: got 91.19, expected 91.19
+PASS  [Elevation +20%] spearman_r: got 0.9987, expected 0.9987
+PASS  [Elevation +20%] agreement_pct: got 97.82, expected 97.82
+PASS  [Elevation +20%] weighted_kappa: got 0.977, expected 0.977
+PASS  [Elevation +20%] changed_km2: got 30.32, expected 30.32
+PASS  [Elevation +20%] changed_pct: got 2.18, expected 2.18
+PASS  [Elevation +20%] high_plus_very_high_pct: got 91.28, expected 91.28
+PASS  [Elevation +30%] spearman_r: got 0.9971, expected 0.9971
+PASS  [Elevation +30%] agreement_pct: got 96.86, expected 96.86
+PASS  [Elevation +30%] weighted_kappa: got 0.967, expected 0.967
+PASS  [Elevation +30%] changed_km2: got 43.67, expected 43.67
+PASS  [Elevation +30%] changed_pct: got 3.14, expected 3.14
+PASS  [Elevation +30%] high_plus_very_high_pct: got 91.32, expected 91.32
+PASS  [Distance to road −30%] spearman_r: got 0.9898, expected 0.9898
+PASS  [Distance to road −30%] agreement_pct: got 94.68, expected 94.68
+PASS  [Distance to road −30%] weighted_kappa: got 0.947, expected 0.947
+PASS  [Distance to road −30%] changed_km2: got 74.03, expected 74.03
+PASS  [Distance to road −30%] changed_pct: got 5.32, expected 5.32
+PASS  [Distance to road −30%] high_plus_very_high_pct: got 91.43, expected 91.43
+PASS  [Distance to road −20%] spearman_r: got 0.9955, expected 0.9955
+PASS  [Distance to road −20%] agreement_pct: got 96.49, expected 96.49
+PASS  [Distance to road −20%] weighted_kappa: got 0.964, expected 0.964
+PASS  [Distance to road −20%] changed_km2: got 48.88, expected 48.88
+PASS  [Distance to road −20%] changed_pct: got 3.51, expected 3.51
+PASS  [Distance to road −20%] high_plus_very_high_pct: got 91.35, expected 91.35
+PASS  [Distance to road −10%] spearman_r: got 0.9989, expected 0.9989
+PASS  [Distance to road −10%] agreement_pct: got 98.18, expected 98.18
+PASS  [Distance to road −10%] weighted_kappa: got 0.981, expected 0.981
+PASS  [Distance to road −10%] changed_km2: got 25.37, expected 25.37
+PASS  [Distance to road −10%] changed_pct: got 1.82, expected 1.82
+PASS  [Distance to road −10%] high_plus_very_high_pct: got 91.28, expected 91.28
+PASS  [Distance to road +10%] spearman_r: got 0.9989, expected 0.9989
+PASS  [Distance to road +10%] agreement_pct: got 98.33, expected 98.33
+PASS  [Distance to road +10%] weighted_kappa: got 0.982, expected 0.982
+PASS  [Distance to road +10%] changed_km2: got 23.27, expected 23.27
+PASS  [Distance to road +10%] changed_pct: got 1.67, expected 1.67
+PASS  [Distance to road +10%] high_plus_very_high_pct: got 90.99, expected 90.99
+PASS  [Distance to road +20%] spearman_r: got 0.9956, expected 0.9956
+PASS  [Distance to road +20%] agreement_pct: got 96.54, expected 96.54
+PASS  [Distance to road +20%] weighted_kappa: got 0.963, expected 0.963
+PASS  [Distance to road +20%] changed_km2: got 48.2, expected 48.2
+PASS  [Distance to road +20%] changed_pct: got 3.46, expected 3.46
+PASS  [Distance to road +20%] high_plus_very_high_pct: got 90.73, expected 90.73
+PASS  [Distance to road +30%] spearman_r: got 0.9903, expected 0.9903
+PASS  [Distance to road +30%] agreement_pct: got 95.01, expected 95.01
+PASS  [Distance to road +30%] weighted_kappa: got 0.947, expected 0.947
+PASS  [Distance to road +30%] changed_km2: got 69.43, expected 69.43
+PASS  [Distance to road +30%] changed_pct: got 4.99, expected 4.99
+PASS  [Distance to road +30%] high_plus_very_high_pct: got 90.46, expected 90.46
+PASS  [Aspect −30%] spearman_r: got 0.9985, expected 0.9985
+PASS  [Aspect −30%] agreement_pct: got 97.45, expected 97.45
+PASS  [Aspect −30%] weighted_kappa: got 0.974, expected 0.974
+PASS  [Aspect −30%] changed_km2: got 35.56, expected 35.56
+PASS  [Aspect −30%] changed_pct: got 2.55, expected 2.55
+PASS  [Aspect −30%] high_plus_very_high_pct: got 90.85, expected 90.85
+PASS  [Aspect −20%] spearman_r: got 0.9993, expected 0.9993
+PASS  [Aspect −20%] agreement_pct: got 98.18, expected 98.18
+PASS  [Aspect −20%] weighted_kappa: got 0.981, expected 0.981
+PASS  [Aspect −20%] changed_km2: got 25.3, expected 25.3
+PASS  [Aspect −20%] changed_pct: got 1.82, expected 1.82
+PASS  [Aspect −20%] high_plus_very_high_pct: got 90.95, expected 90.95
+PASS  [Aspect −10%] spearman_r: got 0.9998, expected 0.9998
+PASS  [Aspect −10%] agreement_pct: got 99.14, expected 99.14
+PASS  [Aspect −10%] weighted_kappa: got 0.991, expected 0.991
+PASS  [Aspect −10%] changed_km2: got 11.92, expected 11.92
+PASS  [Aspect −10%] changed_pct: got 0.86, expected 0.86
+PASS  [Aspect −10%] high_plus_very_high_pct: got 91.03, expected 91.03
+PASS  [Aspect +10%] spearman_r: got 0.9998, expected 0.9998
+PASS  [Aspect +10%] agreement_pct: got 99.27, expected 99.27
+PASS  [Aspect +10%] weighted_kappa: got 0.992, expected 0.992
+PASS  [Aspect +10%] changed_km2: got 10.14, expected 10.14
+PASS  [Aspect +10%] changed_pct: got 0.73, expected 0.73
+PASS  [Aspect +10%] high_plus_very_high_pct: got 91.19, expected 91.19
+PASS  [Aspect +20%] spearman_r: got 0.9992, expected 0.9992
+PASS  [Aspect +20%] agreement_pct: got 98.38, expected 98.38
+PASS  [Aspect +20%] weighted_kappa: got 0.983, expected 0.983
+PASS  [Aspect +20%] changed_km2: got 22.61, expected 22.61
+PASS  [Aspect +20%] changed_pct: got 1.62, expected 1.62
+PASS  [Aspect +20%] high_plus_very_high_pct: got 91.26, expected 91.26
+PASS  [Aspect +30%] spearman_r: got 0.9982, expected 0.9982
+PASS  [Aspect +30%] agreement_pct: got 97.5, expected 97.5
+PASS  [Aspect +30%] weighted_kappa: got 0.973, expected 0.973
+PASS  [Aspect +30%] changed_km2: got 34.75, expected 34.75
+PASS  [Aspect +30%] changed_pct: got 2.5, expected 2.5
+PASS  [Aspect +30%] high_plus_very_high_pct: got 91.32, expected 91.32
+PASS  [Slope −30%] spearman_r: got 0.9984, expected 0.9984
+PASS  [Slope −30%] agreement_pct: got 95.26, expected 95.26
+PASS  [Slope −30%] weighted_kappa: got 0.952, expected 0.952
+PASS  [Slope −30%] changed_km2: got 66.08, expected 66.08
+PASS  [Slope −30%] changed_pct: got 4.74, expected 4.74
+PASS  [Slope −30%] high_plus_very_high_pct: got 91.33, expected 91.33
+PASS  [Slope −20%] spearman_r: got 0.9993, expected 0.9993
+PASS  [Slope −20%] agreement_pct: got 96.69, expected 96.69
+PASS  [Slope −20%] weighted_kappa: got 0.966, expected 0.966
+PASS  [Slope −20%] changed_km2: got 46.12, expected 46.12
+PASS  [Slope −20%] changed_pct: got 3.31, expected 3.31
+PASS  [Slope −20%] high_plus_very_high_pct: got 91.29, expected 91.29
+PASS  [Slope −10%] spearman_r: got 0.9998, expected 0.9998
+PASS  [Slope −10%] agreement_pct: got 98.41, expected 98.41
+PASS  [Slope −10%] weighted_kappa: got 0.984, expected 0.984
+PASS  [Slope −10%] changed_km2: got 22.16, expected 22.16
+PASS  [Slope −10%] changed_pct: got 1.59, expected 1.59
+PASS  [Slope −10%] high_plus_very_high_pct: got 91.2, expected 91.2
+PASS  [Slope +10%] spearman_r: got 0.9998, expected 0.9998
+PASS  [Slope +10%] agreement_pct: got 98.49, expected 98.49
+PASS  [Slope +10%] weighted_kappa: got 0.984, expected 0.984
+PASS  [Slope +10%] changed_km2: got 20.98, expected 20.98
+PASS  [Slope +10%] changed_pct: got 1.51, expected 1.51
+PASS  [Slope +10%] high_plus_very_high_pct: got 91.02, expected 91.02
+PASS  [Slope +20%] spearman_r: got 0.9992, expected 0.9992
+PASS  [Slope +20%] agreement_pct: got 96.8, expected 96.8
+PASS  [Slope +20%] weighted_kappa: got 0.966, expected 0.966
+PASS  [Slope +20%] changed_km2: got 44.59, expected 44.59
+PASS  [Slope +20%] changed_pct: got 3.2, expected 3.2
+PASS  [Slope +20%] high_plus_very_high_pct: got 90.98, expected 90.98
+PASS  [Slope +30%] spearman_r: got 0.9982, expected 0.9982
+PASS  [Slope +30%] agreement_pct: got 95.48, expected 95.48
+PASS  [Slope +30%] weighted_kappa: got 0.952, expected 0.952
+PASS  [Slope +30%] changed_km2: got 62.98, expected 62.98
+PASS  [Slope +30%] changed_pct: got 4.52, expected 4.52
+PASS  [Slope +30%] high_plus_very_high_pct: got 90.79, expected 90.79
+PASS  [Remove land use/land cover] spearman_r: got 0.3647, expected 0.3647
+PASS  [Remove land use/land cover] agreement_pct: got 29.51, expected 29.51
+PASS  [Remove land use/land cover] weighted_kappa: got 0.169, expected 0.169
+PASS  [Remove land use/land cover] changed_km2: got 981.65, expected 981.65
+PASS  [Remove land use/land cover] changed_pct: got 70.49, expected 70.49
+PASS  [Remove land use/land cover] high_plus_very_high_pct: got 65.88, expected 65.88
+PASS  [Remove distance to stream] spearman_r: got 0.8366, expected 0.8366
+PASS  [Remove distance to stream] agreement_pct: got 77.29, expected 77.29
+PASS  [Remove distance to stream] weighted_kappa: got 0.798, expected 0.798
+PASS  [Remove distance to stream] changed_km2: got 316.33, expected 316.33
+PASS  [Remove distance to stream] changed_pct: got 22.71, expected 22.71
+PASS  [Remove distance to stream] high_plus_very_high_pct: got 91.94, expected 91.94
+PASS  [Remove elevation] spearman_r: got 0.9725, expected 0.9725
+PASS  [Remove elevation] agreement_pct: got 89.4, expected 89.4
+PASS  [Remove elevation] weighted_kappa: got 0.898, expected 0.898
+PASS  [Remove elevation] changed_km2: got 147.66, expected 147.66
+PASS  [Remove elevation] changed_pct: got 10.6, expected 10.6
+PASS  [Remove elevation] high_plus_very_high_pct: got 89.89, expected 89.89
+PASS  [Remove distance to road] spearman_r: got 0.9009, expected 0.9009
+PASS  [Remove distance to road] agreement_pct: got 82.81, expected 82.81
+PASS  [Remove distance to road] weighted_kappa: got 0.843, expected 0.843
+PASS  [Remove distance to road] changed_km2: got 239.38, expected 239.38
+PASS  [Remove distance to road] changed_pct: got 17.19, expected 17.19
+PASS  [Remove distance to road] high_plus_very_high_pct: got 91.41, expected 91.41
+PASS  [Remove aspect] spearman_r: got 0.9859, expected 0.9859
+PASS  [Remove aspect] agreement_pct: got 91.33, expected 91.33
+PASS  [Remove aspect] weighted_kappa: got 0.917, expected 0.917
+PASS  [Remove aspect] changed_km2: got 120.8, expected 120.8
+PASS  [Remove aspect] changed_pct: got 8.67, expected 8.67
+PASS  [Remove aspect] high_plus_very_high_pct: got 90.17, expected 90.17
+PASS  [Remove slope] spearman_r: got 0.984, expected 0.984
+PASS  [Remove slope] agreement_pct: got 82.71, expected 82.71
+PASS  [Remove slope] weighted_kappa: got 0.841, expected 0.841
+PASS  [Remove slope] changed_km2: got 240.85, expected 240.85
+PASS  [Remove slope] changed_pct: got 17.29, expected 17.29
+PASS  [Remove slope] high_plus_very_high_pct: got 91.58, expected 91.58
+PASS  [Land use/land cover at 90% lower bound (0.412)] spearman_r: got 0.9779, expected 0.9779
+PASS  [Land use/land cover at 90% lower bound (0.412)] agreement_pct: got 87.02, expected 87.02
+PASS  [Land use/land cover at 90% lower bound (0.412)] weighted_kappa: got 0.852, expected 0.852
+PASS  [Land use/land cover at 90% lower bound (0.412)] changed_km2: got 180.76, expected 180.76
+PASS  [Land use/land cover at 90% lower bound (0.412)] changed_pct: got 12.98, expected 12.98
+PASS  [Land use/land cover at 90% lower bound (0.412)] high_plus_very_high_pct: got 89.1, expected 89.1
+PASS  [Land use/land cover at 90% upper bound (0.561)] spearman_r: got 0.9832, expected 0.9832
+PASS  [Land use/land cover at 90% upper bound (0.561)] agreement_pct: got 85.76, expected 85.76
+PASS  [Land use/land cover at 90% upper bound (0.561)] weighted_kappa: got 0.872, expected 0.872
+PASS  [Land use/land cover at 90% upper bound (0.561)] changed_km2: got 198.26, expected 198.26
+PASS  [Land use/land cover at 90% upper bound (0.561)] changed_pct: got 14.24, expected 14.24
+PASS  [Land use/land cover at 90% upper bound (0.561)] high_plus_very_high_pct: got 91.54, expected 91.54
+PASS  [Distance to stream at 90% lower bound (0.104)] spearman_r: got 0.991, expected 0.991
+PASS  [Distance to stream at 90% lower bound (0.104)] agreement_pct: got 93.41, expected 93.41
+PASS  [Distance to stream at 90% lower bound (0.104)] weighted_kappa: got 0.934, expected 0.934
+PASS  [Distance to stream at 90% lower bound (0.104)] changed_km2: got 91.76, expected 91.76
+PASS  [Distance to stream at 90% lower bound (0.104)] changed_pct: got 6.59, expected 6.59
+PASS  [Distance to stream at 90% lower bound (0.104)] high_plus_very_high_pct: got 91.52, expected 91.52
+PASS  [Distance to stream at 90% upper bound (0.165)] spearman_r: got 0.9913, expected 0.9913
+PASS  [Distance to stream at 90% upper bound (0.165)] agreement_pct: got 94.52, expected 94.52
+PASS  [Distance to stream at 90% upper bound (0.165)] weighted_kappa: got 0.942, expected 0.942
+PASS  [Distance to stream at 90% upper bound (0.165)] changed_km2: got 76.32, expected 76.32
+PASS  [Distance to stream at 90% upper bound (0.165)] changed_pct: got 5.48, expected 5.48
+PASS  [Distance to stream at 90% upper bound (0.165)] high_plus_very_high_pct: got 90.37, expected 90.37
+PASS  [Elevation at 90% lower bound (0.079)] spearman_r: got 0.9984, expected 0.9984
+PASS  [Elevation at 90% lower bound (0.079)] agreement_pct: got 97.62, expected 97.62
+PASS  [Elevation at 90% lower bound (0.079)] weighted_kappa: got 0.976, expected 0.976
+PASS  [Elevation at 90% lower bound (0.079)] changed_km2: got 33.15, expected 33.15
+PASS  [Elevation at 90% lower bound (0.079)] changed_pct: got 2.38, expected 2.38
+PASS  [Elevation at 90% lower bound (0.079)] high_plus_very_high_pct: got 90.95, expected 90.95
+PASS  [Elevation at 90% upper bound (0.124)] spearman_r: got 0.9987, expected 0.9987
+PASS  [Elevation at 90% upper bound (0.124)] agreement_pct: got 97.84, expected 97.84
+PASS  [Elevation at 90% upper bound (0.124)] weighted_kappa: got 0.977, expected 0.977
+PASS  [Elevation at 90% upper bound (0.124)] changed_km2: got 30.13, expected 30.13
+PASS  [Elevation at 90% upper bound (0.124)] changed_pct: got 2.16, expected 2.16
+PASS  [Elevation at 90% upper bound (0.124)] high_plus_very_high_pct: got 91.28, expected 91.28
+PASS  [Distance to road at 90% lower bound (0.065)] spearman_r: got 0.9855, expected 0.9855
+PASS  [Distance to road at 90% lower bound (0.065)] agreement_pct: got 93.64, expected 93.64
+PASS  [Distance to road at 90% lower bound (0.065)] weighted_kappa: got 0.937, expected 0.937
+PASS  [Distance to road at 90% lower bound (0.065)] changed_km2: got 88.59, expected 88.59
+PASS  [Distance to road at 90% lower bound (0.065)] changed_pct: got 6.36, expected 6.36
+PASS  [Distance to road at 90% lower bound (0.065)] high_plus_very_high_pct: got 91.45, expected 91.45
+PASS  [Distance to road at 90% upper bound (0.153)] spearman_r: got 0.9739, expected 0.9739
+PASS  [Distance to road at 90% upper bound (0.153)] agreement_pct: got 91.51, expected 91.51
+PASS  [Distance to road at 90% upper bound (0.153)] weighted_kappa: got 0.909, expected 0.909
+PASS  [Distance to road at 90% upper bound (0.153)] changed_km2: got 118.19, expected 118.19
+PASS  [Distance to road at 90% upper bound (0.153)] changed_pct: got 8.49, expected 8.49
+PASS  [Distance to road at 90% upper bound (0.153)] high_plus_very_high_pct: got 89.69, expected 89.69
+PASS  [Aspect at 90% lower bound (0.056)] spearman_r: got 0.9971, expected 0.9971
+PASS  [Aspect at 90% lower bound (0.056)] agreement_pct: got 96.37, expected 96.37
+PASS  [Aspect at 90% lower bound (0.056)] weighted_kappa: got 0.964, expected 0.964
+PASS  [Aspect at 90% lower bound (0.056)] changed_km2: got 50.6, expected 50.6
+PASS  [Aspect at 90% lower bound (0.056)] changed_pct: got 3.63, expected 3.63
+PASS  [Aspect at 90% lower bound (0.056)] high_plus_very_high_pct: got 90.79, expected 90.79
+PASS  [Aspect at 90% upper bound (0.152)] spearman_r: got 0.9928, expected 0.9928
+PASS  [Aspect at 90% upper bound (0.152)] agreement_pct: got 94.7, expected 94.7
+PASS  [Aspect at 90% upper bound (0.152)] weighted_kappa: got 0.942, expected 0.942
+PASS  [Aspect at 90% upper bound (0.152)] changed_km2: got 73.74, expected 73.74
+PASS  [Aspect at 90% upper bound (0.152)] changed_pct: got 5.3, expected 5.3
+PASS  [Aspect at 90% upper bound (0.152)] high_plus_very_high_pct: got 91.49, expected 91.49
+PASS  [Slope at 90% lower bound (0.050)] spearman_r: got 0.9981, expected 0.9981
+PASS  [Slope at 90% lower bound (0.050)] agreement_pct: got 94.76, expected 94.76
+PASS  [Slope at 90% lower bound (0.050)] weighted_kappa: got 0.948, expected 0.948
+PASS  [Slope at 90% lower bound (0.050)] changed_km2: got 73.04, expected 73.04
+PASS  [Slope at 90% lower bound (0.050)] changed_pct: got 5.24, expected 5.24
+PASS  [Slope at 90% lower bound (0.050)] high_plus_very_high_pct: got 91.33, expected 91.33
+PASS  [Slope at 90% upper bound (0.110)] spearman_r: got 0.9955, expected 0.9955
+PASS  [Slope at 90% upper bound (0.110)] agreement_pct: got 92.84, expected 92.84
+PASS  [Slope at 90% upper bound (0.110)] weighted_kappa: got 0.922, expected 0.922
+PASS  [Slope at 90% upper bound (0.110)] changed_km2: got 99.74, expected 99.74
+PASS  [Slope at 90% upper bound (0.110)] changed_pct: got 7.16, expected 7.16
+PASS  [Slope at 90% upper bound (0.110)] high_plus_very_high_pct: got 90.55, expected 90.55
+PASS  [Equal weights] spearman_r: got 0.6298, expected 0.6298
+PASS  [Equal weights] agreement_pct: got 50.06, expected 50.06
+PASS  [Equal weights] weighted_kappa: got 0.352, expected 0.352
+PASS  [Equal weights] changed_km2: got 695.52, expected 695.52
+PASS  [Equal weights] changed_pct: got 49.94, expected 49.94
+PASS  [Equal weights] high_plus_very_high_pct: got 79.99, expected 79.99
+PASS  [Rank-order centroid (ROC)] spearman_r: got 0.9261, expected 0.9261
+PASS  [Rank-order centroid (ROC)] agreement_pct: got 82.56, expected 82.56
+PASS  [Rank-order centroid (ROC)] weighted_kappa: got 0.821, expected 0.821
+PASS  [Rank-order centroid (ROC)] changed_km2: got 242.82, expected 242.82
+PASS  [Rank-order centroid (ROC)] changed_pct: got 17.44, expected 17.44
+PASS  [Rank-order centroid (ROC)] high_plus_very_high_pct: got 86.54, expected 86.54
+PASS  [Land use/land cover weight split 50:50 with NDVI] spearman_r: got 0.9397, expected 0.9397
+PASS  [Land use/land cover weight split 50:50 with NDVI] agreement_pct: got 78.23, expected 78.23
+PASS  [Land use/land cover weight split 50:50 with NDVI] weighted_kappa: got 0.707, expected 0.707
+PASS  [Land use/land cover weight split 50:50 with NDVI] changed_km2: got 303.2, expected 303.2
+PASS  [Land use/land cover weight split 50:50 with NDVI] changed_pct: got 21.77, expected 21.77
+PASS  [Land use/land cover weight split 50:50 with NDVI] high_plus_very_high_pct: got 91.11, expected 91.11
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] spearman_r: got 0.9459, expected 0.9459
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] agreement_pct: got 68.74, expected 68.74
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] weighted_kappa: got 0.606, expected 0.606
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] changed_km2: got 435.31, expected 435.31
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] changed_pct: got 31.26, expected 31.26
+PASS  [Climate-inclusive: 1991–2020 normals (eight pooled weights)] high_plus_very_high_pct: got 87.0, expected 87.0
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] spearman_r: got 0.9463, expected 0.9463
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] agreement_pct: got 68.79, expected 68.79
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] weighted_kappa: got 0.607, expected 0.607
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] changed_km2: got 434.58, expected 434.58
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] changed_pct: got 31.21, expected 31.21
+PASS  [Climate-inclusive: WorldClim 1960–1990 normals] high_plus_very_high_pct: got 87.1, expected 87.1
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] spearman_r: got 0.9388, expected 0.9388
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] agreement_pct: got 68.54, expected 68.54
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] weighted_kappa: got 0.601, expected 0.601
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] changed_km2: got 438.18, expected 438.18
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] changed_pct: got 31.46, expected 31.46
+PASS  [Climate-inclusive: TerraClimate 1991–2020 (~4 km)] high_plus_very_high_pct: got 86.89, expected 86.89
+PASS  [Climate-inclusive: MODIS LST for temperature] spearman_r: got 0.9268, expected 0.9268
+PASS  [Climate-inclusive: MODIS LST for temperature] agreement_pct: got 70.83, expected 70.83
+PASS  [Climate-inclusive: MODIS LST for temperature] weighted_kappa: got 0.623, expected 0.623
+PASS  [Climate-inclusive: MODIS LST for temperature] changed_km2: got 406.2, expected 406.2
+PASS  [Climate-inclusive: MODIS LST for temperature] changed_pct: got 29.17, expected 29.17
+PASS  [Climate-inclusive: MODIS LST for temperature] high_plus_very_high_pct: got 87.9, expected 87.9
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] spearman_r: got 0.6487, expected 0.6487
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] agreement_pct: got 63.45, expected 63.45
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] weighted_kappa: got 0.595, expected 0.595
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] changed_km2: got 509.06, expected 509.06
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] changed_pct: got 36.55, expected 36.55
+PASS  [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)] high_plus_very_high_pct: got 83.59, expected 83.59
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] spearman_r: got 0.2281, expected 0.2281
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] agreement_pct: got 41.26, expected 41.26
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] weighted_kappa: got 0.265, expected 0.265
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] changed_km2: got 817.97, expected 817.97
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] changed_pct: got 58.74, expected 58.74
+PASS  [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)] high_plus_very_high_pct: got 50.89, expected 50.89
+PASS  [Neighborhood land cover: 1 km radius] spearman_r: got 0.5999, expected 0.5999
+PASS  [Neighborhood land cover: 1 km radius] agreement_pct: got 67.59, expected 67.59
+PASS  [Neighborhood land cover: 1 km radius] weighted_kappa: got 0.373, expected 0.373
+PASS  [Neighborhood land cover: 1 km radius] changed_km2: got 451.38, expected 451.38
+PASS  [Neighborhood land cover: 1 km radius] changed_pct: got 32.41, expected 32.41
+PASS  [Neighborhood land cover: 1 km radius] high_plus_very_high_pct: got 96.1, expected 96.1
+PASS  [Neighborhood land cover: 3 km radius] spearman_r: got 0.4881, expected 0.4881
+PASS  [Neighborhood land cover: 3 km radius] agreement_pct: got 63.19, expected 63.19
+PASS  [Neighborhood land cover: 3 km radius] weighted_kappa: got 0.231, expected 0.231
+PASS  [Neighborhood land cover: 3 km radius] changed_km2: got 512.63, expected 512.63
+PASS  [Neighborhood land cover: 3 km radius] changed_pct: got 36.81, expected 36.81
+PASS  [Neighborhood land cover: 3 km radius] high_plus_very_high_pct: got 97.41, expected 97.41
+PASS  classification [Fixed 1-9 equal interval (primary)] High + Very High: got 91.1, expected 91.1
+PASS  classification [Fixed 1-9 equal interval (primary)] agreement: got 100.0, expected 100.0
+PASS  classification [Observed-range equal interval] High + Very High: got 81.02, expected 81.02
+PASS  classification [Observed-range equal interval] agreement: got 71.13, expected 71.13
+PASS  classification [Quantile (quintiles)] High + Very High: got 39.97, expected 39.97
+PASS  classification [Quantile (quintiles)] agreement: got 28.7, expected 28.7
+PASS  model WLC hvh: got 91.1, expected 91.1
+PASS  model WLC agreement: got 100.0, expected 100.0
+PASS  model WLC kappa: got 1.0, expected 1.0
+PASS  model WLC rho: got 1.0, expected 1.0
+PASS  model WPM hvh: got 74.26, expected 74.26
+PASS  model WPM agreement: got 63.93, expected 63.93
+PASS  model WPM kappa: got 0.74, expected 0.74
+PASS  model WPM rho: got 0.9163, expected 0.9163
+PASS  model TOPSIS hvh: got 89.63, expected 89.63
+PASS  model TOPSIS agreement: got 81.27, expected 81.27
+PASS  model TOPSIS kappa: got 0.836, expected 0.836
+PASS  model TOPSIS rho: got 0.9271, expected 0.9271
+PASS  independent recomputation: max |difference|: got 0.0, expected 0.0
+PASS  independent recomputation: class changes: got 0, expected 0
+PASS  all three models same class %: got 51.14, expected 51.14
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 1_Mandandeupur] percentile: got 3.9, expected 3.9
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 2_Jyamdi] class: got High, expected High
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 2_Jyamdi] percentile: got 61.2, expected 61.2
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 3_Namobuddha] percentile: got 6.2, expected 6.2
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 4_Satpane_Krishi_Farm] percentile: got 22.6, expected 22.6
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 5.8, expected 5.8
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 6.9, expected 6.9
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 7_Dhungkharka] class: got Low, expected Low
+PASS  location [Primary index (reference): six criteria, renormalized pooled weights | 7_Dhungkharka] percentile: got 2.4, expected 2.4
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 1_Mandandeupur] percentile: got 4.3, expected 4.3
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 2_Jyamdi] class: got High, expected High
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 2_Jyamdi] percentile: got 74.1, expected 74.1
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 3_Namobuddha] percentile: got 4.5, expected 4.5
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 4_Satpane_Krishi_Farm] percentile: got 36.2, expected 36.2
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 5.1, expected 5.1
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 7.1, expected 7.1
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 7_Dhungkharka] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: 1991–2020 normals (eight pooled weights) | 7_Dhungkharka] percentile: got 2.5, expected 2.5
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 1_Mandandeupur] percentile: got 4.3, expected 4.3
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 2_Jyamdi] class: got High, expected High
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 2_Jyamdi] percentile: got 66.0, expected 66.0
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 3_Namobuddha] percentile: got 4.6, expected 4.6
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 4_Satpane_Krishi_Farm] percentile: got 36.1, expected 36.1
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 4.1, expected 4.1
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 7.1, expected 7.1
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 7_Dhungkharka] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: WorldClim 1960–1990 normals | 7_Dhungkharka] percentile: got 2.5, expected 2.5
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 1_Mandandeupur] percentile: got 6.7, expected 6.7
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 2_Jyamdi] class: got High, expected High
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 2_Jyamdi] percentile: got 82.1, expected 82.1
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 3_Namobuddha] percentile: got 4.0, expected 4.0
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 4_Satpane_Krishi_Farm] percentile: got 29.3, expected 29.3
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 6.5, expected 6.5
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 6.7, expected 6.7
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 7_Dhungkharka] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 7_Dhungkharka] percentile: got 2.1, expected 2.1
+PASS  location [Climate-inclusive: MODIS LST for temperature | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: MODIS LST for temperature | 1_Mandandeupur] percentile: got 3.6, expected 3.6
+PASS  location [Climate-inclusive: MODIS LST for temperature | 2_Jyamdi] class: got High, expected High
+PASS  location [Climate-inclusive: MODIS LST for temperature | 2_Jyamdi] percentile: got 77.6, expected 77.6
+PASS  location [Climate-inclusive: MODIS LST for temperature | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: MODIS LST for temperature | 3_Namobuddha] percentile: got 5.6, expected 5.6
+PASS  location [Climate-inclusive: MODIS LST for temperature | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Climate-inclusive: MODIS LST for temperature | 4_Satpane_Krishi_Farm] percentile: got 39.5, expected 39.5
+PASS  location [Climate-inclusive: MODIS LST for temperature | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: MODIS LST for temperature | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 4.3, expected 4.3
+PASS  location [Climate-inclusive: MODIS LST for temperature | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: MODIS LST for temperature | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 7.6, expected 7.6
+PASS  location [Climate-inclusive: MODIS LST for temperature | 7_Dhungkharka] class: got Moderate, expected Moderate
+PASS  location [Climate-inclusive: MODIS LST for temperature | 7_Dhungkharka] percentile: got 2.7, expected 2.7
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 1_Mandandeupur] percentile: got 3.9, expected 3.9
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 2_Jyamdi] class: got High, expected High
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 2_Jyamdi] percentile: got 34.8, expected 34.8
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 3_Namobuddha] percentile: got 6.2, expected 6.2
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 4_Satpane_Krishi_Farm] percentile: got 47.1, expected 47.1
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 5.8, expected 5.8
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 6.9, expected 6.9
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 7_Dhungkharka] class: got Low, expected Low
+PASS  location [Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 7_Dhungkharka] percentile: got 2.4, expected 2.4
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 1_Mandandeupur] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 1_Mandandeupur] percentile: got 5.1, expected 5.1
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 2_Jyamdi] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 2_Jyamdi] percentile: got 29.8, expected 29.8
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 3_Namobuddha] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 3_Namobuddha] percentile: got 11.3, expected 11.3
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 4_Satpane_Krishi_Farm] percentile: got 72.2, expected 72.2
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 9.7, expected 9.7
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 14.2, expected 14.2
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 7_Dhungkharka] class: got Low, expected Low
+PASS  location [Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 7_Dhungkharka] percentile: got 2.6, expected 2.6
+PASS  location [Neighborhood land cover: 1 km radius | 1_Mandandeupur] class: got High, expected High
+PASS  location [Neighborhood land cover: 1 km radius | 1_Mandandeupur] percentile: got 12.5, expected 12.5
+PASS  location [Neighborhood land cover: 1 km radius | 2_Jyamdi] class: got High, expected High
+PASS  location [Neighborhood land cover: 1 km radius | 2_Jyamdi] percentile: got 25.7, expected 25.7
+PASS  location [Neighborhood land cover: 1 km radius | 3_Namobuddha] class: got High, expected High
+PASS  location [Neighborhood land cover: 1 km radius | 3_Namobuddha] percentile: got 10.4, expected 10.4
+PASS  location [Neighborhood land cover: 1 km radius | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Neighborhood land cover: 1 km radius | 4_Satpane_Krishi_Farm] percentile: got 55.0, expected 55.0
+PASS  location [Neighborhood land cover: 1 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got Moderate, expected Moderate
+PASS  location [Neighborhood land cover: 1 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 2.3, expected 2.3
+PASS  location [Neighborhood land cover: 1 km radius | 6_Sitaram_Furniture_and_Bee_Industry] class: got Moderate, expected Moderate
+PASS  location [Neighborhood land cover: 1 km radius | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 1.5, expected 1.5
+PASS  location [Neighborhood land cover: 1 km radius | 7_Dhungkharka] class: got High, expected High
+PASS  location [Neighborhood land cover: 1 km radius | 7_Dhungkharka] percentile: got 15.4, expected 15.4
+PASS  location [Neighborhood land cover: 3 km radius | 1_Mandandeupur] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 1_Mandandeupur] percentile: got 39.9, expected 39.9
+PASS  location [Neighborhood land cover: 3 km radius | 2_Jyamdi] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 2_Jyamdi] percentile: got 18.8, expected 18.8
+PASS  location [Neighborhood land cover: 3 km radius | 3_Namobuddha] class: got Very High, expected Very High
+PASS  location [Neighborhood land cover: 3 km radius | 3_Namobuddha] percentile: got 87.9, expected 87.9
+PASS  location [Neighborhood land cover: 3 km radius | 4_Satpane_Krishi_Farm] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 4_Satpane_Krishi_Farm] percentile: got 38.7, expected 38.7
+PASS  location [Neighborhood land cover: 3 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group] percentile: got 29.2, expected 29.2
+PASS  location [Neighborhood land cover: 3 km radius | 6_Sitaram_Furniture_and_Bee_Industry] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 6_Sitaram_Furniture_and_Bee_Industry] percentile: got 39.5, expected 39.5
+PASS  location [Neighborhood land cover: 3 km radius | 7_Dhungkharka] class: got High, expected High
+PASS  location [Neighborhood land cover: 3 km radius | 7_Dhungkharka] percentile: got 79.4, expected 79.4
+PASS  location context [1_Mandandeupur] cell_land_cover: got Built/bare, expected Built/bare
+PASS  location context [1_Mandandeupur] mean_score_1km: got 5.211, expected 5.211
+PASS  location context [1_Mandandeupur] trees_1km_pct: got 30.8, expected 30.8
+PASS  location context [1_Mandandeupur] rangeland_1km_pct: got 4.5, expected 4.5
+PASS  location context [1_Mandandeupur] crops_1km_pct: got 36.8, expected 36.8
+PASS  location context [1_Mandandeupur] builtbare_1km_pct: got 27.8, expected 27.8
+PASS  location context [1_Mandandeupur] mean_score_3km: got 6.229, expected 6.229
+PASS  location context [1_Mandandeupur] trees_3km_pct: got 46.0, expected 46.0
+PASS  location context [1_Mandandeupur] rangeland_3km_pct: got 11.8, expected 11.8
+PASS  location context [1_Mandandeupur] crops_3km_pct: got 20.9, expected 20.9
+PASS  location context [1_Mandandeupur] builtbare_3km_pct: got 21.0, expected 21.0
+PASS  location context [2_Jyamdi] cell_land_cover: got Trees, expected Trees
+PASS  location context [2_Jyamdi] mean_score_1km: got 7.606, expected 7.606
+PASS  location context [2_Jyamdi] trees_1km_pct: got 61.8, expected 61.8
+PASS  location context [2_Jyamdi] rangeland_1km_pct: got 18.1, expected 18.1
+PASS  location context [2_Jyamdi] crops_1km_pct: got 14.3, expected 14.3
+PASS  location context [2_Jyamdi] builtbare_1km_pct: got 5.8, expected 5.8
+PASS  location context [2_Jyamdi] mean_score_3km: got 7.324, expected 7.324
+PASS  location context [2_Jyamdi] trees_3km_pct: got 60.9, expected 60.9
+PASS  location context [2_Jyamdi] rangeland_3km_pct: got 19.5, expected 19.5
+PASS  location context [2_Jyamdi] crops_3km_pct: got 6.9, expected 6.9
+PASS  location context [2_Jyamdi] builtbare_3km_pct: got 11.6, expected 11.6
+PASS  location context [3_Namobuddha] cell_land_cover: got Built/bare, expected Built/bare
+PASS  location context [3_Namobuddha] mean_score_1km: got 4.229, expected 4.229
+PASS  location context [3_Namobuddha] trees_1km_pct: got 17.6, expected 17.6
+PASS  location context [3_Namobuddha] rangeland_1km_pct: got 7.6, expected 7.6
+PASS  location context [3_Namobuddha] crops_1km_pct: got 34.1, expected 34.1
+PASS  location context [3_Namobuddha] builtbare_1km_pct: got 40.7, expected 40.7
+PASS  location context [3_Namobuddha] mean_score_3km: got 6.902, expected 6.902
+PASS  location context [3_Namobuddha] trees_3km_pct: got 41.9, expected 41.9
+PASS  location context [3_Namobuddha] rangeland_3km_pct: got 37.2, expected 37.2
+PASS  location context [3_Namobuddha] crops_3km_pct: got 7.9, expected 7.9
+PASS  location context [3_Namobuddha] builtbare_3km_pct: got 13.0, expected 13.0
+PASS  location context [4_Satpane_Krishi_Farm] cell_land_cover: got Rangeland, expected Rangeland
+PASS  location context [4_Satpane_Krishi_Farm] mean_score_1km: got 8.073, expected 8.073
+PASS  location context [4_Satpane_Krishi_Farm] trees_1km_pct: got 54.6, expected 54.6
+PASS  location context [4_Satpane_Krishi_Farm] rangeland_1km_pct: got 45.0, expected 45.0
+PASS  location context [4_Satpane_Krishi_Farm] crops_1km_pct: got 0.0, expected 0.0
+PASS  location context [4_Satpane_Krishi_Farm] builtbare_1km_pct: got 0.3, expected 0.3
+PASS  location context [4_Satpane_Krishi_Farm] mean_score_3km: got 7.587, expected 7.587
+PASS  location context [4_Satpane_Krishi_Farm] trees_3km_pct: got 35.4, expected 35.4
+PASS  location context [4_Satpane_Krishi_Farm] rangeland_3km_pct: got 62.3, expected 62.3
+PASS  location context [4_Satpane_Krishi_Farm] crops_3km_pct: got 0.3, expected 0.3
+PASS  location context [4_Satpane_Krishi_Farm] builtbare_3km_pct: got 1.9, expected 1.9
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] cell_land_cover: got Built/bare, expected Built/bare
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] mean_score_1km: got 2.959, expected 2.959
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] trees_1km_pct: got 3.0, expected 3.0
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] rangeland_1km_pct: got 0.0, expected 0.0
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] crops_1km_pct: got 43.0, expected 43.0
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] builtbare_1km_pct: got 54.0, expected 54.0
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] mean_score_3km: got 5.251, expected 5.251
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] trees_3km_pct: got 37.7, expected 37.7
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] rangeland_3km_pct: got 3.1, expected 3.1
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] crops_3km_pct: got 26.1, expected 26.1
+PASS  location context [5_Shree_Bhagwati_Beekeeping_Farmers_Group] builtbare_3km_pct: got 33.0, expected 33.0
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] cell_land_cover: got Built/bare, expected Built/bare
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] mean_score_1km: got 2.032, expected 2.032
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] trees_1km_pct: got 4.9, expected 4.9
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] rangeland_1km_pct: got 0.0, expected 0.0
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] crops_1km_pct: got 16.0, expected 16.0
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] builtbare_1km_pct: got 79.1, expected 79.1
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] mean_score_3km: got 5.065, expected 5.065
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] trees_3km_pct: got 37.2, expected 37.2
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] rangeland_3km_pct: got 11.2, expected 11.2
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] crops_3km_pct: got 10.5, expected 10.5
+PASS  location context [6_Sitaram_Furniture_and_Bee_Industry] builtbare_3km_pct: got 41.1, expected 41.1
+PASS  location context [7_Dhungkharka] cell_land_cover: got Built/bare, expected Built/bare
+PASS  location context [7_Dhungkharka] mean_score_1km: got 6.011, expected 6.011
+PASS  location context [7_Dhungkharka] trees_1km_pct: got 49.3, expected 49.3
+PASS  location context [7_Dhungkharka] rangeland_1km_pct: got 17.1, expected 17.1
+PASS  location context [7_Dhungkharka] crops_1km_pct: got 1.0, expected 1.0
+PASS  location context [7_Dhungkharka] builtbare_1km_pct: got 32.6, expected 32.6
+PASS  location context [7_Dhungkharka] mean_score_3km: got 8.028, expected 8.028
+PASS  location context [7_Dhungkharka] trees_3km_pct: got 77.1, expected 77.1
+PASS  location context [7_Dhungkharka] rangeland_3km_pct: got 13.6, expected 13.6
+PASS  location context [7_Dhungkharka] crops_3km_pct: got 1.2, expected 1.2
+PASS  location context [7_Dhungkharka] builtbare_3km_pct: got 8.2, expected 8.2
+PASS  OSM waterways: High + Very High %: got 90.37, expected 90.37
+PASS  OSM waterways: same class %: got 84.6, expected 84.6
+PASS  OSM waterways: locations that change class: got ['1_Mandandeupur'], expected ['1_Mandandeupur']
+PASS  Spearman LULC~WATER: got -0.09, expected -0.09
+PASS  Spearman LULC~ELEV: got -0.148, expected -0.148
+PASS  Spearman LULC~ROAD: got -0.372, expected -0.372
+PASS  Spearman LULC~ASPECT: got -0.219, expected -0.219
+PASS  Spearman LULC~SLOPE: got -0.321, expected -0.321
+PASS  Spearman WATER~ELEV: got -0.074, expected -0.074
+PASS  Spearman WATER~ROAD: got -0.04, expected -0.04
+PASS  Spearman WATER~ASPECT: got -0.008, expected -0.008
+PASS  Spearman WATER~SLOPE: got 0.08, expected 0.08
+PASS  Spearman ELEV~ROAD: got 0.187, expected 0.187
+PASS  Spearman ELEV~ASPECT: got -0.017, expected -0.017
+PASS  Spearman ELEV~SLOPE: got 0.011, expected 0.011
+PASS  Spearman ROAD~ASPECT: got -0.04, expected -0.04
+PASS  Spearman ROAD~SLOPE: got 0.364, expected 0.364
+PASS  Spearman ASPECT~SLOPE: got -0.007, expected -0.007
+PASS  Spearman LULC~LULC_N1KM: got 0.535, expected 0.535
+PASS  Spearman LULC~LULC_N3KM: got 0.414, expected 0.414
+PASS  Spearman AIRT~PREC: got -0.807, expected -0.807
+PASS  Spearman LULC~NDVI: got 0.673, expected 0.673
+PASS  Spearman AIRT~LST: got 0.865, expected 0.865
+PASS  Spearman AIRT~AIRT_WC: got 0.997, expected 0.997
+PASS  Spearman PREC~PREC_WC: got 0.994, expected 0.994
+PASS  Spearman AIRT~AIRT_TC: got 0.888, expected 0.888
+PASS  Spearman PREC~PREC_TC: got 0.789, expected 0.789
+
+690 of 690 checks passed

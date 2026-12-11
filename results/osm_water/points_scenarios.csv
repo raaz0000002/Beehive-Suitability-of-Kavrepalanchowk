@@ -1,0 +1,8 @@
+group,scenario,id,score,cls,landscape_percentile
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",1_Mandandeupur,4.0855,Low,4.1
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",2_Jyamdi,7.266,High,71.6
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",3_Namobuddha,4.5005,Moderate,6.1
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",4_Satpane_Krishi_Farm,6.4801,High,30.3
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.407,Moderate,5.7
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",6_Sitaram_Furniture_and_Bee_Industry,4.7854,Moderate,7.2
+Reference,"Primary index (reference): six criteria, renormalized pooled weights",7_Dhungkharka,3.7736,Low,2.8

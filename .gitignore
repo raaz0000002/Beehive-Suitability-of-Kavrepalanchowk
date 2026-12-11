@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# run outputs: tables, manifests and figures are kept; rasters go to Zenodo (10.5281/zenodo.23492704)
+results/**/*.tif
+results/figures/*.pdf
+
+# derived scenario layers, rebuilt by reproduce.sh (archived on Zenodo)
+data/standardised/LULC_N1KM.tif
+data/standardised/LULC_N3KM.tif
+data/standardised/LULC_L1.tif
+data/standardised/LULC_L2.tif
+raw/raw_*.tif

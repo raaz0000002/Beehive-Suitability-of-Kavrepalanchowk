@@ -1,0 +1,28 @@
+{
+  "cells_compared": 13926106,
+  "max_abs_difference": 0.0,
+  "mean_abs_difference": 0.0,
+  "cells_with_class_change": 0,
+  "main_mask_cells": 13926106,
+  "all_three_models_same_class_pct": 51.14,
+  "points": {
+    "WLC (main)": {
+      "in_high_or_very_high": 2,
+      "of": 7,
+      "landscape_share_pct": 91.1,
+      "median_percentile": 6.2
+    },
+    "WPM (weighted product)": {
+      "in_high_or_very_high": 1,
+      "of": 7,
+      "landscape_share_pct": 74.26,
+      "median_percentile": 6.1
+    },
+    "TOPSIS (closeness, rescaled 1-9)": {
+      "in_high_or_very_high": 2,
+      "of": 7,
+      "landscape_share_pct": 89.63,
+      "median_percentile": 5.7
+    }
+  }
+}

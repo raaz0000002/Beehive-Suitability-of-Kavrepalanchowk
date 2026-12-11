@@ -1,0 +1,42 @@
+{
+ "cells": 13926106,
+ "cells_main": 13926106,
+ "cells_other": 13926106,
+ "hvh_main_pct": 91.1,
+ "hvh_other_pct": 90.37,
+ "same_class_pct": 84.6,
+ "spearman_r": 0.8699,
+ "points": {
+  "1_Mandandeupur": {
+   "main": "Moderate",
+   "other": "Low"
+  },
+  "2_Jyamdi": {
+   "main": "High",
+   "other": "High"
+  },
+  "3_Namobuddha": {
+   "main": "Moderate",
+   "other": "Moderate"
+  },
+  "4_Satpane_Krishi_Farm": {
+   "main": "High",
+   "other": "High"
+  },
+  "5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
+   "main": "Moderate",
+   "other": "Moderate"
+  },
+  "6_Sitaram_Furniture_and_Bee_Industry": {
+   "main": "Moderate",
+   "other": "Moderate"
+  },
+  "7_Dhungkharka": {
+   "main": "Low",
+   "other": "Low"
+  }
+ },
+ "points_changed": [
+  "1_Mandandeupur"
+ ]
+}

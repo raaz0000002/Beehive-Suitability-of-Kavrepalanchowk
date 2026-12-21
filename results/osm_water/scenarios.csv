@@ -1,2 +1,2 @@
 group,scenario,weights,spearman_r,agreement_pct,weighted_kappa,changed_km2,changed_pct,Very Low_pct,Low_pct,Moderate_pct,High_pct,Very High_pct,high_plus_very_high_pct
-Reference,"Primary index (reference): six criteria, renormalized pooled weights","{""LULC"": 0.4908, ""WATER"": 0.1341, ""ELEV"": 0.1031, ""ROAD"": 0.1013, ""ASPECT"": 0.096, ""SLOPE"": 0.0747}",1.0,100.0,1.0,0.0,0.0,0.001,4.664,4.962,69.293,21.08,90.37
+Reference,"Primary index (reference): six criteria, renormalized pooled weights","{""LULC"": 0.4865, ""WATER"": 0.1484, ""ASPECT"": 0.0989, ""ROAD"": 0.0948, ""ELEV"": 0.0932, ""SLOPE"": 0.0782}",1.0,100.0,1.0,0.0,0.0,0.001,4.658,5.45,71.247,18.644,89.89

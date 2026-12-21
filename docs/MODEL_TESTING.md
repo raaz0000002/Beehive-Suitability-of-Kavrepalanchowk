@@ -54,6 +54,6 @@ the class-break edges, and the weighted kappa.
 - Neighbourhood layers: the buffered land-cover export equals the analysis land-cover layer in 100% of mask cells, and the
   buffer extends 4.8–5.2 km beyond the district rectangle on every side.
 - Land cover of the documented locations within 1 km and 3 km: `results/main/points_context.csv` (Table S3).
-- The pooled weights are recomputed from the study table by `scripts/01_pool_weights.py` (13 studies, 80 study-criterion
+- The pooled weights are recomputed from the study table by `scripts/01_pool_weights.py` (15 studies, 93 study-criterion
   pairs, 4,996 valid bootstrap draws, seed 1; median-share check ρ = 0.905).
 - Every run's `manifest.json` records the SHA-256 hash of each input raster.

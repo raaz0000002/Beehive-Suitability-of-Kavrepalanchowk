@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-11T01:25:25+00:00",
+ "run_utc": "2026-12-21T02:02:54+00:00",
  "python": "3.13.18",
  "numpy": "2.5.3",
  "rasterio": "1.5.2",
@@ -12,17 +12,17 @@
    "file": "../data/standardised/WATER_MERIT.tif",
    "sha256": "5e3107003f68771c47a2a4c608f91847b0274b62badd892448c7e694050ecff5"
   },
-  "ELEV": {
-   "file": "../data/standardised/ELEV.tif",
-   "sha256": "9c0a15ba3bc4898a24bed7aebb100d47168d37d44971b52fdf2e78cecd9e9080"
+  "ASPECT": {
+   "file": "../data/standardised/ASPECT.tif",
+   "sha256": "032a4b1416e3e28df9adac70511a1eb6cfedc483c19697a50641531dee69924d"
   },
   "ROAD": {
    "file": "../data/standardised/ROAD.tif",
    "sha256": "be3515ee34906f59eccb3f94c426d274254966caf1463c6f5a81b209179d22e0"
   },
-  "ASPECT": {
-   "file": "../data/standardised/ASPECT.tif",
-   "sha256": "032a4b1416e3e28df9adac70511a1eb6cfedc483c19697a50641531dee69924d"
+  "ELEV": {
+   "file": "../data/standardised/ELEV.tif",
+   "sha256": "9c0a15ba3bc4898a24bed7aebb100d47168d37d44971b52fdf2e78cecd9e9080"
   },
   "SLOPE": {
    "file": "../data/standardised/SLOPE.tif",
@@ -78,12 +78,12 @@
   }
  },
  "weights": {
-  "LULC": 0.4908237629144843,
-  "WATER": 0.13405033726546847,
-  "ELEV": 0.10314240862284013,
-  "ROAD": 0.10126808507622108,
-  "ASPECT": 0.09599354323055703,
-  "SLOPE": 0.07472186289042898
+  "LULC": 0.4864794202006027,
+  "WATER": 0.14841127688240888,
+  "ASPECT": 0.09891031161243215,
+  "ROAD": 0.0948468297074727,
+  "ELEV": 0.09316077001107403,
+  "SLOPE": 0.07819139158600963
  },
  "breaks": [
   1.0,
@@ -97,48 +97,48 @@
  "cell_km2": 0.0001,
  "area_km2": 1392.6106,
  "score": {
-  "min": 2.464186959218864,
+  "min": 2.4307520881676847,
   "max": 9.0,
-  "mean": 6.905618863618245,
-  "sd": 0.9988709259656815,
-  "median": 7.073460598707409
+  "mean": 6.867476105099716,
+  "sd": 1.0006721598240764,
+  "median": 7.031624816546528
  },
  "class_pixels": {
-  "Very Low": 50,
-  "Low": 532185,
-  "Moderate": 707366,
-  "High": 8338560,
-  "Very High": 4347945
+  "Very Low": 76,
+  "Low": 529285,
+  "Moderate": 739002,
+  "High": 8590751,
+  "Very High": 4066992
  },
  "class_pct": {
-  "Very Low": 0.0003590379105257421,
-  "Low": 3.821491808262841,
-  "Moderate": 5.079424212339042,
-  "High": 59.87718318387064,
-  "Very High": 31.221541757616954
+  "Very Low": 0.000545737623999128,
+  "Low": 3.800667609452348,
+  "Moderate": 5.306594679086889,
+  "High": 61.688105777738585,
+  "Very High": 29.204086196098178
  },
- "high_plus_very_high_pct": 91.0987249414876,
+ "high_plus_very_high_pct": 90.89219197383677,
  "classification_methods": [
   [
    "Fixed 1-9 equal interval (primary)",
    "1.0000 / 2.6000 / 4.2000 / 5.8000 / 7.4000 / 9.0000",
-   91.1,
+   90.89,
    100.0,
    1.0
   ],
   [
    "Observed-range equal interval",
-   "2.4642 / 3.7713 / 5.0785 / 6.3857 / 7.6928 / 9.0000",
-   81.02,
-   71.13,
-   0.769
+   "2.4308 / 3.7446 / 5.0585 / 6.3723 / 7.6862 / 9.0000",
+   79.4,
+   70.73,
+   0.765
   ],
   [
    "Quantile (quintiles)",
-   "2.4642 / 6.4131 / 6.8818 / 7.2440 / 7.6455 / 9.0000",
-   39.97,
-   28.7,
-   0.394
+   "2.4308 / 6.3548 / 6.8457 / 7.2030 / 7.6091 / 9.0000",
+   39.99,
+   30.77,
+   0.392
   ]
  ],
  "scenario_count": 66,
@@ -154,23 +154,23 @@
  "points": {
   "n": 7,
   "in_high_or_very_high": 2,
-  "median_percentile": 6.2
+  "median_percentile": 6.1
  },
  "stability": {
-  "all_mean_pct": 87.8531494140625,
-  "all_ge90_pct": 51.75598979355751,
-  "weights_mean_pct": 91.36300659179688,
-  "weights_ge90_pct": 71.22380082414999,
+  "all_mean_pct": 88.28868103027344,
+  "all_ge90_pct": 54.864101996638546,
+  "weights_mean_pct": 91.595703125,
+  "weights_ge90_pct": 72.96280812453962,
   "n_all": 66,
   "n_weights": 57
  },
  "score_sd": {
-  "mean": 0.36050501465797424,
-  "max": 0.8825525045394897,
-  "p99": 0.7459882497787476
+  "mean": 0.3562420904636383,
+  "max": 0.8749793171882629,
+  "p99": 0.7371112108230591
  },
  "hvh_range_pct": [
-  50.89,
-  97.41
+  50.33,
+  96.81
  ]
 }

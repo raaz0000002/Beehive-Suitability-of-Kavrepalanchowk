@@ -1,0 +1,66 @@
+group,scenario,changed_pct,changed_1_pct,changed_2plus_pct,up_pct,down_pct
+Criterion weights,Land use/land cover −30%,23.55,23.55,0.0,5.18,18.37
+Criterion weights,Land use/land cover −20%,15.67,15.67,0.0,3.16,12.52
+Criterion weights,Land use/land cover −10%,7.96,7.96,0.0,1.78,6.18
+Criterion weights,Land use/land cover +10%,8.98,8.98,0.0,6.79,2.2
+Criterion weights,Land use/land cover +20%,19.64,19.64,0.0,14.93,4.71
+Criterion weights,Land use/land cover +30%,27.94,27.94,0.0,21.93,6.0
+Criterion weights,Distance to stream −30%,8.44,8.44,0.0,6.54,1.9
+Criterion weights,Distance to stream −20%,5.46,5.46,0.0,4.35,1.11
+Criterion weights,Distance to stream −10%,2.6,2.6,0.0,2.01,0.58
+Criterion weights,Distance to stream +10%,2.43,2.43,0.0,0.66,1.76
+Criterion weights,Distance to stream +20%,4.89,4.89,0.0,1.31,3.58
+Criterion weights,Distance to stream +30%,7.19,7.19,0.0,1.77,5.42
+Criterion weights,Aspect −30%,2.39,2.39,0.0,1.22,1.18
+Criterion weights,Aspect −20%,1.64,1.64,0.0,0.87,0.77
+Criterion weights,Aspect −10%,0.95,0.95,0.0,0.49,0.46
+Criterion weights,Aspect +10%,0.95,0.95,0.0,0.45,0.5
+Criterion weights,Aspect +20%,1.78,1.78,0.0,0.87,0.91
+Criterion weights,Aspect +30%,2.63,2.63,0.0,1.32,1.31
+Criterion weights,Distance to road −30%,4.72,4.72,0.0,2.95,1.76
+Criterion weights,Distance to road −20%,3.17,3.17,0.0,1.99,1.18
+Criterion weights,Distance to road −10%,1.53,1.53,0.0,0.92,0.61
+Criterion weights,Distance to road +10%,1.68,1.68,0.0,0.69,0.99
+Criterion weights,Distance to road +20%,3.24,3.24,0.0,1.33,1.91
+Criterion weights,Distance to road +30%,4.79,4.79,0.0,1.98,2.81
+Criterion weights,Elevation −30%,2.75,2.75,0.0,0.75,2.01
+Criterion weights,Elevation −20%,1.93,1.93,0.0,0.51,1.42
+Criterion weights,Elevation −10%,0.96,0.96,0.0,0.28,0.68
+Criterion weights,Elevation +10%,0.93,0.93,0.0,0.72,0.21
+Criterion weights,Elevation +20%,1.8,1.8,0.0,1.33,0.46
+Criterion weights,Elevation +30%,2.88,2.88,0.0,2.13,0.75
+Criterion weights,Slope −30%,4.87,4.87,0.0,4.47,0.4
+Criterion weights,Slope −20%,3.23,3.23,0.0,2.99,0.24
+Criterion weights,Slope −10%,1.66,1.66,0.0,1.54,0.12
+Criterion weights,Slope +10%,1.63,1.63,0.0,0.1,1.53
+Criterion weights,Slope +20%,3.19,3.19,0.0,0.24,2.95
+Criterion weights,Slope +30%,4.71,4.71,0.0,0.31,4.39
+Criterion weights,Remove land use/land cover,71.4,60.54,10.86,12.88,58.51
+Criterion weights,Remove distance to stream,25.11,25.11,0.0,18.56,6.55
+Criterion weights,Remove aspect,8.42,8.42,0.0,4.03,4.38
+Criterion weights,Remove distance to road,15.89,15.89,0.0,9.51,6.38
+Criterion weights,Remove elevation,9.56,9.56,0.0,2.82,6.74
+Criterion weights,Remove slope,16.93,16.93,0.0,15.48,1.45
+Criterion weights,Land use/land cover at 90% lower bound (0.414),11.72,11.72,0.0,2.5,9.22
+Criterion weights,Land use/land cover at 90% upper bound (0.552),12.64,12.64,0.0,9.47,3.17
+Criterion weights,Distance to stream at 90% lower bound (0.117),5.84,5.84,0.0,4.64,1.21
+Criterion weights,Distance to stream at 90% upper bound (0.181),5.26,5.26,0.0,1.38,3.88
+Criterion weights,Aspect at 90% lower bound (0.061),3.1,3.1,0.0,1.58,1.53
+Criterion weights,Aspect at 90% upper bound (0.148),4.45,4.45,0.0,2.27,2.17
+Criterion weights,Distance to road at 90% lower bound (0.063),5.2,5.2,0.0,3.28,1.91
+Criterion weights,Distance to road at 90% upper bound (0.137),6.97,6.97,0.0,2.88,4.09
+Criterion weights,Elevation at 90% lower bound (0.068),2.42,2.42,0.0,0.66,1.76
+Criterion weights,Elevation at 90% upper bound (0.117),2.37,2.37,0.0,1.71,0.66
+Criterion weights,Slope at 90% lower bound (0.053),5.02,5.02,0.0,4.61,0.42
+Criterion weights,Slope at 90% upper bound (0.112),6.61,6.61,0.0,0.5,6.1
+Criterion weights,Equal weights,47.93,45.7,2.23,10.05,37.87
+Criterion weights,Rank-order centroid (ROC),17.45,17.45,0.0,6.54,10.91
+Vegetation index,Land use/land cover weight split 50:50 with NDVI,21.24,21.22,0.02,5.43,15.81
+Climate-inclusive,Climate-inclusive: 1991–2020 normals (eight pooled weights),28.42,28.42,0.0,1.82,26.6
+Climate-inclusive,Climate-inclusive: WorldClim 1960–1990 normals,28.36,28.36,0.0,1.78,26.57
+Climate-inclusive,Climate-inclusive: TerraClimate 1991–2020 (~4 km),28.67,28.67,0.0,2.02,26.65
+Climate-inclusive,Climate-inclusive: MODIS LST for temperature,26.47,26.47,0.0,2.41,24.06
+Land-cover class scores,"Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)",35.37,35.37,0.0,1.6,33.77
+Land-cover class scores,"Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)",58.74,45.68,13.06,2.74,55.99
+Neighborhood land cover,Neighborhood land cover: 1 km radius,31.1,27.73,3.36,13.35,17.75
+Neighborhood land cover,Neighborhood land cover: 3 km radius,35.55,31.18,4.37,15.04,20.51

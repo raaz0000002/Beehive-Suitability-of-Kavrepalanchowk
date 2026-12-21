@@ -1,0 +1,15 @@
+set,id,score,excluded_by,percentile_among_remaining,in_top20,top20_share_within_500m_pct
+standard,1_Mandandeupur,4.221,built,0.0,False,9.8
+standard,2_Jyamdi,7.125,-,50.1,False,0.0
+standard,3_Namobuddha,4.634,built,0.0,False,40.7
+standard,4_Satpane_Krishi_Farm,6.372,-,13.1,False,2.8
+standard,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.576,built,0.0,False,0.0
+standard,6_Sitaram_Furniture_and_Bee_Industry,4.811,built,0.0,False,34.9
+standard,7_Dhungkharka,3.902,built,0.0,False,18.5
+with_road_buffer,1_Mandandeupur,4.221,built;road,0.0,False,2.1
+with_road_buffer,2_Jyamdi,7.125,road,52.7,False,0.0
+with_road_buffer,3_Namobuddha,4.634,built;road,0.0,False,57.4
+with_road_buffer,4_Satpane_Krishi_Farm,6.372,road,14.5,False,6.0
+with_road_buffer,5_Shree_Bhagwati_Beekeeping_Farmers_Group,4.576,built;road,0.0,False,0.0
+with_road_buffer,6_Sitaram_Furniture_and_Bee_Industry,4.811,built;road,0.0,False,0.0
+with_road_buffer,7_Dhungkharka,3.902,built;road,0.0,False,7.6

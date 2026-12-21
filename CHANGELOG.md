@@ -1,5 +1,27 @@
 # Changelog
 
+## v3.2.0 (21 December 2026): code of the revised manuscript (revision 1)
+
+Responds to the three reviews of manuscript agriculture-4793392 (*Agriculture*). Same six-criterion pixel index and
+66-scenario ensemble as v3.1.0; every number is recomputed.
+
+- Literature: OpenAlex search of 8 December 2026 (five recorded queries; `data/literature/search_2026-12-08/`); two further
+  studies pooled (Mengistu et al. 2025; Bareke et al. 2024), so 15 studies and 93 study-criterion pairs. Primary weights:
+  LULC 0.486, stream 0.148, aspect 0.099, road 0.095, elevation 0.093, slope 0.078 (sum of the six in the eight-criterion set 0.752).
+- New robustness tests outside the ensemble (`09_review_tests.py`, `09b_joint_bootstrap.py`, `09c_distance_tests.py`):
+  aspect 1-9; stream thresholds 0.5/2/5 km2; stream optimum 50-200 m; road disturbance rule; 2 km and distance-weighted
+  1 km neighbourhoods; decreasing and mid-range precipitation; 1000 joint bootstrap weight sets; pooling without
+  author-weighted or Turkish studies; 30 m and 90 m grids; stability by scenario group; one- versus two-class changes;
+  climate scenarios compared pairwise; positional sensitivity of the documented locations; Monte Carlo error of the
+  bootstrap bounds; correlation matrix; road distance in metres.
+- `gee/08_review_distances.js`: raw distances to streams (four thresholds) and roads on the model grid; aligned copy in
+  `raw/review_distances_aligned.tif`.
+- Planning layer and local-level summary (`08_planning_layer.py`; Figure 11, Table 12); boundaries now come from
+  geoBoundaries and the analysis-mask outline (`kavre_outline.py`), so no district file needs to be redistributed.
+- Figures redrawn in the style of the submitted figures (`05r_review_figures.py`, `05s_workflow_r1.py`,
+  `05t_figure1_notes.py`); new panels 6c (histogram), 7d (model agreement), 9c (high and stable), Figures 11, S2, S3, S4.
+- `10_supplement_tables.py` writes Supplementary Tables S1-S12; `06_verify.py` checks 757 numbers.
+
 ## v3.1.0 (11 December 2026): code of the submitted manuscript (version 3.1)
 
 Matches the manuscript submitted to *Agriculture* and the Zenodo archive https://doi.org/10.5281/zenodo.23492704 (v3).

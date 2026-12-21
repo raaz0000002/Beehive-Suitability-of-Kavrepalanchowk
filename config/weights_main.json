@@ -1,41 +1,41 @@
 {
- "_note": "Primary six-criterion landscape index. Weights: the six non-climate pooled weights (scripts/01_pool_weights.py; 13 studies) renormalized to sum to 1 at full precision; lo/hi = 90% bootstrap interval of the renormalized weight. LULC = Esri 2024 land cover scored per 10 m cell (Trees 9, Rangeland 7, Crops 5, Water and Flooded Vegetation 2, Built Area, Bare Ground, Snow/Ice 1). Climate, NDVI, LST, recoded and neighbourhood land cover enter only the scenarios. Paths are relative to this file.",
+ "_note": "Primary six-criterion landscape index. Weights: the six non-climate pooled weights (scripts/01_pool_weights.py; 15 studies) renormalized to sum to 1 at full precision; lo/hi = 90% bootstrap interval of the renormalized weight. LULC = Esri 2024 land cover scored per 10 m cell (Trees 9, Rangeland 7, Crops 5, Water and Flooded Vegetation 2, Built Area, Bare Ground, Snow/Ice 1). Climate, NDVI, LST, recoded and neighbourhood land cover enter only the scenarios. Paths are relative to this file.",
  "criteria": {
   "LULC": {
    "file": "../data/standardised/LULC.tif",
-   "weight": 0.4908237629144843,
-   "lo": 0.4120809336937682,
-   "hi": 0.5610612322727797
+   "weight": 0.4864794202006027,
+   "lo": 0.4140341804527547,
+   "hi": 0.5519227789188657
   },
   "WATER": {
    "file": "../data/standardised/WATER_MERIT.tif",
-   "weight": 0.13405033726546847,
-   "lo": 0.10374105568744384,
-   "hi": 0.16503611983002242
-  },
-  "ELEV": {
-   "file": "../data/standardised/ELEV.tif",
-   "weight": 0.10314240862284013,
-   "lo": 0.0794776598932962,
-   "hi": 0.1235976580250495
-  },
-  "ROAD": {
-   "file": "../data/standardised/ROAD.tif",
-   "weight": 0.10126808507622108,
-   "lo": 0.06485523869295019,
-   "hi": 0.15270810126973922
+   "weight": 0.14841127688240888,
+   "lo": 0.11688766475054699,
+   "hi": 0.1805183820645351
   },
   "ASPECT": {
    "file": "../data/standardised/ASPECT.tif",
-   "weight": 0.09599354323055703,
-   "lo": 0.055829446034962565,
-   "hi": 0.1521370695153346
+   "weight": 0.09891031161243215,
+   "lo": 0.061102197395613934,
+   "hi": 0.14764473839268508
+  },
+  "ROAD": {
+   "file": "../data/standardised/ROAD.tif",
+   "weight": 0.0948468297074727,
+   "lo": 0.06334360908219062,
+   "hi": 0.13695291149654848
+  },
+  "ELEV": {
+   "file": "../data/standardised/ELEV.tif",
+   "weight": 0.09316077001107403,
+   "lo": 0.06802431466974838,
+   "hi": 0.1171876555553987
   },
   "SLOPE": {
    "file": "../data/standardised/SLOPE.tif",
-   "weight": 0.07472186289042898,
-   "lo": 0.050214230188061586,
-   "hi": 0.1101802546822756
+   "weight": 0.07819139158600963,
+   "lo": 0.05344471087357148,
+   "hi": 0.11203888383324907
   }
  },
  "scenario_layers": {
@@ -82,14 +82,14 @@
   "with": "NDVI"
  },
  "climate_weights": {
-  "LULC": 0.3607455318414983,
-  "AIRT": 0.1352355408284747,
-  "PREC": 0.1297846984129765,
-  "WATER": 0.0985242848129768,
-  "ELEV": 0.07580758281367551,
-  "SLOPE": 0.05491905691064058,
-  "ASPECT": 0.07055331143796022,
-  "ROAD": 0.07442999294179733
+  "LULC": 0.36559110870222594,
+  "AIRT": 0.12384028028805202,
+  "PREC": 0.12465596945778033,
+  "WATER": 0.1115316311571399,
+  "ELEV": 0.07001066803988812,
+  "SLOPE": 0.05876112401447839,
+  "ASPECT": 0.0743314701155511,
+  "ROAD": 0.07127774822488411
  },
  "climate_scenarios": {
   "Climate-inclusive: 1991–2020 normals (eight pooled weights)": {

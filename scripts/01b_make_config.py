@@ -24,7 +24,7 @@ def criteria(water="WATER_MERIT.tif"):
 
 main = {
     "_note": ("Primary six-criterion landscape index. Weights: the six non-climate pooled weights (scripts/01_pool_weights.py; "
-              "13 studies) renormalized to sum to 1 at full precision; lo/hi = 90% bootstrap interval of the renormalized "
+              "15 studies) renormalized to sum to 1 at full precision; lo/hi = 90% bootstrap interval of the renormalized "
               "weight. LULC = Esri 2024 land cover scored per 10 m cell (Trees 9, Rangeland 7, Crops 5, Water and Flooded "
               "Vegetation 2, Built Area, Bare Ground, Snow/Ice 1). Climate, NDVI, LST, recoded and neighbourhood land cover "
               "enter only the scenarios. Paths are relative to this file."),

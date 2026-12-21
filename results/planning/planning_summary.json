@@ -1,0 +1,53 @@
+{
+ "cells": 13926106,
+ "area_km2": 1392.6106,
+ "constraint_km2": {
+  "built": 101.3224,
+  "water": 4.9739,
+  "steep": 171.72920000000002,
+  "road": 519.4497
+ },
+ "constraint_pct": {
+  "built": 7.27571655709069,
+  "water": 0.3571637326327977,
+  "steep": 12.331458628851454,
+  "road": 37.300426982244716
+ },
+ "sets": {
+  "standard": {
+   "constraints": [
+    "built",
+    "water",
+    "steep"
+   ],
+   "excluded_km2": 277.4587,
+   "excluded_pct": 19.92363838103774,
+   "remaining_km2": 1115.1519,
+   "score_threshold_top10": 7.977022322306166,
+   "score_threshold_top20": 7.681201022627613,
+   "score_median": 7.124249681565749,
+   "top10_km2": 111.51650000000001,
+   "top20_km2": 223.0789,
+   "top10_pct_of_district": 8.007730229828784,
+   "top20_pct_of_district": 16.018756427676195
+  },
+  "with_road_buffer": {
+   "constraints": [
+    "built",
+    "water",
+    "steep",
+    "road"
+   ],
+   "excluded_km2": 675.9578,
+   "excluded_pct": 48.53889522311549,
+   "remaining_km2": 716.6528000000001,
+   "score_threshold_top10": 7.907895310023553,
+   "score_threshold_top20": 7.6375412178865165,
+   "score_median": 7.083256127577235,
+   "top10_km2": 71.70530000000001,
+   "top20_km2": 143.42000000000002,
+   "top10_pct_of_district": 5.1489842171242985,
+   "top20_pct_of_district": 10.298643425520385
+  }
+ }
+}

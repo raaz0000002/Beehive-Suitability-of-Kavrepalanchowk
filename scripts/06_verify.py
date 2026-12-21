@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check a fresh run against the numbers reported in the submitted manuscript (results/expected_results.json).
+"""Check a fresh run against the numbers reported in the revised manuscript (results/expected_results.json).
 Prints PASS/FAIL per check, writes results/verification_report.txt and exits 1 on any failure.
 Usage: python scripts/06_verify.py"""
 import csv, json, os, sys
@@ -68,6 +68,23 @@ check("OSM waterways: locations that change class", osm["points_changed"], E["os
 ls = J("main/layer_stats.json")
 for k, v in E["correlations"].items():
     check(f"Spearman {k}", round(ls["spearman"][k], 3), v, 1e-9)
+if "review" in E:
+    RV, DT, PL = J("review/review_tests.json"), J("review/distance_tests.json"), J("planning/planning_summary.json")
+    got = {t["test"]: t for t in RV["tests"] + DT["tests"]}
+    for name, v in E["review"]["tests"].items():
+        for k, x in v.items():
+            check(f"review test [{name}] {k}", got[name][k], x, 1e-9)
+    for k, x in E["review"]["joint_bootstrap"].items():
+        check(f"joint bootstrap {k}", RV["joint_bootstrap"][k], x, 1e-9)
+    for res, v in E["review"]["resolution"].items():
+        for k, x in v.items():
+            check(f"resolution {res} {k}", RV["resolution"][res][k], x, 1e-9)
+    for g, v in E["review"]["stability_by_group"].items():
+        for k, x in v.items():
+            check(f"stability group [{g}] {k}", RV["stability_by_group"][g][k], x, 1e-9)
+    for sname, v in E["review"]["planning"].items():
+        for k, x in v.items():
+            check(f"planning {sname} {k}", round(PL["sets"][sname][k], 3), x, 1e-9)
 report = "\n".join(lines) + f"\n\n{len(lines) - fails} of {len(lines)} checks passed\n"
 open(os.path.join(R, "verification_report.txt"), "w", encoding="utf-8").write(report)
 print(report.splitlines()[-1]); sys.exit(1 if fails else 0)

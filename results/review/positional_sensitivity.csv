@@ -1,0 +1,8 @@
+id,cell_percentile,cell_class,r50_cells,r50_pct_min,r50_pct_median,r50_pct_max,r50_hvh_share,r50_vh_share,r100_cells,r100_pct_min,r100_pct_median,r100_pct_max,r100_hvh_share,r100_vh_share,r250_cells,r250_pct_min,r250_pct_median,r250_pct_max,r250_hvh_share,r250_vh_share
+1_Mandandeupur,3.9,Moderate,81,2.9,3.9,4.7,0.0,0.0,317,1.9,3.8,86.8,5.0,5.0,1961,1.7,5.1,88.3,39.4,21.0
+2_Jyamdi,55.5,High,81,16.5,50.8,65.6,100.0,0.0,317,7.9,50.8,74.5,99.7,2.2,1961,7.6,50.8,75.5,93.0,5.9
+3_Namobuddha,6.1,Moderate,81,4.4,5.4,6.6,0.0,0.0,317,4.3,5.6,99.8,7.3,7.3,1961,3.3,6.1,99.8,31.0,9.1
+4_Satpane_Krishi_Farm,20.6,High,81,13.5,22.1,63.5,100.0,0.0,317,11.9,28.9,71.1,100.0,0.3,1961,9.7,45.6,83.7,100.0,10.5
+5_Shree_Bhagwati_Beekeeping_Farmers_Group,5.8,Moderate,81,4.4,5.8,6.8,0.0,0.0,317,3.7,5.5,26.2,1.3,0.0,1961,3.6,6.0,41.2,15.6,0.0
+6_Sitaram_Furniture_and_Bee_Industry,6.9,Moderate,81,6.5,7.2,7.4,0.0,0.0,317,6.1,7.2,7.6,0.0,0.0,1961,4.8,7.2,7.6,0.0,0.0
+7_Dhungkharka,2.5,Low,81,1.7,2.2,2.9,0.0,0.0,317,1.0,2.0,2.9,0.0,0.0,1961,0.0,2.2,93.6,10.8,5.6

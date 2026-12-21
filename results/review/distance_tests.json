@@ -1,0 +1,125 @@
+{
+ "tests": [
+  {
+   "test": "D1 Stream network: upstream area >= 0.5 km2",
+   "spearman_r": 0.9419,
+   "changed_pct": 10.05,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 10.05,
+   "down_pct": 0.0,
+   "weighted_kappa": 0.896,
+   "high_plus_very_high_pct": 91.69
+  },
+  {
+   "test": "D1 Stream network: upstream area >= 2 km2",
+   "spearman_r": 0.9326,
+   "changed_pct": 8.78,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 0.19,
+   "down_pct": 8.59,
+   "weighted_kappa": 0.906,
+   "high_plus_very_high_pct": 89.84
+  },
+  {
+   "test": "D1 Stream network: upstream area >= 5 km2",
+   "spearman_r": 0.8509,
+   "changed_pct": 17.78,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 0.19,
+   "down_pct": 17.59,
+   "weighted_kappa": 0.806,
+   "high_plus_very_high_pct": 88.43
+  },
+  {
+   "test": "D2 Stream optimum at 50-200 m (0-50 m scored 6)",
+   "spearman_r": 0.9629,
+   "changed_pct": 10.12,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 6.82,
+   "down_pct": 3.3,
+   "weighted_kappa": 0.894,
+   "high_plus_very_high_pct": 91.3
+  },
+  {
+   "test": "D3 Road disturbance: 0-100 m scored 5, optimum 100-300 m",
+   "spearman_r": 0.9439,
+   "changed_pct": 12.38,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 4.33,
+   "down_pct": 8.04,
+   "weighted_kappa": 0.876,
+   "high_plus_very_high_pct": 90.03
+  }
+ ],
+ "stream_missing_edge_cells": 912,
+ "stream_1km2_score_agreement_with_model_pct": 99.34,
+ "stream_0.5km2_ge800_pct": 3.13,
+ "stream_2km2_ge800_pct": 31.17,
+ "stream_5km2_ge800_pct": 50.57,
+ "stream_lt50_pct": 12.26,
+ "road_rebuild_score_agreement_pct": 98.28,
+ "road_distance_m": {
+  "within_100m_pct": 37.3,
+  "q25": 50,
+  "median": 164,
+  "q75": 458,
+  "max": 6262,
+  "ge800_pct": 16.94,
+  "ge1500_pct": 10.08
+ },
+ "road_asset_at_revision": {
+  "ge800_pct": 3.06,
+  "score_agreement_with_model_pct": 61.58
+ },
+ "corr": {
+  "LULC": {
+   "LULC": 1.0,
+   "WATER": -0.092,
+   "ASPECT": -0.219,
+   "ROAD": -0.371,
+   "ELEV": -0.15,
+   "SLOPE": -0.322
+  },
+  "WATER": {
+   "LULC": -0.092,
+   "WATER": 1.0,
+   "ASPECT": -0.008,
+   "ROAD": -0.041,
+   "ELEV": -0.073,
+   "SLOPE": 0.077
+  },
+  "ASPECT": {
+   "LULC": -0.219,
+   "WATER": -0.008,
+   "ASPECT": 1.0,
+   "ROAD": -0.038,
+   "ELEV": -0.012,
+   "SLOPE": -0.006
+  },
+  "ROAD": {
+   "LULC": -0.371,
+   "WATER": -0.041,
+   "ASPECT": -0.038,
+   "ROAD": 1.0,
+   "ELEV": 0.184,
+   "SLOPE": 0.365
+  },
+  "ELEV": {
+   "LULC": -0.15,
+   "WATER": -0.073,
+   "ASPECT": -0.012,
+   "ROAD": 0.184,
+   "ELEV": 1.0,
+   "SLOPE": 0.014
+  },
+  "SLOPE": {
+   "LULC": -0.322,
+   "WATER": 0.077,
+   "ASPECT": -0.006,
+   "ROAD": 0.365,
+   "ELEV": 0.014,
+   "SLOPE": 1.0
+  }
+ },
+ "unassigned_cells": 79797
+}

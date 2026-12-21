@@ -1,4 +1,4 @@
 model,score_min,score_max,score_mean,score_sd,Very Low_pct,Low_pct,Moderate_pct,High_pct,Very High_pct,high_plus_very_high_pct,spearman_vs_WLC,agreement_vs_WLC_pct,weighted_kappa_vs_WLC
-WLC (main),2.4642,9.0,6.9056,0.9989,0.0,3.82,5.08,59.88,31.22,91.1,1.0,100.0,1.0
-WPM (weighted product),1.6129,9.0,6.2972,1.345,2.64,5.14,17.96,55.68,18.58,74.26,0.9163,63.93,0.74
-"TOPSIS (closeness, rescaled 1-9)",2.3702,9.0,6.9195,1.2237,0.0,7.63,2.74,53.94,35.69,89.63,0.9271,81.27,0.836
+WLC (main),2.4308,9.0,6.8675,1.0007,0.0,3.8,5.31,61.69,29.2,90.89,1.0,100.0,1.0
+WPM (weighted product),1.5913,9.0,6.2515,1.3466,2.66,5.21,20.05,54.68,17.39,72.07,0.9198,62.64,0.731
+"TOPSIS (closeness, rescaled 1-9)",2.312,9.0,6.8778,1.2159,0.0,7.63,2.74,55.65,33.98,89.63,0.9321,81.45,0.834

@@ -11,8 +11,13 @@ cm = {r["method"]: r for r in csv.DictReader(open(os.path.join(R, "main/classifi
 ps = list(csv.DictReader(open(os.path.join(R, "main/points_scenarios.csv"), encoding="utf-8")))
 pc = list(csv.DictReader(open(os.path.join(R, "main/points_context.csv"))))
 ls = J("main/layer_stats.json")
-E = {"_note": ("Numbers reported in the submitted manuscript (v3.1: six-criterion primary index, 13 pooled studies, 66 scenarios "
-               "including the reference) and in Tables S1 and S3. scripts/06_verify.py checks a fresh run against them."),
+RV, DT, PL = J("review/review_tests.json"), J("review/distance_tests.json"), J("planning/planning_summary.json")
+E = {"_note": ("Numbers reported in the revised manuscript (revision 1, v3.2.0: six-criterion primary index, 15 pooled studies, "
+               "66 scenarios including the reference, additional robustness tests, planning layer) and in Tables 11, 12, S1, S3. "
+               "scripts/06_verify.py checks a fresh run against them."),
+     "review": {"tests": {t["test"]: dict(spearman_r=t["spearman_r"], changed_pct=t["changed_pct"]) for t in RV["tests"] + DT["tests"]},
+                "joint_bootstrap": RV["joint_bootstrap"], "resolution": RV["resolution"], "stability_by_group": RV["stability_by_group"],
+                "planning": {k: dict(top10_km2=round(v["top10_km2"], 3), top20_km2=round(v["top20_km2"], 3)) for k, v in PL["sets"].items()}},
      "weights": dict(n_studies=pw["n_studies"], n_pairs=pw["n_pairs"], n_boot=pw["n_boot"], lulc_top_in=pw["lulc_top_in"],
                      median_share_spearman=pw["median_share_spearman"], sum_six=pw["sum_six"], pooled=pw["pooled"], landscape=pw["landscape"]),
      "main": dict(cells=m["cells"], area_km2=m["area_km2"], score=m["score"], class_pixels=m["class_pixels"],

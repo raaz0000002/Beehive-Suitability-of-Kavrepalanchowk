@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and the Zenodo archive."
-title: "Mapping relative landscape suitability for Apis cerana beekeeping in Kavrepalanchowk, Nepal: code and data"
-version: 3.1.0
-date-released: "2026-12-11"
+title: "Mapping landscape suitability for Apis cerana beekeeping in Kavrepalanchowk District, Nepal: code and data"
+version: 3.2.0
+date-released: "2026-12-21"
 license: MIT
 repository-code: "https://github.com/raaz0000002/Beehive-Suitability-of-Kavrepalanchowk"
-doi: "10.5281/zenodo.23492704"
-url: "https://doi.org/10.5281/zenodo.23492704"
+doi: "10.5281/zenodo.23490044"
+url: "https://doi.org/10.5281/zenodo.23490044"
 authors:
   - family-names: "Acharya"
     given-names: "Rajkumar"

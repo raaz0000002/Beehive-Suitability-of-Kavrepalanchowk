@@ -1,0 +1,557 @@
+{
+ "aspect_values": {
+  "4.0": 0.082,
+  "5.0": 13.235,
+  "6.0": 23.457,
+  "7.0": 24.802,
+  "8.0": 25.075,
+  "9.0": 13.349
+ },
+ "n1km_check_max_abs_diff_vs_LULC_N1KM": 4.7682198989207336e-07,
+ "neighbourhood_rho_between": {
+  "1km_vs_2km": 0.9351,
+  "2km_vs_3km": 0.9748,
+  "1km_weighted_vs_1km_uniform": 0.9839
+ },
+ "joint_bootstrap": {
+  "bootstrap_draws": 5000,
+  "draws": 1000,
+  "hvh_pct_p5": 88.57,
+  "hvh_pct_median": 90.74,
+  "hvh_pct_p95": 91.51,
+  "agreement_pct_median": 93.31,
+  "agreement_pct_p5": 85.9,
+  "rho_min": 0.908,
+  "rho_p5": 0.9647,
+  "rho_median": 0.9899,
+  "cells_same_class_ge90pct": 76.45,
+  "mean_cell_stability_pct": 92.59
+ },
+ "pooling_subsets": {
+  "without author-judgment weight sets (Abou-Shaara, Elmastas, Mengistu)": {
+   "n_studies": 12,
+   "weights": {
+    "LULC": 0.5208,
+    "WATER": 0.1518,
+    "ASPECT": 0.0877,
+    "ROAD": 0.0955,
+    "ELEV": 0.0845,
+    "SLOPE": 0.0598
+   },
+   "eight": {
+    "LULC": 0.3959,
+    "TEMP": 0.113,
+    "PREC": 0.1268,
+    "WATER": 0.1154,
+    "ELEV": 0.0642,
+    "SLOPE": 0.0454,
+    "ASPECT": 0.0666,
+    "ROAD": 0.0726
+   }
+  },
+  "without the five Turkiye studies": {
+   "n_studies": 10,
+   "weights": {
+    "LULC": 0.4754,
+    "WATER": 0.1783,
+    "ASPECT": 0.0571,
+    "ROAD": 0.1302,
+    "ELEV": 0.0933,
+    "SLOPE": 0.0656
+   },
+   "eight": {
+    "LULC": 0.3472,
+    "TEMP": 0.1343,
+    "PREC": 0.1354,
+    "WATER": 0.1302,
+    "ELEV": 0.0681,
+    "SLOPE": 0.0479,
+    "ASPECT": 0.0417,
+    "ROAD": 0.0951
+   }
+  }
+ },
+ "stability_by_group": {
+  "Criterion weights": {
+   "n": 56,
+   "mean_same_class_pct": 91.45,
+   "cells_same_in_all_pct": 20.22
+  },
+  "Vegetation index": {
+   "n": 1,
+   "mean_same_class_pct": 78.76,
+   "cells_same_in_all_pct": 78.76
+  },
+  "Climate-inclusive": {
+   "n": 4,
+   "mean_same_class_pct": 72.02,
+   "cells_same_in_all_pct": 66.74
+  },
+  "Land-cover class scores": {
+   "n": 2,
+   "mean_same_class_pct": 52.95,
+   "cells_same_in_all_pct": 41.26
+  },
+  "Neighborhood land cover": {
+   "n": 2,
+   "mean_same_class_pct": 66.68,
+   "cells_same_in_all_pct": 61.25
+  }
+ },
+ "climate_pairwise": [
+  {
+   "a": "Climate-inclusive: 1991\u20132020 normals (eight pooled weights)",
+   "b": "Climate-inclusive: WorldClim 1960\u20131990 normals",
+   "rho": 0.9984,
+   "same_class_pct": 99.45
+  },
+  {
+   "a": "Climate-inclusive: 1991\u20132020 normals (eight pooled weights)",
+   "b": "Climate-inclusive: TerraClimate 1991\u20132020 (~4 km)",
+   "rho": 0.9648,
+   "same_class_pct": 92.78
+  },
+  {
+   "a": "Climate-inclusive: 1991\u20132020 normals (eight pooled weights)",
+   "b": "Climate-inclusive: MODIS LST for temperature",
+   "rho": 0.9815,
+   "same_class_pct": 95.49
+  },
+  {
+   "a": "Climate-inclusive: WorldClim 1960\u20131990 normals",
+   "b": "Climate-inclusive: TerraClimate 1991\u20132020 (~4 km)",
+   "rho": 0.9628,
+   "same_class_pct": 92.57
+  },
+  {
+   "a": "Climate-inclusive: WorldClim 1960\u20131990 normals",
+   "b": "Climate-inclusive: MODIS LST for temperature",
+   "rho": 0.9798,
+   "same_class_pct": 95.26
+  },
+  {
+   "a": "Climate-inclusive: TerraClimate 1991\u20132020 (~4 km)",
+   "b": "Climate-inclusive: MODIS LST for temperature",
+   "rho": 0.9436,
+   "same_class_pct": 90.65
+  }
+ ],
+ "resolution": {
+  "30 m": {
+   "cells": 1547360,
+   "spearman_vs_10m": 0.9949,
+   "same_class_pct": 99.68,
+   "weighted_kappa": 0.993,
+   "hvh_pct": 90.88,
+   "hvh_pct_10m_same_cells": 90.88
+  },
+  "90 m": {
+   "cells": 171935,
+   "spearman_vs_10m": 0.9647,
+   "same_class_pct": 98.07,
+   "weighted_kappa": 0.957,
+   "hvh_pct": 91.05,
+   "hvh_pct_10m_same_cells": 90.86
+  }
+ },
+ "positional": [
+  {
+   "id": "1_Mandandeupur",
+   "cell_percentile": 3.9,
+   "cell_class": "Moderate",
+   "r50_cells": 81,
+   "r50_pct_min": 2.9,
+   "r50_pct_median": 3.9,
+   "r50_pct_max": 4.7,
+   "r50_hvh_share": 0.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 1.9,
+   "r100_pct_median": 3.8,
+   "r100_pct_max": 86.8,
+   "r100_hvh_share": 5.0,
+   "r100_vh_share": 5.0,
+   "r250_cells": 1961,
+   "r250_pct_min": 1.7,
+   "r250_pct_median": 5.1,
+   "r250_pct_max": 88.3,
+   "r250_hvh_share": 39.4,
+   "r250_vh_share": 21.0
+  },
+  {
+   "id": "2_Jyamdi",
+   "cell_percentile": 55.5,
+   "cell_class": "High",
+   "r50_cells": 81,
+   "r50_pct_min": 16.5,
+   "r50_pct_median": 50.8,
+   "r50_pct_max": 65.6,
+   "r50_hvh_share": 100.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 7.9,
+   "r100_pct_median": 50.8,
+   "r100_pct_max": 74.5,
+   "r100_hvh_share": 99.7,
+   "r100_vh_share": 2.2,
+   "r250_cells": 1961,
+   "r250_pct_min": 7.6,
+   "r250_pct_median": 50.8,
+   "r250_pct_max": 75.5,
+   "r250_hvh_share": 93.0,
+   "r250_vh_share": 5.9
+  },
+  {
+   "id": "3_Namobuddha",
+   "cell_percentile": 6.1,
+   "cell_class": "Moderate",
+   "r50_cells": 81,
+   "r50_pct_min": 4.4,
+   "r50_pct_median": 5.4,
+   "r50_pct_max": 6.6,
+   "r50_hvh_share": 0.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 4.3,
+   "r100_pct_median": 5.6,
+   "r100_pct_max": 99.8,
+   "r100_hvh_share": 7.3,
+   "r100_vh_share": 7.3,
+   "r250_cells": 1961,
+   "r250_pct_min": 3.3,
+   "r250_pct_median": 6.1,
+   "r250_pct_max": 99.8,
+   "r250_hvh_share": 31.0,
+   "r250_vh_share": 9.1
+  },
+  {
+   "id": "4_Satpane_Krishi_Farm",
+   "cell_percentile": 20.6,
+   "cell_class": "High",
+   "r50_cells": 81,
+   "r50_pct_min": 13.5,
+   "r50_pct_median": 22.1,
+   "r50_pct_max": 63.5,
+   "r50_hvh_share": 100.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 11.9,
+   "r100_pct_median": 28.9,
+   "r100_pct_max": 71.1,
+   "r100_hvh_share": 100.0,
+   "r100_vh_share": 0.3,
+   "r250_cells": 1961,
+   "r250_pct_min": 9.7,
+   "r250_pct_median": 45.6,
+   "r250_pct_max": 83.7,
+   "r250_hvh_share": 100.0,
+   "r250_vh_share": 10.5
+  },
+  {
+   "id": "5_Shree_Bhagwati_Beekeeping_Farmers_Group",
+   "cell_percentile": 5.8,
+   "cell_class": "Moderate",
+   "r50_cells": 81,
+   "r50_pct_min": 4.4,
+   "r50_pct_median": 5.8,
+   "r50_pct_max": 6.8,
+   "r50_hvh_share": 0.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 3.7,
+   "r100_pct_median": 5.5,
+   "r100_pct_max": 26.2,
+   "r100_hvh_share": 1.3,
+   "r100_vh_share": 0.0,
+   "r250_cells": 1961,
+   "r250_pct_min": 3.6,
+   "r250_pct_median": 6.0,
+   "r250_pct_max": 41.2,
+   "r250_hvh_share": 15.6,
+   "r250_vh_share": 0.0
+  },
+  {
+   "id": "6_Sitaram_Furniture_and_Bee_Industry",
+   "cell_percentile": 6.9,
+   "cell_class": "Moderate",
+   "r50_cells": 81,
+   "r50_pct_min": 6.5,
+   "r50_pct_median": 7.2,
+   "r50_pct_max": 7.4,
+   "r50_hvh_share": 0.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 6.1,
+   "r100_pct_median": 7.2,
+   "r100_pct_max": 7.6,
+   "r100_hvh_share": 0.0,
+   "r100_vh_share": 0.0,
+   "r250_cells": 1961,
+   "r250_pct_min": 4.8,
+   "r250_pct_median": 7.2,
+   "r250_pct_max": 7.6,
+   "r250_hvh_share": 0.0,
+   "r250_vh_share": 0.0
+  },
+  {
+   "id": "7_Dhungkharka",
+   "cell_percentile": 2.5,
+   "cell_class": "Low",
+   "r50_cells": 81,
+   "r50_pct_min": 1.7,
+   "r50_pct_median": 2.2,
+   "r50_pct_max": 2.9,
+   "r50_hvh_share": 0.0,
+   "r50_vh_share": 0.0,
+   "r100_cells": 317,
+   "r100_pct_min": 1.0,
+   "r100_pct_median": 2.0,
+   "r100_pct_max": 2.9,
+   "r100_hvh_share": 0.0,
+   "r100_vh_share": 0.0,
+   "r250_cells": 1961,
+   "r250_pct_min": 0.0,
+   "r250_pct_median": 2.2,
+   "r250_pct_max": 93.6,
+   "r250_hvh_share": 10.8,
+   "r250_vh_share": 5.6
+  }
+ ],
+ "bootstrap_mc_error": {
+  "eight": {
+   "LULC": {
+    "lo_mean": 0.3052,
+    "lo_sd": 0.001,
+    "hi_mean": 0.4203,
+    "hi_sd": 0.0012
+   },
+   "TEMP": {
+    "lo_mean": 0.0824,
+    "lo_sd": 0.0006,
+    "hi_mean": 0.1823,
+    "hi_sd": 0.0016
+   },
+   "PREC": {
+    "lo_mean": 0.0998,
+    "lo_sd": 0.0004,
+    "hi_mean": 0.1506,
+    "hi_sd": 0.0007
+   },
+   "WATER": {
+    "lo_mean": 0.0821,
+    "lo_sd": 0.0004,
+    "hi_mean": 0.1431,
+    "hi_sd": 0.0006
+   },
+   "ELEV": {
+    "lo_mean": 0.0512,
+    "lo_sd": 0.0004,
+    "hi_mean": 0.0884,
+    "hi_sd": 0.0003
+   },
+   "SLOPE": {
+    "lo_mean": 0.0395,
+    "lo_sd": 0.0003,
+    "hi_mean": 0.0853,
+    "hi_sd": 0.0005
+   },
+   "ASPECT": {
+    "lo_mean": 0.044,
+    "lo_sd": 0.0005,
+    "hi_mean": 0.113,
+    "hi_sd": 0.0006
+   },
+   "ROAD": {
+    "lo_mean": 0.0496,
+    "lo_sd": 0.0003,
+    "hi_mean": 0.0993,
+    "hi_sd": 0.0006
+   }
+  },
+  "six": {
+   "LULC": {
+    "lo_mean": 0.4145,
+    "lo_sd": 0.0011,
+    "hi_mean": 0.5513,
+    "hi_sd": 0.0011
+   },
+   "WATER": {
+    "lo_mean": 0.116,
+    "lo_sd": 0.0005,
+    "hi_mean": 0.1814,
+    "hi_sd": 0.0006
+   },
+   "ASPECT": {
+    "lo_mean": 0.0612,
+    "lo_sd": 0.0007,
+    "hi_mean": 0.1469,
+    "hi_sd": 0.0007
+   },
+   "ROAD": {
+    "lo_mean": 0.0631,
+    "lo_sd": 0.0004,
+    "hi_mean": 0.1396,
+    "hi_sd": 0.0011
+   },
+   "ELEV": {
+    "lo_mean": 0.0687,
+    "lo_sd": 0.0005,
+    "hi_mean": 0.1174,
+    "hi_sd": 0.0003
+   },
+   "SLOPE": {
+    "lo_mean": 0.0535,
+    "lo_sd": 0.0004,
+    "hi_mean": 0.1124,
+    "hi_sd": 0.0006
+   }
+  }
+ },
+ "area": {
+  "polygon_km2": 1393.67,
+  "cells_centre_inside": 13936401,
+  "cells_centre_inside_km2": 1393.64,
+  "mask_cells": 13926106,
+  "mask_km2": 1392.61,
+  "inside_not_in_mask_cells": 90092,
+  "mask_outside_polygon_cells": 79797,
+  "nodata_cells_by_layer_inside": {
+   "LULC": 90092,
+   "WATER": 90092,
+   "ASPECT": 90092,
+   "ROAD": 90092,
+   "ELEV": 90092,
+   "SLOPE": 90092,
+   "LULC_L1": 90092,
+   "LULC_L2": 90092,
+   "LULC_N1KM": 90092,
+   "LULC_N3KM": 90092,
+   "AIRT": 90092,
+   "PREC": 90092,
+   "AIRT_WC": 90092,
+   "PREC_WC": 90092,
+   "AIRT_TC": 90092,
+   "PREC_TC": 90092,
+   "LST": 90092,
+   "NDVI": 90092
+  }
+ },
+ "tests": [
+  {
+   "test": "T1 Aspect rescaled to 1-9",
+   "spearman_r": 0.9943,
+   "changed_pct": 7.2,
+   "changed_1_pct": 7.2,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 0.0,
+   "down_pct": 7.2,
+   "weighted_kappa": 0.923,
+   "high_plus_very_high_pct": 89.93,
+   "Very Low_pct": 0.0,
+   "Low_pct": 4.43,
+   "Moderate_pct": 5.64,
+   "High_pct": 66.34,
+   "Very High_pct": 23.59
+  },
+  {
+   "test": "T2 Climate-inclusive, precipitation inverse",
+   "spearman_r": 0.7722,
+   "changed_pct": 31.09,
+   "changed_1_pct": 31.09,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 3.92,
+   "down_pct": 27.17,
+   "weighted_kappa": 0.659,
+   "high_plus_very_high_pct": 81.76,
+   "Very Low_pct": 0.0,
+   "Low_pct": 2.42,
+   "Moderate_pct": 15.83,
+   "High_pct": 68.05,
+   "Very High_pct": 13.7,
+   "changed_vs_climate_increasing_pct": 25.58,
+   "spearman_vs_climate_increasing": 0.6665
+  },
+  {
+   "test": "T2 Climate-inclusive, precipitation peaked",
+   "spearman_r": 0.8537,
+   "changed_pct": 27.3,
+   "changed_1_pct": 27.3,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 3.23,
+   "down_pct": 24.07,
+   "weighted_kappa": 0.667,
+   "high_plus_very_high_pct": 85.55,
+   "Very Low_pct": 0.0,
+   "Low_pct": 1.6,
+   "Moderate_pct": 12.85,
+   "High_pct": 74.04,
+   "Very High_pct": 11.51,
+   "changed_vs_climate_increasing_pct": 16.16,
+   "spearman_vs_climate_increasing": 0.851
+  },
+  {
+   "test": "T3 Neighborhood land cover, 2 km uniform",
+   "spearman_r": 0.5543,
+   "changed_pct": 34.02,
+   "changed_1_pct": 29.98,
+   "changed_2plus_pct": 4.05,
+   "up_pct": 14.4,
+   "down_pct": 19.62,
+   "weighted_kappa": 0.3,
+   "high_plus_very_high_pct": 96.43,
+   "Very Low_pct": 0.0,
+   "Low_pct": 0.01,
+   "Moderate_pct": 3.56,
+   "High_pct": 78.65,
+   "Very High_pct": 17.79
+  },
+  {
+   "test": "T3 Neighborhood land cover, 1 km distance-weighted",
+   "spearman_r": 0.6748,
+   "changed_pct": 28.87,
+   "changed_1_pct": 25.93,
+   "changed_2plus_pct": 2.94,
+   "up_pct": 12.55,
+   "down_pct": 16.32,
+   "weighted_kappa": 0.451,
+   "high_plus_very_high_pct": 95.46,
+   "Very Low_pct": 0.0,
+   "Low_pct": 0.07,
+   "Moderate_pct": 4.47,
+   "High_pct": 75.95,
+   "Very High_pct": 19.51
+  },
+  {
+   "test": "T5 Pooled weights without author-judgment weight sets (Abou-Shaara, Elmastas, Mengistu)",
+   "spearman_r": 0.997,
+   "changed_pct": 6.14,
+   "changed_1_pct": 6.14,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 4.98,
+   "down_pct": 1.16,
+   "weighted_kappa": 0.939,
+   "high_plus_very_high_pct": 91.03,
+   "Very Low_pct": 0.0,
+   "Low_pct": 4.83,
+   "Moderate_pct": 4.14,
+   "High_pct": 57.11,
+   "Very High_pct": 33.92
+  },
+  {
+   "test": "T5 Pooled weights without the five Turkiye studies",
+   "spearman_r": 0.9872,
+   "changed_pct": 7.17,
+   "changed_1_pct": 7.17,
+   "changed_2plus_pct": 0.0,
+   "up_pct": 2.54,
+   "down_pct": 4.62,
+   "weighted_kappa": 0.924,
+   "high_plus_very_high_pct": 88.79,
+   "Very Low_pct": 0.0,
+   "Low_pct": 3.29,
+   "Moderate_pct": 7.92,
+   "High_pct": 60.06,
+   "Very High_pct": 28.73
+  }
+ ]
+}

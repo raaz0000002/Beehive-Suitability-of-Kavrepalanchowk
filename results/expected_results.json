@@ -1,49 +1,170 @@
 {
- "_note": "Numbers reported in the submitted manuscript (v3.1: six-criterion primary index, 13 pooled studies, 66 scenarios including the reference) and in Tables S1 and S3. scripts/06_verify.py checks a fresh run against them.",
+ "_note": "Numbers reported in the revised manuscript (revision 1, v3.2.0: six-criterion primary index, 15 pooled studies, 66 scenarios including the reference, additional robustness tests, planning layer) and in Tables 11, 12, S1, S3. scripts/06_verify.py checks a fresh run against them.",
+ "review": {
+  "tests": {
+   "T1 Aspect rescaled to 1-9": {
+    "spearman_r": 0.9943,
+    "changed_pct": 7.2
+   },
+   "T2 Climate-inclusive, precipitation inverse": {
+    "spearman_r": 0.7722,
+    "changed_pct": 31.09
+   },
+   "T2 Climate-inclusive, precipitation peaked": {
+    "spearman_r": 0.8537,
+    "changed_pct": 27.3
+   },
+   "T3 Neighborhood land cover, 2 km uniform": {
+    "spearman_r": 0.5543,
+    "changed_pct": 34.02
+   },
+   "T3 Neighborhood land cover, 1 km distance-weighted": {
+    "spearman_r": 0.6748,
+    "changed_pct": 28.87
+   },
+   "T5 Pooled weights without author-judgment weight sets (Abou-Shaara, Elmastas, Mengistu)": {
+    "spearman_r": 0.997,
+    "changed_pct": 6.14
+   },
+   "T5 Pooled weights without the five Turkiye studies": {
+    "spearman_r": 0.9872,
+    "changed_pct": 7.17
+   },
+   "D1 Stream network: upstream area >= 0.5 km2": {
+    "spearman_r": 0.9419,
+    "changed_pct": 10.05
+   },
+   "D1 Stream network: upstream area >= 2 km2": {
+    "spearman_r": 0.9326,
+    "changed_pct": 8.78
+   },
+   "D1 Stream network: upstream area >= 5 km2": {
+    "spearman_r": 0.8509,
+    "changed_pct": 17.78
+   },
+   "D2 Stream optimum at 50-200 m (0-50 m scored 6)": {
+    "spearman_r": 0.9629,
+    "changed_pct": 10.12
+   },
+   "D3 Road disturbance: 0-100 m scored 5, optimum 100-300 m": {
+    "spearman_r": 0.9439,
+    "changed_pct": 12.38
+   }
+  },
+  "joint_bootstrap": {
+   "bootstrap_draws": 5000,
+   "draws": 1000,
+   "hvh_pct_p5": 88.57,
+   "hvh_pct_median": 90.74,
+   "hvh_pct_p95": 91.51,
+   "agreement_pct_median": 93.31,
+   "agreement_pct_p5": 85.9,
+   "rho_min": 0.908,
+   "rho_p5": 0.9647,
+   "rho_median": 0.9899,
+   "cells_same_class_ge90pct": 76.45,
+   "mean_cell_stability_pct": 92.59
+  },
+  "resolution": {
+   "30 m": {
+    "cells": 1547360,
+    "spearman_vs_10m": 0.9949,
+    "same_class_pct": 99.68,
+    "weighted_kappa": 0.993,
+    "hvh_pct": 90.88,
+    "hvh_pct_10m_same_cells": 90.88
+   },
+   "90 m": {
+    "cells": 171935,
+    "spearman_vs_10m": 0.9647,
+    "same_class_pct": 98.07,
+    "weighted_kappa": 0.957,
+    "hvh_pct": 91.05,
+    "hvh_pct_10m_same_cells": 90.86
+   }
+  },
+  "stability_by_group": {
+   "Criterion weights": {
+    "n": 56,
+    "mean_same_class_pct": 91.45,
+    "cells_same_in_all_pct": 20.22
+   },
+   "Vegetation index": {
+    "n": 1,
+    "mean_same_class_pct": 78.76,
+    "cells_same_in_all_pct": 78.76
+   },
+   "Climate-inclusive": {
+    "n": 4,
+    "mean_same_class_pct": 72.02,
+    "cells_same_in_all_pct": 66.74
+   },
+   "Land-cover class scores": {
+    "n": 2,
+    "mean_same_class_pct": 52.95,
+    "cells_same_in_all_pct": 41.26
+   },
+   "Neighborhood land cover": {
+    "n": 2,
+    "mean_same_class_pct": 66.68,
+    "cells_same_in_all_pct": 61.25
+   }
+  },
+  "planning": {
+   "standard": {
+    "top10_km2": 111.517,
+    "top20_km2": 223.079
+   },
+   "with_road_buffer": {
+    "top10_km2": 71.705,
+    "top20_km2": 143.42
+   }
+  }
+ },
  "weights": {
-  "n_studies": 13,
-  "n_pairs": 80,
-  "n_boot": 4996,
-  "lulc_top_in": 11,
-  "median_share_spearman": 0.9047619047619048,
-  "sum_six": 0.7349797607585488,
+  "n_studies": 15,
+  "n_pairs": 93,
+  "n_boot": 5000,
+  "lulc_top_in": 13,
+  "median_share_spearman": 0.8571428571428572,
+  "sum_six": 0.7515037502541675,
   "pooled": {
-   "LULC": 0.3607455318414983,
-   "TEMP": 0.1352355408284747,
-   "PREC": 0.1297846984129765,
-   "WATER": 0.0985242848129768,
-   "ELEV": 0.07580758281367551,
-   "SLOPE": 0.05491905691064058,
-   "ASPECT": 0.07055331143796022,
-   "ROAD": 0.07442999294179733
+   "LULC": 0.36559110870222594,
+   "TEMP": 0.12384028028805202,
+   "PREC": 0.12465596945778033,
+   "WATER": 0.1115316311571399,
+   "ELEV": 0.07001066803988812,
+   "SLOPE": 0.05876112401447839,
+   "ASPECT": 0.0743314701155511,
+   "ROAD": 0.07127774822488411
   },
   "landscape": {
-   "LULC": 0.4908237629144843,
-   "WATER": 0.13405033726546847,
-   "ELEV": 0.10314240862284013,
-   "SLOPE": 0.07472186289042898,
-   "ASPECT": 0.09599354323055703,
-   "ROAD": 0.10126808507622108
+   "LULC": 0.4864794202006027,
+   "WATER": 0.14841127688240888,
+   "ELEV": 0.09316077001107403,
+   "SLOPE": 0.07819139158600963,
+   "ASPECT": 0.09891031161243215,
+   "ROAD": 0.0948468297074727
   }
  },
  "main": {
   "cells": 13926106,
   "area_km2": 1392.6106,
   "score": {
-   "min": 2.464186959218864,
+   "min": 2.4307520881676847,
    "max": 9.0,
-   "mean": 6.905618863618245,
-   "sd": 0.9988709259656815,
-   "median": 7.073460598707409
+   "mean": 6.867476105099716,
+   "sd": 1.0006721598240764,
+   "median": 7.031624816546528
   },
   "class_pixels": {
-   "Very Low": 50,
-   "Low": 532185,
-   "Moderate": 707366,
-   "High": 8338560,
-   "Very High": 4347945
+   "Very Low": 76,
+   "Low": 529285,
+   "Moderate": 739002,
+   "High": 8590751,
+   "Very High": 4066992
   },
-  "high_plus_very_high_pct": 91.0987249414876,
+  "high_plus_very_high_pct": 90.89219197383677,
   "scenario_count": 66,
   "scenario_groups": {
    "Reference": 1,
@@ -54,21 +175,21 @@
    "Neighborhood land cover": 2
   },
   "stability": {
-   "all_mean_pct": 87.8531494140625,
-   "all_ge90_pct": 51.75598979355751,
-   "weights_mean_pct": 91.36300659179688,
-   "weights_ge90_pct": 71.22380082414999,
+   "all_mean_pct": 88.28868103027344,
+   "all_ge90_pct": 54.864101996638546,
+   "weights_mean_pct": 91.595703125,
+   "weights_ge90_pct": 72.96280812453962,
    "n_all": 66,
    "n_weights": 57
   },
   "score_sd": {
-   "mean": 0.36050501465797424,
-   "max": 0.8825525045394897,
-   "p99": 0.7459882497787476
+   "mean": 0.3562420904636383,
+   "max": 0.8749793171882629,
+   "p99": 0.7371112108230591
   },
   "hvh_range_pct": [
-   50.89,
-   97.41
+   50.33,
+   96.81
   ]
  },
  "scenarios": {
@@ -78,886 +199,886 @@
    "weighted_kappa": 1.0,
    "changed_km2": 0.0,
    "changed_pct": 0.0,
-   "high_plus_very_high_pct": 91.1
+   "high_plus_very_high_pct": 90.89
   },
   "Land use/land cover −30%": {
-   "spearman_r": 0.9278,
-   "agreement_pct": 75.85,
-   "weighted_kappa": 0.715,
-   "changed_km2": 336.27,
-   "changed_pct": 24.15,
-   "high_plus_very_high_pct": 86.64
+   "spearman_r": 0.9308,
+   "agreement_pct": 76.45,
+   "weighted_kappa": 0.723,
+   "changed_km2": 327.99,
+   "changed_pct": 23.55,
+   "high_plus_very_high_pct": 85.51
   },
   "Land use/land cover −20%": {
-   "spearman_r": 0.9662,
-   "agreement_pct": 83.92,
-   "weighted_kappa": 0.815,
-   "changed_km2": 223.93,
-   "changed_pct": 16.08,
-   "high_plus_very_high_pct": 88.29
+   "spearman_r": 0.9674,
+   "agreement_pct": 84.33,
+   "weighted_kappa": 0.819,
+   "changed_km2": 218.27,
+   "changed_pct": 15.67,
+   "high_plus_very_high_pct": 87.35
   },
   "Land use/land cover −10%": {
-   "spearman_r": 0.9913,
-   "agreement_pct": 91.6,
-   "weighted_kappa": 0.907,
-   "changed_km2": 116.95,
-   "changed_pct": 8.4,
-   "high_plus_very_high_pct": 90.12
+   "spearman_r": 0.9915,
+   "agreement_pct": 92.04,
+   "weighted_kappa": 0.91,
+   "changed_km2": 110.79,
+   "changed_pct": 7.96,
+   "high_plus_very_high_pct": 89.67
   },
   "Land use/land cover +10%": {
    "spearman_r": 0.9915,
-   "agreement_pct": 90.28,
-   "weighted_kappa": 0.909,
-   "changed_km2": 135.42,
-   "changed_pct": 9.72,
-   "high_plus_very_high_pct": 91.44
+   "agreement_pct": 91.02,
+   "weighted_kappa": 0.913,
+   "changed_km2": 125.1,
+   "changed_pct": 8.98,
+   "high_plus_very_high_pct": 91.29
   },
   "Land use/land cover +20%": {
-   "spearman_r": 0.9693,
-   "agreement_pct": 80.32,
-   "weighted_kappa": 0.83,
-   "changed_km2": 274.03,
-   "changed_pct": 19.68,
-   "high_plus_very_high_pct": 91.61
+   "spearman_r": 0.9687,
+   "agreement_pct": 80.36,
+   "weighted_kappa": 0.828,
+   "changed_km2": 273.52,
+   "changed_pct": 19.64,
+   "high_plus_very_high_pct": 91.48
   },
   "Land use/land cover +30%": {
-   "spearman_r": 0.9427,
-   "agreement_pct": 73.07,
-   "weighted_kappa": 0.777,
-   "changed_km2": 374.98,
-   "changed_pct": 26.93,
-   "high_plus_very_high_pct": 91.56
+   "spearman_r": 0.9404,
+   "agreement_pct": 72.06,
+   "weighted_kappa": 0.768,
+   "changed_km2": 389.04,
+   "changed_pct": 27.94,
+   "high_plus_very_high_pct": 91.54
   },
   "Distance to stream −30%": {
-   "spearman_r": 0.9842,
-   "agreement_pct": 91.45,
+   "spearman_r": 0.9808,
+   "agreement_pct": 91.56,
    "weighted_kappa": 0.915,
-   "changed_km2": 119.1,
-   "changed_pct": 8.55,
-   "high_plus_very_high_pct": 91.64
+   "changed_km2": 117.56,
+   "changed_pct": 8.44,
+   "high_plus_very_high_pct": 91.51
   },
   "Distance to stream −20%": {
-   "spearman_r": 0.993,
-   "agreement_pct": 94.6,
-   "weighted_kappa": 0.945,
-   "changed_km2": 75.27,
-   "changed_pct": 5.4,
-   "high_plus_very_high_pct": 91.5
+   "spearman_r": 0.9914,
+   "agreement_pct": 94.54,
+   "weighted_kappa": 0.944,
+   "changed_km2": 76.06,
+   "changed_pct": 5.46,
+   "high_plus_very_high_pct": 91.36
   },
   "Distance to stream −10%": {
-   "spearman_r": 0.9982,
-   "agreement_pct": 97.29,
-   "weighted_kappa": 0.972,
-   "changed_km2": 37.73,
-   "changed_pct": 2.71,
-   "high_plus_very_high_pct": 91.33
+   "spearman_r": 0.9979,
+   "agreement_pct": 97.4,
+   "weighted_kappa": 0.973,
+   "changed_km2": 36.2,
+   "changed_pct": 2.6,
+   "high_plus_very_high_pct": 91.14
   },
   "Distance to stream +10%": {
-   "spearman_r": 0.9983,
-   "agreement_pct": 97.56,
+   "spearman_r": 0.998,
+   "agreement_pct": 97.57,
    "weighted_kappa": 0.974,
-   "changed_km2": 33.97,
-   "changed_pct": 2.44,
-   "high_plus_very_high_pct": 90.85
+   "changed_km2": 33.8,
+   "changed_pct": 2.43,
+   "high_plus_very_high_pct": 90.49
   },
   "Distance to stream +20%": {
-   "spearman_r": 0.9933,
-   "agreement_pct": 95.14,
-   "weighted_kappa": 0.949,
-   "changed_km2": 67.62,
-   "changed_pct": 4.86,
-   "high_plus_very_high_pct": 90.53
+   "spearman_r": 0.9926,
+   "agreement_pct": 95.11,
+   "weighted_kappa": 0.947,
+   "changed_km2": 68.16,
+   "changed_pct": 4.89,
+   "high_plus_very_high_pct": 89.93
   },
   "Distance to stream +30%": {
-   "spearman_r": 0.9856,
-   "agreement_pct": 93.08,
-   "weighted_kappa": 0.927,
-   "changed_km2": 96.41,
-   "changed_pct": 6.92,
-   "high_plus_very_high_pct": 90.05
-  },
-  "Elevation −30%": {
-   "spearman_r": 0.9972,
-   "agreement_pct": 96.95,
-   "weighted_kappa": 0.969,
-   "changed_km2": 42.52,
-   "changed_pct": 3.05,
-   "high_plus_very_high_pct": 90.89
-  },
-  "Elevation −20%": {
-   "spearman_r": 0.9987,
-   "agreement_pct": 97.95,
-   "weighted_kappa": 0.979,
-   "changed_km2": 28.57,
-   "changed_pct": 2.05,
-   "high_plus_very_high_pct": 90.99
-  },
-  "Elevation −10%": {
-   "spearman_r": 0.9997,
-   "agreement_pct": 99.01,
-   "weighted_kappa": 0.99,
-   "changed_km2": 13.74,
-   "changed_pct": 0.99,
-   "high_plus_very_high_pct": 91.03
-  },
-  "Elevation +10%": {
-   "spearman_r": 0.9997,
-   "agreement_pct": 99.01,
-   "weighted_kappa": 0.99,
-   "changed_km2": 13.78,
-   "changed_pct": 0.99,
-   "high_plus_very_high_pct": 91.19
-  },
-  "Elevation +20%": {
-   "spearman_r": 0.9987,
-   "agreement_pct": 97.82,
-   "weighted_kappa": 0.977,
-   "changed_km2": 30.32,
-   "changed_pct": 2.18,
-   "high_plus_very_high_pct": 91.28
-  },
-  "Elevation +30%": {
-   "spearman_r": 0.9971,
-   "agreement_pct": 96.86,
-   "weighted_kappa": 0.967,
-   "changed_km2": 43.67,
-   "changed_pct": 3.14,
-   "high_plus_very_high_pct": 91.32
-  },
-  "Distance to road −30%": {
-   "spearman_r": 0.9898,
-   "agreement_pct": 94.68,
-   "weighted_kappa": 0.947,
-   "changed_km2": 74.03,
-   "changed_pct": 5.32,
-   "high_plus_very_high_pct": 91.43
-  },
-  "Distance to road −20%": {
-   "spearman_r": 0.9955,
-   "agreement_pct": 96.49,
-   "weighted_kappa": 0.964,
-   "changed_km2": 48.88,
-   "changed_pct": 3.51,
-   "high_plus_very_high_pct": 91.35
-  },
-  "Distance to road −10%": {
-   "spearman_r": 0.9989,
-   "agreement_pct": 98.18,
-   "weighted_kappa": 0.981,
-   "changed_km2": 25.37,
-   "changed_pct": 1.82,
-   "high_plus_very_high_pct": 91.28
-  },
-  "Distance to road +10%": {
-   "spearman_r": 0.9989,
-   "agreement_pct": 98.33,
-   "weighted_kappa": 0.982,
-   "changed_km2": 23.27,
-   "changed_pct": 1.67,
-   "high_plus_very_high_pct": 90.99
-  },
-  "Distance to road +20%": {
-   "spearman_r": 0.9956,
-   "agreement_pct": 96.54,
-   "weighted_kappa": 0.963,
-   "changed_km2": 48.2,
-   "changed_pct": 3.46,
-   "high_plus_very_high_pct": 90.73
-  },
-  "Distance to road +30%": {
-   "spearman_r": 0.9903,
-   "agreement_pct": 95.01,
-   "weighted_kappa": 0.947,
-   "changed_km2": 69.43,
-   "changed_pct": 4.99,
-   "high_plus_very_high_pct": 90.46
+   "spearman_r": 0.9843,
+   "agreement_pct": 92.81,
+   "weighted_kappa": 0.923,
+   "changed_km2": 100.06,
+   "changed_pct": 7.19,
+   "high_plus_very_high_pct": 88.99
   },
   "Aspect −30%": {
-   "spearman_r": 0.9985,
-   "agreement_pct": 97.45,
-   "weighted_kappa": 0.974,
-   "changed_km2": 35.56,
-   "changed_pct": 2.55,
-   "high_plus_very_high_pct": 90.85
+   "spearman_r": 0.9984,
+   "agreement_pct": 97.61,
+   "weighted_kappa": 0.975,
+   "changed_km2": 33.34,
+   "changed_pct": 2.39,
+   "high_plus_very_high_pct": 90.63
   },
   "Aspect −20%": {
    "spearman_r": 0.9993,
-   "agreement_pct": 98.18,
-   "weighted_kappa": 0.981,
-   "changed_km2": 25.3,
-   "changed_pct": 1.82,
-   "high_plus_very_high_pct": 90.95
+   "agreement_pct": 98.36,
+   "weighted_kappa": 0.983,
+   "changed_km2": 22.91,
+   "changed_pct": 1.64,
+   "high_plus_very_high_pct": 90.72
   },
   "Aspect −10%": {
    "spearman_r": 0.9998,
-   "agreement_pct": 99.14,
-   "weighted_kappa": 0.991,
-   "changed_km2": 11.92,
-   "changed_pct": 0.86,
-   "high_plus_very_high_pct": 91.03
+   "agreement_pct": 99.05,
+   "weighted_kappa": 0.99,
+   "changed_km2": 13.17,
+   "changed_pct": 0.95,
+   "high_plus_very_high_pct": 90.76
   },
   "Aspect +10%": {
    "spearman_r": 0.9998,
-   "agreement_pct": 99.27,
-   "weighted_kappa": 0.992,
-   "changed_km2": 10.14,
-   "changed_pct": 0.73,
-   "high_plus_very_high_pct": 91.19
+   "agreement_pct": 99.05,
+   "weighted_kappa": 0.99,
+   "changed_km2": 13.2,
+   "changed_pct": 0.95,
+   "high_plus_very_high_pct": 90.95
   },
   "Aspect +20%": {
    "spearman_r": 0.9992,
-   "agreement_pct": 98.38,
-   "weighted_kappa": 0.983,
-   "changed_km2": 22.61,
-   "changed_pct": 1.62,
-   "high_plus_very_high_pct": 91.26
+   "agreement_pct": 98.22,
+   "weighted_kappa": 0.981,
+   "changed_km2": 24.84,
+   "changed_pct": 1.78,
+   "high_plus_very_high_pct": 91.01
   },
   "Aspect +30%": {
-   "spearman_r": 0.9982,
-   "agreement_pct": 97.5,
-   "weighted_kappa": 0.973,
-   "changed_km2": 34.75,
-   "changed_pct": 2.5,
-   "high_plus_very_high_pct": 91.32
+   "spearman_r": 0.9981,
+   "agreement_pct": 97.37,
+   "weighted_kappa": 0.971,
+   "changed_km2": 36.65,
+   "changed_pct": 2.63,
+   "high_plus_very_high_pct": 91.09
+  },
+  "Distance to road −30%": {
+   "spearman_r": 0.9915,
+   "agreement_pct": 95.28,
+   "weighted_kappa": 0.951,
+   "changed_km2": 65.69,
+   "changed_pct": 4.72,
+   "high_plus_very_high_pct": 91.15
+  },
+  "Distance to road −20%": {
+   "spearman_r": 0.9962,
+   "agreement_pct": 96.83,
+   "weighted_kappa": 0.967,
+   "changed_km2": 44.09,
+   "changed_pct": 3.17,
+   "high_plus_very_high_pct": 91.09
+  },
+  "Distance to road −10%": {
+   "spearman_r": 0.999,
+   "agreement_pct": 98.47,
+   "weighted_kappa": 0.984,
+   "changed_km2": 21.34,
+   "changed_pct": 1.53,
+   "high_plus_very_high_pct": 90.95
+  },
+  "Distance to road +10%": {
+   "spearman_r": 0.999,
+   "agreement_pct": 98.32,
+   "weighted_kappa": 0.982,
+   "changed_km2": 23.39,
+   "changed_pct": 1.68,
+   "high_plus_very_high_pct": 90.66
+  },
+  "Distance to road +20%": {
+   "spearman_r": 0.9962,
+   "agreement_pct": 96.76,
+   "weighted_kappa": 0.965,
+   "changed_km2": 45.16,
+   "changed_pct": 3.24,
+   "high_plus_very_high_pct": 90.51
+  },
+  "Distance to road +30%": {
+   "spearman_r": 0.9915,
+   "agreement_pct": 95.21,
+   "weighted_kappa": 0.948,
+   "changed_km2": 66.68,
+   "changed_pct": 4.79,
+   "high_plus_very_high_pct": 90.24
+  },
+  "Elevation −30%": {
+   "spearman_r": 0.9978,
+   "agreement_pct": 97.25,
+   "weighted_kappa": 0.971,
+   "changed_km2": 38.34,
+   "changed_pct": 2.75,
+   "high_plus_very_high_pct": 90.58
+  },
+  "Elevation −20%": {
+   "spearman_r": 0.999,
+   "agreement_pct": 98.07,
+   "weighted_kappa": 0.98,
+   "changed_km2": 26.85,
+   "changed_pct": 1.93,
+   "high_plus_very_high_pct": 90.7
+  },
+  "Elevation −10%": {
+   "spearman_r": 0.9998,
+   "agreement_pct": 99.04,
+   "weighted_kappa": 0.99,
+   "changed_km2": 13.43,
+   "changed_pct": 0.96,
+   "high_plus_very_high_pct": 90.77
+  },
+  "Elevation +10%": {
+   "spearman_r": 0.9997,
+   "agreement_pct": 99.07,
+   "weighted_kappa": 0.99,
+   "changed_km2": 12.95,
+   "changed_pct": 0.93,
+   "high_plus_very_high_pct": 90.96
+  },
+  "Elevation +20%": {
+   "spearman_r": 0.9989,
+   "agreement_pct": 98.2,
+   "weighted_kappa": 0.981,
+   "changed_km2": 25.03,
+   "changed_pct": 1.8,
+   "high_plus_very_high_pct": 90.95
+  },
+  "Elevation +30%": {
+   "spearman_r": 0.9976,
+   "agreement_pct": 97.12,
+   "weighted_kappa": 0.969,
+   "changed_km2": 40.07,
+   "changed_pct": 2.88,
+   "high_plus_very_high_pct": 91.0
   },
   "Slope −30%": {
-   "spearman_r": 0.9984,
-   "agreement_pct": 95.26,
-   "weighted_kappa": 0.952,
-   "changed_km2": 66.08,
-   "changed_pct": 4.74,
-   "high_plus_very_high_pct": 91.33
+   "spearman_r": 0.9983,
+   "agreement_pct": 95.13,
+   "weighted_kappa": 0.95,
+   "changed_km2": 67.84,
+   "changed_pct": 4.87,
+   "high_plus_very_high_pct": 91.09
   },
   "Slope −20%": {
-   "spearman_r": 0.9993,
-   "agreement_pct": 96.69,
+   "spearman_r": 0.9992,
+   "agreement_pct": 96.77,
    "weighted_kappa": 0.966,
-   "changed_km2": 46.12,
-   "changed_pct": 3.31,
-   "high_plus_very_high_pct": 91.29
+   "changed_km2": 44.99,
+   "changed_pct": 3.23,
+   "high_plus_very_high_pct": 91.05
   },
   "Slope −10%": {
    "spearman_r": 0.9998,
-   "agreement_pct": 98.41,
-   "weighted_kappa": 0.984,
-   "changed_km2": 22.16,
-   "changed_pct": 1.59,
-   "high_plus_very_high_pct": 91.2
+   "agreement_pct": 98.34,
+   "weighted_kappa": 0.983,
+   "changed_km2": 23.13,
+   "changed_pct": 1.66,
+   "high_plus_very_high_pct": 90.97
   },
   "Slope +10%": {
    "spearman_r": 0.9998,
-   "agreement_pct": 98.49,
-   "weighted_kappa": 0.984,
-   "changed_km2": 20.98,
-   "changed_pct": 1.51,
-   "high_plus_very_high_pct": 91.02
+   "agreement_pct": 98.37,
+   "weighted_kappa": 0.983,
+   "changed_km2": 22.67,
+   "changed_pct": 1.63,
+   "high_plus_very_high_pct": 90.66
   },
   "Slope +20%": {
    "spearman_r": 0.9992,
-   "agreement_pct": 96.8,
-   "weighted_kappa": 0.966,
-   "changed_km2": 44.59,
-   "changed_pct": 3.2,
-   "high_plus_very_high_pct": 90.98
+   "agreement_pct": 96.81,
+   "weighted_kappa": 0.965,
+   "changed_km2": 44.36,
+   "changed_pct": 3.19,
+   "high_plus_very_high_pct": 90.6
   },
   "Slope +30%": {
-   "spearman_r": 0.9982,
-   "agreement_pct": 95.48,
-   "weighted_kappa": 0.952,
-   "changed_km2": 62.98,
-   "changed_pct": 4.52,
-   "high_plus_very_high_pct": 90.79
+   "spearman_r": 0.9981,
+   "agreement_pct": 95.29,
+   "weighted_kappa": 0.948,
+   "changed_km2": 65.56,
+   "changed_pct": 4.71,
+   "high_plus_very_high_pct": 90.48
   },
   "Remove land use/land cover": {
-   "spearman_r": 0.3647,
-   "agreement_pct": 29.51,
-   "weighted_kappa": 0.169,
-   "changed_km2": 981.65,
-   "changed_pct": 70.49,
-   "high_plus_very_high_pct": 65.88
+   "spearman_r": 0.3955,
+   "agreement_pct": 28.6,
+   "weighted_kappa": 0.182,
+   "changed_km2": 994.26,
+   "changed_pct": 71.4,
+   "high_plus_very_high_pct": 62.52
   },
   "Remove distance to stream": {
-   "spearman_r": 0.8366,
-   "agreement_pct": 77.29,
-   "weighted_kappa": 0.798,
-   "changed_km2": 316.33,
-   "changed_pct": 22.71,
-   "high_plus_very_high_pct": 91.94
-  },
-  "Remove elevation": {
-   "spearman_r": 0.9725,
-   "agreement_pct": 89.4,
-   "weighted_kappa": 0.898,
-   "changed_km2": 147.66,
-   "changed_pct": 10.6,
-   "high_plus_very_high_pct": 89.89
-  },
-  "Remove distance to road": {
-   "spearman_r": 0.9009,
-   "agreement_pct": 82.81,
-   "weighted_kappa": 0.843,
-   "changed_km2": 239.38,
-   "changed_pct": 17.19,
-   "high_plus_very_high_pct": 91.41
+   "spearman_r": 0.7991,
+   "agreement_pct": 74.89,
+   "weighted_kappa": 0.776,
+   "changed_km2": 349.66,
+   "changed_pct": 25.11,
+   "high_plus_very_high_pct": 91.95
   },
   "Remove aspect": {
-   "spearman_r": 0.9859,
-   "agreement_pct": 91.33,
-   "weighted_kappa": 0.917,
-   "changed_km2": 120.8,
-   "changed_pct": 8.67,
-   "high_plus_very_high_pct": 90.17
+   "spearman_r": 0.9852,
+   "agreement_pct": 91.58,
+   "weighted_kappa": 0.918,
+   "changed_km2": 117.21,
+   "changed_pct": 8.42,
+   "high_plus_very_high_pct": 89.78
   },
-  "Remove slope": {
-   "spearman_r": 0.984,
-   "agreement_pct": 82.71,
-   "weighted_kappa": 0.841,
-   "changed_km2": 240.85,
-   "changed_pct": 17.29,
-   "high_plus_very_high_pct": 91.58
-  },
-  "Land use/land cover at 90% lower bound (0.412)": {
-   "spearman_r": 0.9779,
-   "agreement_pct": 87.02,
-   "weighted_kappa": 0.852,
-   "changed_km2": 180.76,
-   "changed_pct": 12.98,
-   "high_plus_very_high_pct": 89.1
-  },
-  "Land use/land cover at 90% upper bound (0.561)": {
-   "spearman_r": 0.9832,
-   "agreement_pct": 85.76,
-   "weighted_kappa": 0.872,
-   "changed_km2": 198.26,
-   "changed_pct": 14.24,
-   "high_plus_very_high_pct": 91.54
-  },
-  "Distance to stream at 90% lower bound (0.104)": {
-   "spearman_r": 0.991,
-   "agreement_pct": 93.41,
-   "weighted_kappa": 0.934,
-   "changed_km2": 91.76,
-   "changed_pct": 6.59,
-   "high_plus_very_high_pct": 91.52
-  },
-  "Distance to stream at 90% upper bound (0.165)": {
-   "spearman_r": 0.9913,
-   "agreement_pct": 94.52,
-   "weighted_kappa": 0.942,
-   "changed_km2": 76.32,
-   "changed_pct": 5.48,
-   "high_plus_very_high_pct": 90.37
-  },
-  "Elevation at 90% lower bound (0.079)": {
-   "spearman_r": 0.9984,
-   "agreement_pct": 97.62,
-   "weighted_kappa": 0.976,
-   "changed_km2": 33.15,
-   "changed_pct": 2.38,
-   "high_plus_very_high_pct": 90.95
-  },
-  "Elevation at 90% upper bound (0.124)": {
-   "spearman_r": 0.9987,
-   "agreement_pct": 97.84,
-   "weighted_kappa": 0.977,
-   "changed_km2": 30.13,
-   "changed_pct": 2.16,
-   "high_plus_very_high_pct": 91.28
-  },
-  "Distance to road at 90% lower bound (0.065)": {
-   "spearman_r": 0.9855,
-   "agreement_pct": 93.64,
-   "weighted_kappa": 0.937,
-   "changed_km2": 88.59,
-   "changed_pct": 6.36,
-   "high_plus_very_high_pct": 91.45
-  },
-  "Distance to road at 90% upper bound (0.153)": {
-   "spearman_r": 0.9739,
-   "agreement_pct": 91.51,
-   "weighted_kappa": 0.909,
-   "changed_km2": 118.19,
-   "changed_pct": 8.49,
-   "high_plus_very_high_pct": 89.69
-  },
-  "Aspect at 90% lower bound (0.056)": {
-   "spearman_r": 0.9971,
-   "agreement_pct": 96.37,
-   "weighted_kappa": 0.964,
-   "changed_km2": 50.6,
-   "changed_pct": 3.63,
+  "Remove distance to road": {
+   "spearman_r": 0.9172,
+   "agreement_pct": 84.11,
+   "weighted_kappa": 0.851,
+   "changed_km2": 221.26,
+   "changed_pct": 15.89,
    "high_plus_very_high_pct": 90.79
   },
-  "Aspect at 90% upper bound (0.152)": {
-   "spearman_r": 0.9928,
-   "agreement_pct": 94.7,
-   "weighted_kappa": 0.942,
-   "changed_km2": 73.74,
-   "changed_pct": 5.3,
-   "high_plus_very_high_pct": 91.49
+  "Remove elevation": {
+   "spearman_r": 0.9785,
+   "agreement_pct": 90.44,
+   "weighted_kappa": 0.906,
+   "changed_km2": 133.13,
+   "changed_pct": 9.56,
+   "high_plus_very_high_pct": 89.46
   },
-  "Slope at 90% lower bound (0.050)": {
+  "Remove slope": {
+   "spearman_r": 0.9828,
+   "agreement_pct": 83.07,
+   "weighted_kappa": 0.842,
+   "changed_km2": 235.81,
+   "changed_pct": 16.93,
+   "high_plus_very_high_pct": 91.43
+  },
+  "Land use/land cover at 90% lower bound (0.414)": {
+   "spearman_r": 0.9815,
+   "agreement_pct": 88.28,
+   "weighted_kappa": 0.866,
+   "changed_km2": 163.17,
+   "changed_pct": 11.72,
+   "high_plus_very_high_pct": 88.72
+  },
+  "Land use/land cover at 90% upper bound (0.552)": {
+   "spearman_r": 0.9849,
+   "agreement_pct": 87.36,
+   "weighted_kappa": 0.882,
+   "changed_km2": 175.98,
+   "changed_pct": 12.64,
+   "high_plus_very_high_pct": 91.35
+  },
+  "Distance to stream at 90% lower bound (0.117)": {
+   "spearman_r": 0.9903,
+   "agreement_pct": 94.16,
+   "weighted_kappa": 0.94,
+   "changed_km2": 81.37,
+   "changed_pct": 5.84,
+   "high_plus_very_high_pct": 91.38
+  },
+  "Distance to stream at 90% upper bound (0.181)": {
+   "spearman_r": 0.9914,
+   "agreement_pct": 94.74,
+   "weighted_kappa": 0.944,
+   "changed_km2": 73.25,
+   "changed_pct": 5.26,
+   "high_plus_very_high_pct": 89.72
+  },
+  "Aspect at 90% lower bound (0.061)": {
+   "spearman_r": 0.9975,
+   "agreement_pct": 96.9,
+   "weighted_kappa": 0.968,
+   "changed_km2": 43.22,
+   "changed_pct": 3.1,
+   "high_plus_very_high_pct": 90.5
+  },
+  "Aspect at 90% upper bound (0.148)": {
+   "spearman_r": 0.9947,
+   "agreement_pct": 95.55,
+   "weighted_kappa": 0.951,
+   "changed_km2": 61.93,
+   "changed_pct": 4.45,
+   "high_plus_very_high_pct": 91.21
+  },
+  "Distance to road at 90% lower bound (0.063)": {
+   "spearman_r": 0.9896,
+   "agreement_pct": 94.8,
+   "weighted_kappa": 0.947,
+   "changed_km2": 72.38,
+   "changed_pct": 5.2,
+   "high_plus_very_high_pct": 91.16
+  },
+  "Distance to road at 90% upper bound (0.137)": {
+   "spearman_r": 0.9818,
+   "agreement_pct": 93.03,
+   "weighted_kappa": 0.924,
+   "changed_km2": 97.09,
+   "changed_pct": 6.97,
+   "high_plus_very_high_pct": 89.71
+  },
+  "Elevation at 90% lower bound (0.068)": {
+   "spearman_r": 0.9982,
+   "agreement_pct": 97.58,
+   "weighted_kappa": 0.975,
+   "changed_km2": 33.7,
+   "changed_pct": 2.42,
+   "high_plus_very_high_pct": 90.64
+  },
+  "Elevation at 90% upper bound (0.117)": {
+   "spearman_r": 0.9982,
+   "agreement_pct": 97.63,
+   "weighted_kappa": 0.974,
+   "changed_km2": 33.07,
+   "changed_pct": 2.37,
+   "high_plus_very_high_pct": 90.97
+  },
+  "Slope at 90% lower bound (0.053)": {
    "spearman_r": 0.9981,
-   "agreement_pct": 94.76,
-   "weighted_kappa": 0.948,
-   "changed_km2": 73.04,
-   "changed_pct": 5.24,
-   "high_plus_very_high_pct": 91.33
+   "agreement_pct": 94.98,
+   "weighted_kappa": 0.949,
+   "changed_km2": 69.96,
+   "changed_pct": 5.02,
+   "high_plus_very_high_pct": 91.09
   },
-  "Slope at 90% upper bound (0.110)": {
-   "spearman_r": 0.9955,
-   "agreement_pct": 92.84,
-   "weighted_kappa": 0.922,
-   "changed_km2": 99.74,
-   "changed_pct": 7.16,
-   "high_plus_very_high_pct": 90.55
+  "Slope at 90% upper bound (0.112)": {
+   "spearman_r": 0.996,
+   "agreement_pct": 93.39,
+   "weighted_kappa": 0.927,
+   "changed_km2": 92.04,
+   "changed_pct": 6.61,
+   "high_plus_very_high_pct": 90.22
   },
   "Equal weights": {
-   "spearman_r": 0.6298,
-   "agreement_pct": 50.06,
-   "weighted_kappa": 0.352,
-   "changed_km2": 695.52,
-   "changed_pct": 49.94,
+   "spearman_r": 0.6306,
+   "agreement_pct": 52.07,
+   "weighted_kappa": 0.359,
+   "changed_km2": 667.45,
+   "changed_pct": 47.93,
    "high_plus_very_high_pct": 79.99
   },
   "Rank-order centroid (ROC)": {
-   "spearman_r": 0.9261,
-   "agreement_pct": 82.56,
-   "weighted_kappa": 0.821,
-   "changed_km2": 242.82,
-   "changed_pct": 17.44,
-   "high_plus_very_high_pct": 86.54
+   "spearman_r": 0.9307,
+   "agreement_pct": 82.55,
+   "weighted_kappa": 0.82,
+   "changed_km2": 243.05,
+   "changed_pct": 17.45,
+   "high_plus_very_high_pct": 85.55
   },
   "Land use/land cover weight split 50:50 with NDVI": {
-   "spearman_r": 0.9397,
-   "agreement_pct": 78.23,
-   "weighted_kappa": 0.707,
-   "changed_km2": 303.2,
-   "changed_pct": 21.77,
-   "high_plus_very_high_pct": 91.11
+   "spearman_r": 0.9418,
+   "agreement_pct": 78.76,
+   "weighted_kappa": 0.71,
+   "changed_km2": 295.78,
+   "changed_pct": 21.24,
+   "high_plus_very_high_pct": 90.33
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights)": {
-   "spearman_r": 0.9459,
-   "agreement_pct": 68.74,
-   "weighted_kappa": 0.606,
-   "changed_km2": 435.31,
-   "changed_pct": 31.26,
-   "high_plus_very_high_pct": 87.0
+   "spearman_r": 0.9521,
+   "agreement_pct": 71.58,
+   "weighted_kappa": 0.641,
+   "changed_km2": 395.75,
+   "changed_pct": 28.42,
+   "high_plus_very_high_pct": 86.66
   },
   "Climate-inclusive: WorldClim 1960–1990 normals": {
-   "spearman_r": 0.9463,
-   "agreement_pct": 68.79,
-   "weighted_kappa": 0.607,
-   "changed_km2": 434.58,
-   "changed_pct": 31.21,
-   "high_plus_very_high_pct": 87.1
+   "spearman_r": 0.9524,
+   "agreement_pct": 71.64,
+   "weighted_kappa": 0.642,
+   "changed_km2": 394.88,
+   "changed_pct": 28.36,
+   "high_plus_very_high_pct": 86.76
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km)": {
-   "spearman_r": 0.9388,
-   "agreement_pct": 68.54,
-   "weighted_kappa": 0.601,
-   "changed_km2": 438.18,
-   "changed_pct": 31.46,
-   "high_plus_very_high_pct": 86.89
+   "spearman_r": 0.9486,
+   "agreement_pct": 71.33,
+   "weighted_kappa": 0.636,
+   "changed_km2": 399.3,
+   "changed_pct": 28.67,
+   "high_plus_very_high_pct": 86.46
   },
   "Climate-inclusive: MODIS LST for temperature": {
-   "spearman_r": 0.9268,
-   "agreement_pct": 70.83,
-   "weighted_kappa": 0.623,
-   "changed_km2": 406.2,
-   "changed_pct": 29.17,
-   "high_plus_very_high_pct": 87.9
+   "spearman_r": 0.9358,
+   "agreement_pct": 73.53,
+   "weighted_kappa": 0.656,
+   "changed_km2": 368.61,
+   "changed_pct": 26.47,
+   "high_plus_very_high_pct": 87.78
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7)": {
-   "spearman_r": 0.6487,
-   "agreement_pct": 63.45,
-   "weighted_kappa": 0.595,
-   "changed_km2": 509.06,
-   "changed_pct": 36.55,
-   "high_plus_very_high_pct": 83.59
+   "spearman_r": 0.6728,
+   "agreement_pct": 64.63,
+   "weighted_kappa": 0.602,
+   "changed_km2": 492.52,
+   "changed_pct": 35.37,
+   "high_plus_very_high_pct": 82.69
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9)": {
-   "spearman_r": 0.2281,
+   "spearman_r": 0.256,
    "agreement_pct": 41.26,
-   "weighted_kappa": 0.265,
+   "weighted_kappa": 0.28,
    "changed_km2": 817.97,
    "changed_pct": 58.74,
-   "high_plus_very_high_pct": 50.89
+   "high_plus_very_high_pct": 50.33
   },
   "Neighborhood land cover: 1 km radius": {
-   "spearman_r": 0.5999,
-   "agreement_pct": 67.59,
-   "weighted_kappa": 0.373,
-   "changed_km2": 451.38,
-   "changed_pct": 32.41,
-   "high_plus_very_high_pct": 96.1
+   "spearman_r": 0.6215,
+   "agreement_pct": 68.9,
+   "weighted_kappa": 0.39,
+   "changed_km2": 433.06,
+   "changed_pct": 31.1,
+   "high_plus_very_high_pct": 95.73
   },
   "Neighborhood land cover: 3 km radius": {
-   "spearman_r": 0.4881,
-   "agreement_pct": 63.19,
-   "weighted_kappa": 0.231,
-   "changed_km2": 512.63,
-   "changed_pct": 36.81,
-   "high_plus_very_high_pct": 97.41
+   "spearman_r": 0.5172,
+   "agreement_pct": 64.45,
+   "weighted_kappa": 0.253,
+   "changed_km2": 495.04,
+   "changed_pct": 35.55,
+   "high_plus_very_high_pct": 96.81
   }
  },
  "classification": {
   "Fixed 1-9 equal interval (primary)": {
-   "hvh": 91.1,
+   "hvh": 90.89,
    "agreement": 100.0,
    "kappa": 1.0
   },
   "Observed-range equal interval": {
-   "hvh": 81.02,
-   "agreement": 71.13,
-   "kappa": 0.769
+   "hvh": 79.4,
+   "agreement": 70.73,
+   "kappa": 0.765
   },
   "Quantile (quintiles)": {
-   "hvh": 39.97,
-   "agreement": 28.7,
-   "kappa": 0.394
+   "hvh": 39.99,
+   "agreement": 30.77,
+   "kappa": 0.392
   }
  },
  "models": {
   "WLC": {
-   "hvh": 91.1,
+   "hvh": 90.89,
    "agreement": 100.0,
    "kappa": 1.0,
    "rho": 1.0
   },
   "WPM": {
-   "hvh": 74.26,
-   "agreement": 63.93,
-   "kappa": 0.74,
-   "rho": 0.9163
+   "hvh": 72.07,
+   "agreement": 62.64,
+   "kappa": 0.731,
+   "rho": 0.9198
   },
   "TOPSIS": {
    "hvh": 89.63,
-   "agreement": 81.27,
-   "kappa": 0.836,
-   "rho": 0.9271
+   "agreement": 81.45,
+   "kappa": 0.834,
+   "rho": 0.9321
   }
  },
  "verification": {
   "max_abs_difference": 0.0,
   "class_changes": 0,
-  "all_three_same_class_pct": 51.14
+  "all_three_same_class_pct": 49.9
  },
  "points": {
   "Primary index (reference): six criteria, renormalized pooled weights | 1_Mandandeupur": {
-   "score": 4.2195,
+   "score": 4.2213,
    "cls": "Moderate",
    "percentile": 3.9
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 2_Jyamdi": {
-   "score": 7.266,
+   "score": 7.125,
    "cls": "High",
-   "percentile": 61.2
+   "percentile": 55.5
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 3_Namobuddha": {
-   "score": 4.6346,
+   "score": 4.6342,
    "cls": "Moderate",
-   "percentile": 6.2
+   "percentile": 6.1
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 4_Satpane_Krishi_Farm": {
-   "score": 6.4801,
+   "score": 6.3717,
    "cls": "High",
-   "percentile": 22.6
+   "percentile": 20.6
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.5411,
+   "score": 4.5756,
    "cls": "Moderate",
    "percentile": 5.8
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.7854,
+   "score": 4.8114,
    "cls": "Moderate",
    "percentile": 6.9
   },
   "Primary index (reference): six criteria, renormalized pooled weights | 7_Dhungkharka": {
-   "score": 3.9076,
+   "score": 3.9016,
    "cls": "Low",
-   "percentile": 2.4
+   "percentile": 2.5
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 1_Mandandeupur": {
-   "score": 4.5725,
+   "score": 4.537,
    "cls": "Moderate",
-   "percentile": 4.3
+   "percentile": 4.1
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 2_Jyamdi": {
-   "score": 6.9359,
+   "score": 6.8446,
    "cls": "High",
-   "percentile": 74.1
+   "percentile": 68.5
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 3_Namobuddha": {
-   "score": 4.6071,
+   "score": 4.5997,
    "cls": "Moderate",
-   "percentile": 4.5
+   "percentile": 4.6
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 4_Satpane_Krishi_Farm": {
-   "score": 6.3474,
+   "score": 6.2801,
    "cls": "High",
-   "percentile": 36.2
+   "percentile": 32.8
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.6791,
+   "score": 4.6786,
    "cls": "Moderate",
    "percentile": 5.1
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.9721,
+   "score": 4.9829,
    "cls": "Moderate",
    "percentile": 7.1
   },
   "Climate-inclusive: 1991–2020 normals (eight pooled weights) | 7_Dhungkharka": {
-   "score": 4.316,
+   "score": 4.3008,
    "cls": "Moderate",
-   "percentile": 2.5
+   "percentile": 2.7
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 1_Mandandeupur": {
-   "score": 4.5725,
+   "score": 4.537,
    "cls": "Moderate",
-   "percentile": 4.3
+   "percentile": 4.2
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 2_Jyamdi": {
-   "score": 6.8062,
+   "score": 6.72,
    "cls": "High",
-   "percentile": 66.0
+   "percentile": 60.3
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 3_Namobuddha": {
-   "score": 4.6071,
+   "score": 4.5997,
    "cls": "Moderate",
    "percentile": 4.6
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 4_Satpane_Krishi_Farm": {
-   "score": 6.3474,
+   "score": 6.2801,
    "cls": "High",
-   "percentile": 36.1
+   "percentile": 32.7
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.5493,
+   "score": 4.554,
    "cls": "Moderate",
-   "percentile": 4.1
+   "percentile": 4.3
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.9721,
+   "score": 4.9829,
    "cls": "Moderate",
    "percentile": 7.1
   },
   "Climate-inclusive: WorldClim 1960–1990 normals | 7_Dhungkharka": {
-   "score": 4.316,
+   "score": 4.3008,
    "cls": "Moderate",
-   "percentile": 2.5
+   "percentile": 2.7
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 1_Mandandeupur": {
-   "score": 4.9619,
+   "score": 4.911,
    "cls": "Moderate",
-   "percentile": 6.7
+   "percentile": 6.3
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 2_Jyamdi": {
-   "score": 7.0712,
+   "score": 6.9685,
    "cls": "High",
-   "percentile": 82.1
+   "percentile": 77.0
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 3_Namobuddha": {
-   "score": 4.6071,
+   "score": 4.5997,
    "cls": "Moderate",
-   "percentile": 4.0
+   "percentile": 4.1
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 4_Satpane_Krishi_Farm": {
-   "score": 6.2176,
+   "score": 6.1555,
    "cls": "High",
-   "percentile": 29.3
+   "percentile": 26.8
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.9386,
+   "score": 4.9279,
    "cls": "Moderate",
-   "percentile": 6.5
+   "percentile": 6.4
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.9666,
+   "score": 4.9838,
    "cls": "Moderate",
    "percentile": 6.7
   },
   "Climate-inclusive: TerraClimate 1991–2020 (~4 km) | 7_Dhungkharka": {
-   "score": 4.3106,
+   "score": 4.3016,
    "cls": "Moderate",
-   "percentile": 2.1
+   "percentile": 2.4
   },
   "Climate-inclusive: MODIS LST for temperature | 1_Mandandeupur": {
-   "score": 4.5725,
+   "score": 4.537,
    "cls": "Moderate",
-   "percentile": 3.6
+   "percentile": 3.5
   },
   "Climate-inclusive: MODIS LST for temperature | 2_Jyamdi": {
-   "score": 7.0712,
+   "score": 6.9685,
    "cls": "High",
-   "percentile": 77.6
+   "percentile": 72.2
   },
   "Climate-inclusive: MODIS LST for temperature | 3_Namobuddha": {
-   "score": 4.8776,
+   "score": 4.8473,
    "cls": "Moderate",
    "percentile": 5.6
   },
   "Climate-inclusive: MODIS LST for temperature | 4_Satpane_Krishi_Farm": {
-   "score": 6.4827,
+   "score": 6.404,
    "cls": "High",
-   "percentile": 39.5
+   "percentile": 35.3
   },
   "Climate-inclusive: MODIS LST for temperature | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.6791,
+   "score": 4.6786,
    "cls": "Moderate",
-   "percentile": 4.3
+   "percentile": 4.5
   },
   "Climate-inclusive: MODIS LST for temperature | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 5.2426,
+   "score": 5.2306,
    "cls": "Moderate",
    "percentile": 7.6
   },
   "Climate-inclusive: MODIS LST for temperature | 7_Dhungkharka": {
-   "score": 4.4512,
+   "score": 4.4246,
    "cls": "Moderate",
-   "percentile": 2.7
+   "percentile": 2.9
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 1_Mandandeupur": {
-   "score": 4.2195,
+   "score": 4.2213,
    "cls": "Moderate",
    "percentile": 3.9
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 2_Jyamdi": {
-   "score": 6.2844,
+   "score": 6.1521,
    "cls": "High",
-   "percentile": 34.8
+   "percentile": 30.5
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 3_Namobuddha": {
-   "score": 4.6346,
+   "score": 4.6342,
    "cls": "Moderate",
-   "percentile": 6.2
+   "percentile": 6.1
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 4_Satpane_Krishi_Farm": {
-   "score": 6.4801,
+   "score": 6.3717,
    "cls": "High",
-   "percentile": 47.1
+   "percentile": 43.5
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.5411,
+   "score": 4.5756,
    "cls": "Moderate",
    "percentile": 5.8
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.7854,
+   "score": 4.8114,
    "cls": "Moderate",
-   "percentile": 6.9
+   "percentile": 7.0
   },
   "Land-cover scores L1: equal vegetation (Trees 7, Rangeland 7, Crops 7) | 7_Dhungkharka": {
-   "score": 3.9076,
+   "score": 3.9016,
    "cls": "Low",
-   "percentile": 2.4
+   "percentile": 2.5
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 1_Mandandeupur": {
-   "score": 4.2195,
+   "score": 4.2213,
    "cls": "Moderate",
-   "percentile": 5.1
+   "percentile": 5.3
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 2_Jyamdi": {
-   "score": 5.3027,
+   "score": 5.1791,
    "cls": "Moderate",
-   "percentile": 29.8
+   "percentile": 26.5
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 3_Namobuddha": {
-   "score": 4.6346,
+   "score": 4.6342,
    "cls": "Moderate",
-   "percentile": 11.3
+   "percentile": 11.5
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 4_Satpane_Krishi_Farm": {
-   "score": 6.4801,
+   "score": 6.3717,
    "cls": "High",
-   "percentile": 72.2
+   "percentile": 70.3
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 4.5411,
+   "score": 4.5756,
    "cls": "Moderate",
-   "percentile": 9.7
+   "percentile": 10.6
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 4.7854,
+   "score": 4.8114,
    "cls": "Moderate",
-   "percentile": 14.2
+   "percentile": 15.1
   },
   "Land-cover scores L2: reversed vegetation (Trees 5, Rangeland 7, Crops 9) | 7_Dhungkharka": {
-   "score": 3.9076,
+   "score": 3.9016,
    "cls": "Low",
-   "percentile": 2.6
+   "percentile": 2.7
   },
   "Neighborhood land cover: 1 km radius | 1_Mandandeupur": {
-   "score": 6.2863,
+   "score": 6.2698,
    "cls": "High",
-   "percentile": 12.5
+   "percentile": 14.2
   },
   "Neighborhood land cover: 1 km radius | 2_Jyamdi": {
-   "score": 6.5816,
+   "score": 6.4466,
    "cls": "High",
-   "percentile": 25.7
+   "percentile": 21.7
   },
   "Neighborhood land cover: 1 km radius | 3_Namobuddha": {
-   "score": 6.2195,
+   "score": 6.2051,
    "cls": "High",
-   "percentile": 10.4
+   "percentile": 11.9
   },
   "Neighborhood land cover: 1 km radius | 4_Satpane_Krishi_Farm": {
-   "score": 7.0065,
+   "score": 6.8934,
    "cls": "High",
-   "percentile": 55.0
+   "percentile": 49.5
   },
   "Neighborhood land cover: 1 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 5.5026,
+   "score": 5.5287,
    "cls": "Moderate",
-   "percentile": 2.3
+   "percentile": 2.6
   },
   "Neighborhood land cover: 1 km radius | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 5.2921,
+   "score": 5.3136,
    "cls": "Moderate",
-   "percentile": 1.5
+   "percentile": 1.7
   },
   "Neighborhood land cover: 1 km radius | 7_Dhungkharka": {
-   "score": 6.3671,
+   "score": 6.3392,
    "cls": "High",
-   "percentile": 15.4
+   "percentile": 16.9
   },
   "Neighborhood land cover: 3 km radius | 1_Mandandeupur": {
-   "score": 6.7859,
+   "score": 6.765,
    "cls": "High",
-   "percentile": 39.9
+   "percentile": 41.4
   },
   "Neighborhood land cover: 3 km radius | 2_Jyamdi": {
-   "score": 6.4435,
+   "score": 6.3098,
    "cls": "High",
-   "percentile": 18.8
+   "percentile": 16.0
   },
   "Neighborhood land cover: 3 km radius | 3_Namobuddha": {
-   "score": 7.5312,
+   "score": 7.5053,
    "cls": "Very High",
-   "percentile": 87.9
+   "percentile": 87.3
   },
   "Neighborhood land cover: 3 km radius | 4_Satpane_Krishi_Farm": {
-   "score": 6.7681,
+   "score": 6.6571,
    "cls": "High",
-   "percentile": 38.7
+   "percentile": 34.6
   },
   "Neighborhood land cover: 3 km radius | 5_Shree_Bhagwati_Beekeeping_Farmers_Group": {
-   "score": 6.6273,
+   "score": 6.6434,
    "cls": "High",
-   "percentile": 29.2
+   "percentile": 33.7
   },
   "Neighborhood land cover: 3 km radius | 6_Sitaram_Furniture_and_Bee_Industry": {
-   "score": 6.7805,
+   "score": 6.7889,
    "cls": "High",
-   "percentile": 39.5
+   "percentile": 43.0
   },
   "Neighborhood land cover: 3 km radius | 7_Dhungkharka": {
-   "score": 7.357,
+   "score": 7.3204,
    "cls": "High",
-   "percentile": 79.4
+   "percentile": 78.2
   }
  },
  "point_context": {
@@ -1054,28 +1175,28 @@
   }
  },
  "osm_water": {
-  "hvh": 90.37,
-  "same_class_pct": 84.6,
+  "hvh": 89.89,
+  "same_class_pct": 83.61,
   "points_changed": [
    "1_Mandandeupur"
   ]
  },
  "correlations": {
   "LULC~WATER": -0.09,
-  "LULC~ELEV": -0.148,
-  "LULC~ROAD": -0.372,
   "LULC~ASPECT": -0.219,
+  "LULC~ROAD": -0.372,
+  "LULC~ELEV": -0.148,
   "LULC~SLOPE": -0.321,
-  "WATER~ELEV": -0.074,
-  "WATER~ROAD": -0.04,
   "WATER~ASPECT": -0.008,
+  "WATER~ROAD": -0.04,
+  "WATER~ELEV": -0.074,
   "WATER~SLOPE": 0.08,
-  "ELEV~ROAD": 0.187,
-  "ELEV~ASPECT": -0.017,
-  "ELEV~SLOPE": 0.011,
-  "ROAD~ASPECT": -0.04,
-  "ROAD~SLOPE": 0.364,
+  "ASPECT~ROAD": -0.04,
+  "ASPECT~ELEV": -0.017,
   "ASPECT~SLOPE": -0.007,
+  "ROAD~ELEV": 0.187,
+  "ROAD~SLOPE": 0.364,
+  "ELEV~SLOPE": 0.011,
   "LULC~LULC_N1KM": 0.535,
   "LULC~LULC_N3KM": 0.414,
   "AIRT~PREC": -0.807,

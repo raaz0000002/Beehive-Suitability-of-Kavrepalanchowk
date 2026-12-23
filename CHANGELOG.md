@@ -1,5 +1,11 @@
 # Changelog
 
+
+## v3.2.1 (22 December 2026)
+- Added `scripts/09d_climate_lapse.py` and `results/review/climate_lapse.json`: temperature-elevation check of the
+  delta-method climate layer against TerraClimate used directly (response to the Academic Editor; Section 2.3).
+- Manuscript changes only otherwise (references renumbered in order of first citation); no result changed.
+
 ## v3.2.0 (21 December 2026): code of the revised manuscript (revision 1)
 
 Responds to the three reviews of manuscript agriculture-4793392 (*Agriculture*). Same six-criterion pixel index and
